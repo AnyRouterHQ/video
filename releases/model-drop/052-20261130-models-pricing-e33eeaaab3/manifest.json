@@ -1,0 +1,22 @@
+{
+  "id": "052-20261130-models-pricing-e33eeaaab3",
+  "hash": "e33eeaaab3",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "4 new models: step-5, glm-ocr, lingsante-3.1-air-vl +1 more",
+  "seconds": 20,
+  "renderedAt": "2026-11-30T20:16:38.790Z",
+  "commit": "451f6da",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-052-20261130-models-pricing-e33eeaaab3.mp4",
+      "cover": "renders/model-drop-052-20261130-models-pricing-e33eeaaab3.png"
+    }
+  },
+  "source": "renders/model-drop-052-20261130-models-pricing-e33eeaaab3-source.tar.gz",
+  "createdAt": "2026-11-30T20:16:38.797Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-067b0278cc5b6c44dd75",
+    "draft": true
+  }
+}

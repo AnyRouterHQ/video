@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-11-28T16:11:43.047Z",
+  "acceptedAt": "2026-11-30T20:15:37.839Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -132,6 +132,7 @@
     "inclusionai/ling-3.0-flash",
     "inclusionai/ling-3.1-flash",
     "inclusionai/ling-3.2-flash",
+    "inclusionai/lingsante-3.1-air-vl",
     "inference-net/schematron-v2-small",
     "inference-net/schematron-v2-turbo",
     "interfaze/interfaze-1.1-lite",
@@ -392,6 +393,7 @@
     "stealth/frantic-ferret",
     "stealth/glyph-cluster",
     "stepfun/step-5-preview",
+    "stepfun/step-5",
     "stepfun-ai/step-3.5-flash",
     "stepfun-ai/step-3.7-flash",
     "strandsagents/strands-decider-2b",
@@ -451,6 +453,7 @@
     "xiaomi/mimo-v2.6-flash",
     "xiaomi/mimo-v2.6-pro-ultraspeed",
     "xiaomi/mimo-v2.6-pro",
+    "xiaomi/xiaomi-ocr-0",
     "xingchen-agi/xing4.0-29b-a4b",
     "z-ai/glm-4.5-air",
     "z-ai/glm-4.5-flash",
@@ -471,6 +474,7 @@
     "z-ai/glm-5.4",
     "z-ai/glm-5",
     "z-ai/glm-5v-turbo",
+    "z-ai/glm-ocr",
     "google/gemini-flash-latest",
     "google/gemini-flash-lite-latest",
     "google/gemini-pro-latest",
@@ -1292,6 +1296,12 @@
       "context": 1000000
     },
     {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 262144
+    },
+    {
       "id": "inference-net/schematron-v2-small",
       "inPrice": 0.05,
       "outPrice": 0.23,
@@ -1551,8 +1561,8 @@
     },
     {
       "id": "minimax/minimax-m3.1-flash",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.15,
+      "outPrice": 0.6,
       "context": 1048576
     },
     {
@@ -1696,7 +1706,7 @@
     {
       "id": "moondream/moondream3.1-9b-a2b",
       "inPrice": 0.3,
-      "outPrice": 1,
+      "outPrice": 2.5,
       "context": 32768
     },
     {
@@ -2852,6 +2862,12 @@
       "context": 1048576
     },
     {
+      "id": "stepfun/step-5",
+      "inPrice": 1,
+      "outPrice": 2.7,
+      "context": 1000000
+    },
+    {
       "id": "stepfun-ai/step-3.5-flash",
       "inPrice": 0.1,
       "outPrice": 0.3,
@@ -2919,8 +2935,8 @@
     },
     {
       "id": "tencent/hy4-flash",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.07,
+      "outPrice": 0.281,
       "context": 1048576
     },
     {
@@ -3206,6 +3222,12 @@
       "context": 1050000
     },
     {
+      "id": "xiaomi/xiaomi-ocr-0",
+      "inPrice": 0.03,
+      "outPrice": 0.03,
+      "context": 8192
+    },
+    {
       "id": "xingchen-agi/xing4.0-29b-a4b",
       "inPrice": 0.22,
       "outPrice": 0.9,
@@ -3269,7 +3291,7 @@
       "id": "z-ai/glm-5.1",
       "inPrice": 0.9,
       "outPrice": 2.9,
-      "context": 204800
+      "context": 1048000
     },
     {
       "id": "z-ai/glm-5.2",
@@ -3324,6 +3346,12 @@
       "inPrice": 1.2,
       "outPrice": 4,
       "context": 202752
+    },
+    {
+      "id": "z-ai/glm-ocr",
+      "inPrice": 0.03,
+      "outPrice": 0.03,
+      "context": 8192
     },
     {
       "id": "google/gemini-flash-latest",
