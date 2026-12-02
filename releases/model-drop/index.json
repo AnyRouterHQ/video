@@ -1131,6 +1131,28 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-067b0278cc5b6c44dd75",
         "draft": true
       }
+    },
+    {
+      "id": "053-20261202-new-model-b25096826a",
+      "hash": "b25096826a",
+      "kind": "model-drop",
+      "label": "new-model",
+      "title": "amazon/ergo is live on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-12-02T04:33:58.724Z",
+      "commit": "7fa3bc7",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-053-20261202-new-model-b25096826a.mp4",
+          "cover": "renders/model-drop-053-20261202-new-model-b25096826a.png"
+        }
+      },
+      "source": "renders/model-drop-053-20261202-new-model-b25096826a-source.tar.gz",
+      "createdAt": "2026-12-02T04:33:58.731Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-28b55e50684b941cdc6a",
+        "draft": true
+      }
     }
   ]
 }

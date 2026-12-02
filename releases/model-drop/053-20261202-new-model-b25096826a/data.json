@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-12-02T04:30:34.705Z",
+  "mode": "diff",
+  "kind": "new-model",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 516,
+    "listed": 507,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 102,
+    "providerBackends": 102,
+    "free": 85
+  },
+  "pool": null,
+  "added": [
+    {
+      "id": "amazon/ergo",
+      "name": "Amazon Ergo",
+      "provider": "amazon",
+      "logo": null,
+      "context": 1000000,
+      "inPrice": 1,
+      "outPrice": 3,
+      "free": false,
+      "created": 1796083200,
+      "category": "text",
+      "excerpt": "Amazon Ergo is Amazon's open-weight agentic reasoning model for software engineering and enterprise workflows."
+    }
+  ],
+  "changed": [],
+  "removed": [],
+  "spotlight": {
+    "id": "amazon/ergo",
+    "name": "Amazon Ergo",
+    "provider": "amazon",
+    "logo": null,
+    "context": 1000000,
+    "inPrice": 1,
+    "outPrice": 3,
+    "free": false,
+    "created": 1796083200,
+    "category": "text",
+    "excerpt": "Amazon Ergo is Amazon's open-weight agentic reasoning model for software engineering and enterprise workflows."
+  },
+  "notable": true,
+  "label": "new-model",
+  "parts": [
+    "+amazon/ergo@1/3@1000000"
+  ]
+}

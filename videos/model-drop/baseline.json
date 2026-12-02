@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-11-30T20:15:37.839Z",
+  "acceptedAt": "2026-12-02T04:30:34.705Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -13,6 +13,7 @@
     "aion-labs/aion-3.5",
     "aion-labs/aion-rp-llama-3.1-8b",
     "aiteamvn/vietnamese-embedding",
+    "amazon/ergo",
     "amazon/nova-2-lite-v1",
     "amazon/nova-lite-v1",
     "amazon/nova-micro-v1",
@@ -580,6 +581,12 @@
       "inPrice": 0.01,
       "outPrice": 0,
       "context": 8000
+    },
+    {
+      "id": "amazon/ergo",
+      "inPrice": 1,
+      "outPrice": 3,
+      "context": 1000000
     },
     {
       "id": "amazon/nova-2-lite-v1",
