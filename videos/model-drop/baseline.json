@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-02T04:30:34.705Z",
+  "acceptedAt": "2026-12-03T09:04:14.815Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -3338,8 +3338,8 @@
     },
     {
       "id": "z-ai/glm-5.4",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 1.4,
+      "outPrice": 4.4,
       "context": 1048576
     },
     {
@@ -3464,8 +3464,8 @@
     },
     {
       "id": "z-ai/glm-latest",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 1.4,
+      "outPrice": 4.4,
       "context": 1048576
     },
     {
