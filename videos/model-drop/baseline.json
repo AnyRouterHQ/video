@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-03T09:04:14.815Z",
+  "acceptedAt": "2026-12-04T15:58:12.233Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -176,14 +176,17 @@
     "minimax/m2.7",
     "minimax/m2",
     "minimax/m3",
+    "minimax/m4",
     "minimax/minimax-m1",
     "minimax/minimax-m3.1-flash",
     "mistral/mistral-7b-instruct-v0.3",
     "mistralai/codestral-2508",
+    "mistralai/codestral-embed",
     "mistralai/devstral-2512",
     "mistralai/ministral-14b-2512",
     "mistralai/ministral-3b-2512",
     "mistralai/ministral-8b-2512",
+    "mistralai/mistral-embed",
     "mistralai/mistral-large-3",
     "mistralai/mistral-large-4",
     "mistralai/mistral-large",
@@ -279,6 +282,7 @@
     "openai/gpt-6-luna",
     "openai/gpt-6-sol-pro",
     "openai/gpt-6-sol",
+    "openai/gpt-6.1-sol-healthcare",
     "openai/gpt-6.1-sol-pro",
     "openai/gpt-6.1-sol",
     "openai/gpt-6.1-terra-pro",
@@ -286,6 +290,7 @@
     "openai/gpt-6.2-astra-healthcare",
     "openai/gpt-6.2-astra-pro",
     "openai/gpt-6.2-astra",
+    "openai/gpt-6.2-sol-healthcare",
     "openai/gpt-6.2-sol-pro",
     "openai/gpt-6.2-sol",
     "openai/gpt-oss-120b",
@@ -364,8 +369,10 @@
     "qwen/qwen3.8-max-prime",
     "qwen/qwen3.8-max",
     "qwen/qwen3.8-omni-flash",
+    "qwen/qwen4-35b-a3b",
     "qwen/qwen4-max",
     "recursive/flint-v1.0",
+    "recursive/flint-v1.1",
     "reflection/beam-1.0",
     "rekaai/reka-edge",
     "rekaai/reka-flash-3",
@@ -385,6 +392,7 @@
     "scaledown/classify-1",
     "scaledown/extract",
     "scaledown/summarize",
+    "scaledown/toolcall",
     "scira/amos-1-large",
     "scira/amos-1-mini",
     "scira/amos-1-small",
@@ -392,7 +400,6 @@
     "sentence-transformers/all-minilm",
     "snowflakeai/snowflake-arctic-embed",
     "stealth/frantic-ferret",
-    "stealth/glyph-cluster",
     "stepfun/step-5-preview",
     "stepfun/step-5",
     "stepfun-ai/step-3.5-flash",
@@ -451,6 +458,7 @@
     "xiaomi/mimo-v2-flash",
     "xiaomi/mimo-v2.5-pro",
     "xiaomi/mimo-v2.5",
+    "xiaomi/mimo-v2.6-flash-mopd",
     "xiaomi/mimo-v2.6-flash",
     "xiaomi/mimo-v2.6-pro-ultraspeed",
     "xiaomi/mimo-v2.6-pro",
@@ -542,8 +550,8 @@
     },
     {
       "id": "aion-labs/aion-2.0",
-      "inPrice": 0.88896,
-      "outPrice": 1.77792,
+      "inPrice": 0.8,
+      "outPrice": 1.6,
       "context": 131072
     },
     {
@@ -554,8 +562,8 @@
     },
     {
       "id": "aion-labs/aion-3.0",
-      "inPrice": 3.3336,
-      "outPrice": 6.6672,
+      "inPrice": 3,
+      "outPrice": 6,
       "context": 131072
     },
     {
@@ -572,8 +580,8 @@
     },
     {
       "id": "aion-labs/aion-rp-llama-3.1-8b",
-      "inPrice": 0.88896,
-      "outPrice": 1.77792,
+      "inPrice": 0.8,
+      "outPrice": 1.6,
       "context": 32768
     },
     {
@@ -584,20 +592,20 @@
     },
     {
       "id": "amazon/ergo",
-      "inPrice": 1,
-      "outPrice": 3,
+      "inPrice": 0.9,
+      "outPrice": 2.7,
       "context": 1000000
     },
     {
       "id": "amazon/nova-2-lite-v1",
-      "inPrice": 0.566712,
-      "outPrice": 4.7226,
+      "inPrice": 0.3,
+      "outPrice": 2.5,
       "context": 1000000
     },
     {
       "id": "amazon/nova-lite-v1",
-      "inPrice": 0.0661164,
-      "outPrice": 0.2644656,
+      "inPrice": 0.06,
+      "outPrice": 0.24,
       "context": 300000
     },
     {
@@ -614,8 +622,8 @@
     },
     {
       "id": "amazon/nova-pro-v1",
-      "inPrice": 0.8878488,
-      "outPrice": 3.5513952,
+      "inPrice": 0.8,
+      "outPrice": 3.2,
       "context": 300000
     },
     {
@@ -800,8 +808,8 @@
     },
     {
       "id": "baidu/ernie-5.5-flash-preview",
-      "inPrice": 0.28,
-      "outPrice": 1.13,
+      "inPrice": 0.15,
+      "outPrice": 0.6,
       "context": 1024000
     },
     {
@@ -836,8 +844,8 @@
     },
     {
       "id": "bytedance-seed/seed-1.6",
-      "inPrice": 0.36114,
-      "outPrice": 2.88912,
+      "inPrice": 0.25,
+      "outPrice": 2,
       "context": 262144
     },
     {
@@ -902,8 +910,8 @@
     },
     {
       "id": "cohere/command-r-plus-08-2024",
-      "inPrice": 3.1735872,
-      "outPrice": 15.8301552,
+      "inPrice": 2.5,
+      "outPrice": 10,
       "context": 128000
     },
     {
@@ -962,14 +970,14 @@
     },
     {
       "id": "deepseek/deepseek-chat-v3.1",
-      "inPrice": 0.22224,
-      "outPrice": 0.77784,
+      "inPrice": 0.21,
+      "outPrice": 0.79,
       "context": 163840
     },
     {
       "id": "deepseek/deepseek-chat",
-      "inPrice": 0.12188,
-      "outPrice": 0.51799,
+      "inPrice": 0.14,
+      "outPrice": 0.28,
       "context": 163840
     },
     {
@@ -980,8 +988,8 @@
     },
     {
       "id": "deepseek/deepseek-v3.1-terminus",
-      "inPrice": 0.2778,
-      "outPrice": 0.77784,
+      "inPrice": 0.27,
+      "outPrice": 0.95,
       "context": 163840
     },
     {
@@ -1250,8 +1258,8 @@
     },
     {
       "id": "inception/mercury-2",
-      "inPrice": 0.18057,
-      "outPrice": 0.54171,
+      "inPrice": 0.25,
+      "outPrice": 0.75,
       "context": 128000
     },
     {
@@ -1298,14 +1306,14 @@
     },
     {
       "id": "inclusionai/ling-3.2-flash",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.3,
+      "outPrice": 0.9,
       "context": 1000000
     },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.06,
+      "outPrice": 0.18,
       "context": 262144
     },
     {
@@ -1448,8 +1456,8 @@
     },
     {
       "id": "meta/llama-4-maverick",
-      "inPrice": 0.17756976,
-      "outPrice": 0.566712,
+      "inPrice": 0.15,
+      "outPrice": 0.6,
       "context": 524288
     },
     {
@@ -1532,8 +1540,8 @@
     },
     {
       "id": "microsoft/phi-4",
-      "inPrice": 0.077784,
-      "outPrice": 0.155568,
+      "inPrice": 0.07,
+      "outPrice": 0.14,
       "context": 16384
     },
     {
@@ -1561,6 +1569,12 @@
       "context": 1048576
     },
     {
+      "id": "minimax/m4",
+      "inPrice": 0.8,
+      "outPrice": 3.1,
+      "context": 1000000
+    },
+    {
       "id": "minimax/minimax-m1",
       "inPrice": 0.347067556,
       "outPrice": 2.2,
@@ -1580,9 +1594,15 @@
     },
     {
       "id": "mistralai/codestral-2508",
-      "inPrice": 0.33336,
-      "outPrice": 1.00008,
+      "inPrice": 0.3,
+      "outPrice": 0.9,
       "context": 256000
+    },
+    {
+      "id": "mistralai/codestral-embed",
+      "inPrice": 0.15,
+      "outPrice": 0,
+      "context": 8192
     },
     {
       "id": "mistralai/devstral-2512",
@@ -1592,21 +1612,27 @@
     },
     {
       "id": "mistralai/ministral-14b-2512",
-      "inPrice": 0.22224,
-      "outPrice": 0.22224,
+      "inPrice": 0.2,
+      "outPrice": 0.2,
       "context": 262144
     },
     {
       "id": "mistralai/ministral-3b-2512",
-      "inPrice": 0.11112,
-      "outPrice": 0.11112,
+      "inPrice": 0.1,
+      "outPrice": 0.1,
       "context": 131072
     },
     {
       "id": "mistralai/ministral-8b-2512",
-      "inPrice": 0.16668,
-      "outPrice": 0.16668,
+      "inPrice": 0.15,
+      "outPrice": 0.15,
       "context": 262144
+    },
+    {
+      "id": "mistralai/mistral-embed",
+      "inPrice": 0.1,
+      "outPrice": 0,
+      "context": 8192
     },
     {
       "id": "mistralai/mistral-large-3",
@@ -1622,8 +1648,8 @@
     },
     {
       "id": "mistralai/mistral-large",
-      "inPrice": 2.2290672,
-      "outPrice": 6.6683112,
+      "inPrice": 2,
+      "outPrice": 6,
       "context": 128000
     },
     {
@@ -1646,20 +1672,20 @@
     },
     {
       "id": "mistralai/mistral-nemo",
-      "inPrice": 0.0322248,
-      "outPrice": 0.033336,
+      "inPrice": 0.029,
+      "outPrice": 0.03,
       "context": 131072
     },
     {
       "id": "mistralai/mistral-saba",
-      "inPrice": 0.22101768,
-      "outPrice": 0.661164,
+      "inPrice": 0.2,
+      "outPrice": 0.6,
       "context": 32768
     },
     {
       "id": "mistralai/mistral-small-24b-instruct-2501",
-      "inPrice": 0.05556,
-      "outPrice": 0.088896,
+      "inPrice": 0.05,
+      "outPrice": 0.08,
       "context": 32768
     },
     {
@@ -1766,14 +1792,14 @@
     },
     {
       "id": "morph/morph-v3-fast",
-      "inPrice": 0.577824,
-      "outPrice": 0.866736,
+      "inPrice": 0.8,
+      "outPrice": 1.2,
       "context": 262144
     },
     {
       "id": "morph/morph-v3-large",
-      "inPrice": 0.850068,
-      "outPrice": 1.794588,
+      "inPrice": 0.9,
+      "outPrice": 1.9,
       "context": 262144
     },
     {
@@ -1856,7 +1882,7 @@
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
-      "inPrice": 0.085,
+      "inPrice": 0.075,
       "outPrice": 0.4,
       "context": 1048576
     },
@@ -1928,8 +1954,8 @@
     },
     {
       "id": "openai/gpt-3.5-turbo",
-      "inPrice": 1,
-      "outPrice": 2,
+      "inPrice": 0.5,
+      "outPrice": 1.5,
       "context": 4095
     },
     {
@@ -1952,8 +1978,8 @@
     },
     {
       "id": "openai/gpt-4",
-      "inPrice": 30,
-      "outPrice": 60,
+      "inPrice": 24,
+      "outPrice": 48,
       "context": 8191
     },
     {
@@ -1988,8 +2014,8 @@
     },
     {
       "id": "openai/gpt-5-pro",
-      "inPrice": 15,
-      "outPrice": 120,
+      "inPrice": 12,
+      "outPrice": 96,
       "context": 400000
     },
     {
@@ -2179,6 +2205,12 @@
       "context": 1050000
     },
     {
+      "id": "openai/gpt-6.1-sol-healthcare",
+      "inPrice": 2,
+      "outPrice": 10,
+      "context": 1050000
+    },
+    {
       "id": "openai/gpt-6.1-sol-pro",
       "inPrice": 2,
       "outPrice": 10,
@@ -2218,6 +2250,12 @@
       "id": "openai/gpt-6.2-astra",
       "inPrice": 4,
       "outPrice": 20,
+      "context": 1050000
+    },
+    {
+      "id": "openai/gpt-6.2-sol-healthcare",
+      "inPrice": 2,
+      "outPrice": 10,
       "context": 1050000
     },
     {
@@ -2396,8 +2434,8 @@
     },
     {
       "id": "perplexity/sonar-pro",
-      "inPrice": 3.56158149,
-      "outPrice": 17.807907446,
+      "inPrice": 3,
+      "outPrice": 15,
       "context": 200000
     },
     {
@@ -2408,8 +2446,8 @@
     },
     {
       "id": "perplexity/sonar",
-      "inPrice": 0.4875,
-      "outPrice": 4.875,
+      "inPrice": 1,
+      "outPrice": 1,
       "context": 127072
     },
     {
@@ -2420,8 +2458,8 @@
     },
     {
       "id": "poolside/laguna-xs-2.1",
-      "inPrice": 0.06348,
-      "outPrice": 0.12696,
+      "inPrice": 0.06,
+      "outPrice": 0.12,
       "context": 262144
     },
     {
@@ -2438,8 +2476,8 @@
     },
     {
       "id": "qwen/qwen-2.5-7b-instruct",
-      "inPrice": 0.047504224,
-      "outPrice": 0.118760561,
+      "inPrice": 0.1,
+      "outPrice": 0.2,
       "context": 32768
     },
     {
@@ -2474,8 +2512,8 @@
     },
     {
       "id": "qwen/qwen2.5-vl-72b-instruct",
-      "inPrice": 0.834581571,
-      "outPrice": 0.834581571,
+      "inPrice": 0.8,
+      "outPrice": 1,
       "context": 128000
     },
     {
@@ -2504,8 +2542,8 @@
     },
     {
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
-      "inPrice": 0.22224,
-      "outPrice": 0.5556,
+      "inPrice": 0.1,
+      "outPrice": 0.3,
       "context": 262144
     },
     {
@@ -2528,14 +2566,14 @@
     },
     {
       "id": "qwen/qwen3-coder-next",
-      "inPrice": 0.142524963,
-      "outPrice": 0.950166412,
+      "inPrice": 0.12,
+      "outPrice": 0.8,
       "context": 262144
     },
     {
       "id": "qwen/qwen3-coder",
-      "inPrice": 0.144456,
-      "outPrice": 0.5556,
+      "inPrice": 0.3,
+      "outPrice": 1,
       "context": 262144
     },
     {
@@ -2552,20 +2590,20 @@
     },
     {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
-      "inPrice": 0.108342,
-      "outPrice": 0.866736,
+      "inPrice": 0.09,
+      "outPrice": 1.1,
       "context": 262144
     },
     {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
-      "inPrice": 0.22224,
-      "outPrice": 0.977856,
+      "inPrice": 0.2,
+      "outPrice": 0.88,
       "context": 262144
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
-      "inPrice": 0.141678,
-      "outPrice": 0.566712,
+      "inPrice": 0.15,
+      "outPrice": 0.6,
       "context": 262144
     },
     {
@@ -2582,8 +2620,8 @@
     },
     {
       "id": "qwen/qwen3.5-122b-a10b",
-      "inPrice": 0.3,
-      "outPrice": 2.4,
+      "inPrice": 0.24,
+      "outPrice": 1.92,
       "context": 262144
     },
     {
@@ -2594,8 +2632,8 @@
     },
     {
       "id": "qwen/qwen3.5-35b-a3b",
-      "inPrice": 0.225,
-      "outPrice": 1.8,
+      "inPrice": 0.14,
+      "outPrice": 1,
       "context": 262144
     },
     {
@@ -2689,13 +2727,25 @@
       "context": 1000000
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "inPrice": 0.057,
+      "outPrice": 0.339,
+      "context": 1048576
+    },
+    {
       "id": "qwen/qwen4-max",
-      "inPrice": 1.5,
-      "outPrice": 4.5,
+      "inPrice": 1.413,
+      "outPrice": 4.24,
       "context": 1000000
     },
     {
       "id": "recursive/flint-v1.0",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 262144
+    },
+    {
+      "id": "recursive/flint-v1.1",
       "inPrice": 0,
       "outPrice": 0,
       "context": 262144
@@ -2815,6 +2865,12 @@
       "context": 1000000
     },
     {
+      "id": "scaledown/toolcall",
+      "inPrice": 0.05,
+      "outPrice": 0,
+      "context": 1000000
+    },
+    {
       "id": "scira/amos-1-large",
       "inPrice": 0,
       "outPrice": 0,
@@ -2857,12 +2913,6 @@
       "context": 1048576
     },
     {
-      "id": "stealth/glyph-cluster",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 256000
-    },
-    {
       "id": "stepfun/step-5-preview",
       "inPrice": 1,
       "outPrice": 2.7,
@@ -2882,8 +2932,8 @@
     },
     {
       "id": "stepfun-ai/step-3.7-flash",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.2,
+      "outPrice": 1.15,
       "context": 262144
     },
     {
@@ -2984,14 +3034,14 @@
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
-      "inPrice": 0.1,
-      "outPrice": 0.4,
+      "inPrice": 0.075,
+      "outPrice": 0.3,
       "context": 1048576
     },
     {
       "id": "thinkingmachines/inkling-2-small",
-      "inPrice": 0.3,
-      "outPrice": 1,
+      "inPrice": 0.15,
+      "outPrice": 0.5,
       "context": 1048576
     },
     {
@@ -3050,8 +3100,8 @@
     },
     {
       "id": "upstage/solar-mini4",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.05,
+      "outPrice": 0.2,
       "context": 524288
     },
     {
@@ -3146,8 +3196,8 @@
     },
     {
       "id": "x-ai/grok-4.1-fast-reasoning",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.2,
+      "outPrice": 0.5,
       "context": 131072
     },
     {
@@ -3211,6 +3261,12 @@
       "context": 1050000
     },
     {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "inPrice": 0.1587,
+      "outPrice": 0.44436,
+      "context": 1048576
+    },
+    {
       "id": "xiaomi/mimo-v2.6-flash",
       "inPrice": 0.1,
       "outPrice": 0.25,
@@ -3242,14 +3298,14 @@
     },
     {
       "id": "z-ai/glm-4.5-air",
-      "inPrice": 0.122232,
-      "outPrice": 0.672276,
+      "inPrice": 0.13,
+      "outPrice": 0.85,
       "context": 131072
     },
     {
       "id": "z-ai/glm-4.5-flash",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.1,
+      "outPrice": 0.1,
       "context": 128000
     },
     {
@@ -3260,8 +3316,8 @@
     },
     {
       "id": "z-ai/glm-4.5v",
-      "inPrice": 0.566712,
-      "outPrice": 1.700136,
+      "inPrice": 0.6,
+      "outPrice": 1.8,
       "context": 65536
     },
     {
@@ -3290,8 +3346,8 @@
     },
     {
       "id": "z-ai/glm-5-turbo",
-      "inPrice": 1.2,
-      "outPrice": 3.9996,
+      "inPrice": 0.73,
+      "outPrice": 3.19,
       "context": 256000
     },
     {
@@ -3350,8 +3406,8 @@
     },
     {
       "id": "z-ai/glm-5v-turbo",
-      "inPrice": 1.2,
-      "outPrice": 4,
+      "inPrice": 0.726,
+      "outPrice": 3.1946,
       "context": 202752
     },
     {
@@ -3512,9 +3568,9 @@
     },
     {
       "id": "minimax/minimax-latest",
-      "inPrice": 0.23,
-      "outPrice": 0.96,
-      "context": 1048576
+      "inPrice": 0.8,
+      "outPrice": 3.1,
+      "context": 1000000
     },
     {
       "id": "xiaomi/mimo-pro-latest",
@@ -3536,7 +3592,7 @@
     },
     {
       "id": "nvidia/nemotron-super-latest",
-      "inPrice": 0.085,
+      "inPrice": 0.075,
       "outPrice": 0.4,
       "context": 1048576
     },

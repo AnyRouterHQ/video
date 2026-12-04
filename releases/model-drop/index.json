@@ -1175,6 +1175,28 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-36ee251b0675864568c3",
         "draft": true
       }
+    },
+    {
+      "id": "055-20261204-models-pricing-ce37beb3eb",
+      "hash": "ce37beb3eb",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "9 new models: m4, qwen4-35b-a3b, flint-v1.1 +6 more",
+      "seconds": 20,
+      "renderedAt": "2026-12-04T16:01:50.530Z",
+      "commit": "438329d",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-055-20261204-models-pricing-ce37beb3eb.mp4",
+          "cover": "renders/model-drop-055-20261204-models-pricing-ce37beb3eb.png"
+        }
+      },
+      "source": "renders/model-drop-055-20261204-models-pricing-ce37beb3eb-source.tar.gz",
+      "createdAt": "2026-12-04T16:01:50.539Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-199fb38a921c21ef5f8b",
+        "draft": true
+      }
     }
   ]
 }

@@ -978,6 +978,32 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-76dc9a87c0aeb48d37d1",
         "draft": true
       }
+    },
+    {
+      "id": "040-20261204-2026-12-04-b5b9c04a8a",
+      "hash": "b5b9c04a8a",
+      "kind": "changelog",
+      "label": "2026-12-04",
+      "title": "Glyph Cluster disabled",
+      "seconds": 12,
+      "renderedAt": "2026-12-04T16:00:20.441Z",
+      "commit": "438329d",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a.mp4",
+          "cover": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a-portrait.mp4",
+          "cover": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a-portrait.png"
+        }
+      },
+      "source": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a-source.tar.gz",
+      "createdAt": "2026-12-04T16:00:20.448Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-2eb871d42e14431b627d",
+        "draft": true
+      }
     }
   ]
 }
