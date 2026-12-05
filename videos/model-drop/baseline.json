@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-04T15:58:12.233Z",
+  "acceptedAt": "2026-12-05T16:23:14.191Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -400,6 +400,7 @@
     "sentence-transformers/all-minilm",
     "snowflakeai/snowflake-arctic-embed",
     "stealth/frantic-ferret",
+    "stealth/tinsel-alpha",
     "stepfun/step-5-preview",
     "stepfun/step-5",
     "stepfun-ai/step-3.5-flash",
@@ -2656,8 +2657,8 @@
     },
     {
       "id": "qwen/qwen3.5-plus",
-      "inPrice": 0.4,
-      "outPrice": 2.4,
+      "inPrice": 0.36,
+      "outPrice": 2.21,
       "context": 1048576
     },
     {
@@ -2908,6 +2909,12 @@
     },
     {
       "id": "stealth/frantic-ferret",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 1048576
+    },
+    {
+      "id": "stealth/tinsel-alpha",
       "inPrice": 0,
       "outPrice": 0,
       "context": 1048576

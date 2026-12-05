@@ -1197,6 +1197,28 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-199fb38a921c21ef5f8b",
         "draft": true
       }
+    },
+    {
+      "id": "056-20261205-models-pricing-2c0742413f",
+      "hash": "2c0742413f",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "stealth/tinsel-alpha is now free on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-12-05T16:24:39.758Z",
+      "commit": "f1e66ee",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-056-20261205-models-pricing-2c0742413f.mp4",
+          "cover": "renders/model-drop-056-20261205-models-pricing-2c0742413f.png"
+        }
+      },
+      "source": "renders/model-drop-056-20261205-models-pricing-2c0742413f-source.tar.gz",
+      "createdAt": "2026-12-05T16:24:39.768Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-736d435ef62a094ca1c9",
+        "draft": true
+      }
     }
   ]
 }
