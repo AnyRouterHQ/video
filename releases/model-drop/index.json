@@ -1219,6 +1219,28 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-736d435ef62a094ca1c9",
         "draft": true
       }
+    },
+    {
+      "id": "057-20261207-models-pricing-134017ff2c",
+      "hash": "134017ff2c",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "7 new models: transcribe-2.0-nano, transcribe-2.0, flux-3.1-image +4 more",
+      "seconds": 20,
+      "renderedAt": "2026-12-07T20:50:41.612Z",
+      "commit": "a431492",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-057-20261207-models-pricing-134017ff2c.mp4",
+          "cover": "renders/model-drop-057-20261207-models-pricing-134017ff2c.png"
+        }
+      },
+      "source": "renders/model-drop-057-20261207-models-pricing-134017ff2c-source.tar.gz",
+      "createdAt": "2026-12-07T20:50:41.622Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-7fff23742ae02ac4f10a",
+        "draft": true
+      }
     }
   ]
 }

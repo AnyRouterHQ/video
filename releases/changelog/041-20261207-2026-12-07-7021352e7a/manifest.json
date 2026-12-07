@@ -1,0 +1,26 @@
+{
+  "id": "041-20261207-2026-12-07-7021352e7a",
+  "hash": "7021352e7a",
+  "kind": "changelog",
+  "label": "2026-12-07",
+  "title": "FLUX 3.1 Image, Embed English v3.0, Embed Multilingual v3.0 and 3 more added",
+  "seconds": 15.5,
+  "renderedAt": "2026-12-07T20:49:15.767Z",
+  "commit": "a431492",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/changelog-041-20261207-2026-12-07-7021352e7a.mp4",
+      "cover": "renders/changelog-041-20261207-2026-12-07-7021352e7a.png"
+    },
+    "portrait": {
+      "artifact": "renders/changelog-041-20261207-2026-12-07-7021352e7a-portrait.mp4",
+      "cover": "renders/changelog-041-20261207-2026-12-07-7021352e7a-portrait.png"
+    }
+  },
+  "source": "renders/changelog-041-20261207-2026-12-07-7021352e7a-source.tar.gz",
+  "createdAt": "2026-12-07T20:49:15.775Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-47d9a0d84803a0866ba1",
+    "draft": true
+  }
+}

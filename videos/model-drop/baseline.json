@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-05T16:23:14.191Z",
+  "acceptedAt": "2026-12-07T20:46:52.330Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -53,6 +53,7 @@
     "baidu/ernie-light-dt-1.0",
     "baselabs/bison-1",
     "baselabs/groundhog-1",
+    "black-forest-labs/flux-3.1-image",
     "bytedance/ui-tars-1.5-7b",
     "bytedance-seed/doubao-seed-2-1-pro-260628",
     "bytedance-seed/seed-1.6",
@@ -70,11 +71,16 @@
     "cohere/command-r7b-12-2024",
     "cohere/embed-5-fast",
     "cohere/embed-5-pro",
+    "cohere/embed-english-v3.0",
+    "cohere/embed-multilingual-v3.0",
+    "cohere/embed-v4.0",
     "cohere/north-mini-code",
     "cohere/rerank-multilingual-v3.0",
     "cohere/rerank-v3.5",
     "cohere/rerank-v4.0-fast",
     "cohere/rerank-v4.0-pro",
+    "cohere/transcribe-2.0-nano",
+    "cohere/transcribe-2.0",
     "convaiinnovations/laya",
     "deepseek/deepseek-chat-v3.1",
     "deepseek/deepseek-chat",
@@ -159,6 +165,7 @@
     "meta/llama-3.3-70b-instruct",
     "meta/llama-4-maverick",
     "meta/llama-4-scout-17b-16e-instruct",
+    "meta/llama-guard-3-8b",
     "meta/muse-ember",
     "meta/muse-glimmer-30b",
     "meta/muse-spark-1.1",
@@ -595,7 +602,7 @@
       "id": "amazon/ergo",
       "inPrice": 0.9,
       "outPrice": 2.7,
-      "context": 1000000
+      "context": 1048576
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -832,6 +839,12 @@
       "context": 131072
     },
     {
+      "id": "black-forest-labs/flux-3.1-image",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": null
+    },
+    {
       "id": "bytedance/ui-tars-1.5-7b",
       "inPrice": 0.1,
       "outPrice": 0.2,
@@ -934,6 +947,24 @@
       "context": 128000
     },
     {
+      "id": "cohere/embed-english-v3.0",
+      "inPrice": 0.1,
+      "outPrice": 0,
+      "context": 512
+    },
+    {
+      "id": "cohere/embed-multilingual-v3.0",
+      "inPrice": 0.1,
+      "outPrice": 0,
+      "context": 512
+    },
+    {
+      "id": "cohere/embed-v4.0",
+      "inPrice": 0.12,
+      "outPrice": 0,
+      "context": 128000
+    },
+    {
       "id": "cohere/north-mini-code",
       "inPrice": 0,
       "outPrice": 0,
@@ -962,6 +993,18 @@
       "inPrice": 2.5,
       "outPrice": 0,
       "context": 32768
+    },
+    {
+      "id": "cohere/transcribe-2.0-nano",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": null
+    },
+    {
+      "id": "cohere/transcribe-2.0",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": null
     },
     {
       "id": "convaiinnovations/laya",
@@ -1457,15 +1500,21 @@
     },
     {
       "id": "meta/llama-4-maverick",
-      "inPrice": 0.15,
-      "outPrice": 0.6,
-      "context": 524288
+      "inPrice": 0.17756976,
+      "outPrice": 0.566712,
+      "context": 1048576
     },
     {
       "id": "meta/llama-4-scout-17b-16e-instruct",
       "inPrice": 0.1,
       "outPrice": 0.3,
       "context": 1310720
+    },
+    {
+      "id": "meta/llama-guard-3-8b",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": null
     },
     {
       "id": "meta/muse-ember",
@@ -2957,8 +3006,8 @@
     },
     {
       "id": "subquadratic/subq-savant-1.4",
-      "inPrice": 0.1,
-      "outPrice": 0.5,
+      "inPrice": 0,
+      "outPrice": 0,
       "context": 4194304
     },
     {
@@ -3011,8 +3060,8 @@
     },
     {
       "id": "tencent/hy4",
-      "inPrice": 0.417,
-      "outPrice": 1.2505,
+      "inPrice": 0.3336,
+      "outPrice": 1.0004,
       "context": 1048576
     },
     {
@@ -3611,8 +3660,8 @@
     },
     {
       "id": "tencent/hy-latest",
-      "inPrice": 0.417,
-      "outPrice": 1.2505,
+      "inPrice": 0.3336,
+      "outPrice": 1.0004,
       "context": 1048576
     }
   ]
