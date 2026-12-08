@@ -1241,6 +1241,28 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-7fff23742ae02ac4f10a",
         "draft": true
       }
+    },
+    {
+      "id": "058-20261208-models-pricing-f28b19f87e",
+      "hash": "f28b19f87e",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "3 new models: d1.3-ultra, ling-3.2-air, daisyrose-27b",
+      "seconds": 20,
+      "renderedAt": "2026-12-08T19:33:37.544Z",
+      "commit": "2e5e306",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-058-20261208-models-pricing-f28b19f87e.mp4",
+          "cover": "renders/model-drop-058-20261208-models-pricing-f28b19f87e.png"
+        }
+      },
+      "source": "renders/model-drop-058-20261208-models-pricing-f28b19f87e-source.tar.gz",
+      "createdAt": "2026-12-08T19:33:37.551Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-b52dce4be4f34404a616",
+        "draft": true
+      }
     }
   ]
 }

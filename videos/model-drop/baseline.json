@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-07T20:46:52.330Z",
+  "acceptedAt": "2026-12-08T19:32:24.316Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -138,6 +138,7 @@
     "inclusionai/ling-3.0-flash-vl",
     "inclusionai/ling-3.0-flash",
     "inclusionai/ling-3.1-flash",
+    "inclusionai/ling-3.2-air",
     "inclusionai/ling-3.2-flash",
     "inclusionai/lingsante-3.1-air-vl",
     "inference-net/schematron-v2-small",
@@ -152,6 +153,7 @@
     "kt/midm-k-3.0-pro",
     "liquid/d1-ultra",
     "liquid/d1.2",
+    "liquid/d1.3-ultra",
     "liquid/d1",
     "liquid/lfm-2.5-2.6b",
     "liquid/lfm-2.5-24b-a2b",
@@ -378,6 +380,7 @@
     "qwen/qwen3.8-omni-flash",
     "qwen/qwen4-35b-a3b",
     "qwen/qwen4-max",
+    "radixark/daisyrose-27b",
     "recursive/flint-v1.0",
     "recursive/flint-v1.1",
     "reflection/beam-1.0",
@@ -1074,8 +1077,8 @@
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.015,
+      "outPrice": 0.06,
       "context": 1050000
     },
     {
@@ -1349,6 +1352,12 @@
       "context": 1000000
     },
     {
+      "id": "inclusionai/ling-3.2-air",
+      "inPrice": 0.5,
+      "outPrice": 1,
+      "context": 262144
+    },
+    {
       "id": "inclusionai/ling-3.2-flash",
       "inPrice": 0.3,
       "outPrice": 0.9,
@@ -1433,6 +1442,12 @@
       "context": 65536
     },
     {
+      "id": "liquid/d1.3-ultra",
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "context": 65536
+    },
+    {
       "id": "liquid/d1",
       "inPrice": 0,
       "outPrice": 0,
@@ -1476,8 +1491,8 @@
     },
     {
       "id": "meituan/longcat-2.5",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.3,
+      "outPrice": 1.18,
       "context": 1048576
     },
     {
@@ -1514,7 +1529,7 @@
       "id": "meta/llama-guard-3-8b",
       "inPrice": 0,
       "outPrice": 0,
-      "context": null
+      "context": 131072
     },
     {
       "id": "meta/muse-ember",
@@ -1524,8 +1539,8 @@
     },
     {
       "id": "meta/muse-glimmer-30b",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.25,
+      "outPrice": 1,
       "context": 131072
     },
     {
@@ -2789,6 +2804,12 @@
       "context": 1000000
     },
     {
+      "id": "radixark/daisyrose-27b",
+      "inPrice": 0.2,
+      "outPrice": 2.5,
+      "context": 262144
+    },
+    {
       "id": "recursive/flint-v1.0",
       "inPrice": 0,
       "outPrice": 0,
@@ -2802,8 +2823,8 @@
     },
     {
       "id": "reflection/beam-1.0",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.25,
+      "outPrice": 1,
       "context": 1048576
     },
     {
@@ -3444,8 +3465,8 @@
     },
     {
       "id": "z-ai/glm-5.3",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.06,
+      "outPrice": 0.22,
       "context": 1310720
     },
     {
