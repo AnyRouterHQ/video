@@ -1,0 +1,577 @@
+{
+  "generatedAt": "2026-12-04T15:58:12.232Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 524,
+    "listed": 515,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 102,
+    "providerBackends": 102,
+    "free": 77
+  },
+  "pool": {
+    "keys": 469,
+    "donors": 292,
+    "requests": 398913
+  },
+  "added": [
+    {
+      "id": "minimax/m4",
+      "name": "MiniMax M4",
+      "provider": "minimax",
+      "logo": "minimax-color.svg",
+      "context": 1000000,
+      "inPrice": 0.8,
+      "outPrice": 3.1,
+      "free": false,
+      "created": 1796256000,
+      "category": "multimodal",
+      "excerpt": "MiniMax M4 is MiniMax's flagship multimodal reasoning model with 2.74T total and 66B active parameters."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "logo": "qwen-color.svg",
+      "context": 1048576,
+      "inPrice": 0.057,
+      "outPrice": 0.339,
+      "free": false,
+      "created": 1796256000,
+      "category": "multimodal",
+      "excerpt": "Qwen4-35B-A3B is Alibaba's open-weight Qwen4 model: a native multimodal mixture-of-experts model with 35B total parameters and 3B activated per token, a native 1M-token context window, and thinking and non-thinking modes."
+    },
+    {
+      "id": "recursive/flint-v1.1",
+      "name": "Flint 1.1",
+      "provider": "recursive",
+      "logo": null,
+      "context": 262144,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1796169600,
+      "category": "text",
+      "excerpt": "Flint 1.1 is Recursive's updated open-weight mixture-of-experts model for coding agents, with 39.8B total and about 2.5B active parameters."
+    },
+    {
+      "id": "scaledown/toolcall",
+      "name": "Toolcall",
+      "provider": "ScaleDown",
+      "logo": null,
+      "context": 1000000,
+      "inPrice": 0.05,
+      "outPrice": 0,
+      "free": false,
+      "created": 1796083200,
+      "category": "text",
+      "excerpt": "Toolcall is ScaleDown's constrained tool-selection model."
+    },
+    {
+      "id": "openai/gpt-6.1-sol-healthcare",
+      "name": "GPT-6.1 Sol Healthcare",
+      "provider": "OpenAI",
+      "logo": "openai-color.svg",
+      "context": 1050000,
+      "inPrice": 2,
+      "outPrice": 10,
+      "free": false,
+      "created": 1795478400,
+      "category": "multimodal",
+      "excerpt": "GPT-6.1 Sol Healthcare is OpenAI's GPT-6.1 Sol set up for clinical questions, with web search over a dedicated index of medical sources."
+    },
+    {
+      "id": "openai/gpt-6.2-sol-healthcare",
+      "name": "GPT-6.2 Sol Healthcare",
+      "provider": "OpenAI",
+      "logo": "openai-color.svg",
+      "context": 1050000,
+      "inPrice": 2,
+      "outPrice": 10,
+      "free": false,
+      "created": 1795478400,
+      "category": "multimodal",
+      "excerpt": "GPT-6.2 Sol Healthcare is OpenAI's GPT-6.2 Sol set up for clinical questions, with web search over a dedicated index of medical sources."
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "name": "MiMo V2.6 Flash MOPD",
+      "provider": "Xiaomi",
+      "logo": "xiaomi-color.svg",
+      "context": 1048576,
+      "inPrice": 0.1587,
+      "outPrice": 0.44436,
+      "free": false,
+      "created": 1795392000,
+      "category": "text",
+      "excerpt": "MiMo V2.6 Flash MOPD is Xiaomi's open-weight MOPD2 upgrade of MiMo V2.6 Flash, a 309B-total, 15B-active mixture-of-experts model with a 1M-token context."
+    },
+    {
+      "id": "mistralai/codestral-embed",
+      "name": "Codestral Embed",
+      "provider": "Mistral AI",
+      "logo": "mistral-color.svg",
+      "context": 8192,
+      "inPrice": 0.15,
+      "outPrice": 0,
+      "free": false,
+      "created": 1748390400,
+      "category": "embedding",
+      "excerpt": "Codestral Embed is Mistral's embedding model for code and natural-language queries, built for code search and retrieval."
+    },
+    {
+      "id": "mistralai/mistral-embed",
+      "name": "Mistral Embed",
+      "provider": "Mistral AI",
+      "logo": "mistral-color.svg",
+      "context": 8192,
+      "inPrice": 0.1,
+      "outPrice": 0,
+      "free": false,
+      "created": 1702252800,
+      "category": "embedding",
+      "excerpt": "Mistral Embed is Mistral's general text embedding model for retrieval, clustering and classification."
+    }
+  ],
+  "changed": [
+    {
+      "id": "aion-labs/aion-2.0",
+      "from": "0.88896/1.77792@131072",
+      "to": "0.8/1.6@131072",
+      "kind": "price-cut"
+    },
+    {
+      "id": "aion-labs/aion-3.0",
+      "from": "3.3336/6.6672@131072",
+      "to": "3/6@131072",
+      "kind": "price-cut"
+    },
+    {
+      "id": "aion-labs/aion-rp-llama-3.1-8b",
+      "from": "0.88896/1.77792@32768",
+      "to": "0.8/1.6@32768",
+      "kind": "price-cut"
+    },
+    {
+      "id": "amazon/ergo",
+      "from": "1/3@1000000",
+      "to": "0.9/2.7@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "amazon/nova-2-lite-v1",
+      "from": "0.566712/4.7226@1000000",
+      "to": "0.3/2.5@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "amazon/nova-lite-v1",
+      "from": "0.0661164/0.2644656@300000",
+      "to": "0.06/0.24@300000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "amazon/nova-pro-v1",
+      "from": "0.8878488/3.5513952@300000",
+      "to": "0.8/3.2@300000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "from": "0.28/1.13@1024000",
+      "to": "0.15/0.6@1024000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "bytedance-seed/seed-1.6",
+      "from": "0.36114/2.88912@262144",
+      "to": "0.25/2@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "cohere/command-r-plus-08-2024",
+      "from": "3.1735872/15.8301552@128000",
+      "to": "2.5/10@128000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3.1",
+      "from": "0.22224/0.77784@163840",
+      "to": "0.21/0.79@163840",
+      "kind": "price-cut"
+    },
+    {
+      "id": "deepseek/deepseek-chat",
+      "from": "0.12188/0.51799@163840",
+      "to": "0.14/0.28@163840",
+      "kind": "price-cut"
+    },
+    {
+      "id": "deepseek/deepseek-v3.1-terminus",
+      "from": "0.2778/0.77784@163840",
+      "to": "0.27/0.95@163840",
+      "kind": "price-cut"
+    },
+    {
+      "id": "inception/mercury-2",
+      "from": "0.18057/0.54171@128000",
+      "to": "0.25/0.75@128000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "from": "0/0@1000000",
+      "to": "0.3/0.9@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "from": "0/0@262144",
+      "to": "0.06/0.18@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "meta/llama-4-maverick",
+      "from": "0.17756976/0.566712@524288",
+      "to": "0.15/0.6@524288",
+      "kind": "price-cut"
+    },
+    {
+      "id": "microsoft/phi-4",
+      "from": "0.077784/0.155568@16384",
+      "to": "0.07/0.14@16384",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mistralai/codestral-2508",
+      "from": "0.33336/1.00008@256000",
+      "to": "0.3/0.9@256000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mistralai/ministral-14b-2512",
+      "from": "0.22224/0.22224@262144",
+      "to": "0.2/0.2@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mistralai/ministral-3b-2512",
+      "from": "0.11112/0.11112@131072",
+      "to": "0.1/0.1@131072",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mistralai/ministral-8b-2512",
+      "from": "0.16668/0.16668@262144",
+      "to": "0.15/0.15@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mistralai/mistral-large",
+      "from": "2.2290672/6.6683112@128000",
+      "to": "2/6@128000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mistralai/mistral-nemo",
+      "from": "0.0322248/0.033336@131072",
+      "to": "0.029/0.03@131072",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mistralai/mistral-saba",
+      "from": "0.22101768/0.661164@32768",
+      "to": "0.2/0.6@32768",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mistralai/mistral-small-24b-instruct-2501",
+      "from": "0.05556/0.088896@32768",
+      "to": "0.05/0.08@32768",
+      "kind": "price-cut"
+    },
+    {
+      "id": "morph/morph-v3-fast",
+      "from": "0.577824/0.866736@262144",
+      "to": "0.8/1.2@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "morph/morph-v3-large",
+      "from": "0.850068/1.794588@262144",
+      "to": "0.9/1.9@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "from": "0.085/0.4@1048576",
+      "to": "0.075/0.4@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "openai/gpt-3.5-turbo",
+      "from": "1/2@4095",
+      "to": "0.5/1.5@4095",
+      "kind": "price-cut"
+    },
+    {
+      "id": "openai/gpt-4",
+      "from": "30/60@8191",
+      "to": "24/48@8191",
+      "kind": "price-cut"
+    },
+    {
+      "id": "openai/gpt-5-pro",
+      "from": "15/120@400000",
+      "to": "12/96@400000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "perplexity/sonar-pro",
+      "from": "3.56158149/17.807907446@200000",
+      "to": "3/15@200000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "perplexity/sonar",
+      "from": "0.4875/4.875@127072",
+      "to": "1/1@127072",
+      "kind": "price-cut"
+    },
+    {
+      "id": "poolside/laguna-xs-2.1",
+      "from": "0.06348/0.12696@262144",
+      "to": "0.06/0.12@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen-2.5-7b-instruct",
+      "from": "0.047504224/0.118760561@32768",
+      "to": "0.1/0.2@32768",
+      "kind": "price-rise"
+    },
+    {
+      "id": "qwen/qwen2.5-vl-72b-instruct",
+      "from": "0.834581571/0.834581571@128000",
+      "to": "0.8/1@128000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "from": "0.22224/0.5556@262144",
+      "to": "0.1/0.3@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen3-coder-next",
+      "from": "0.142524963/0.950166412@262144",
+      "to": "0.12/0.8@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen3-coder",
+      "from": "0.144456/0.5556@262144",
+      "to": "0.3/1@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "qwen/qwen3-next-80b-a3b-instruct",
+      "from": "0.108342/0.866736@262144",
+      "to": "0.09/1.1@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "from": "0.22224/0.977856@262144",
+      "to": "0.2/0.88@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct",
+      "from": "0.141678/0.566712@262144",
+      "to": "0.15/0.6@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "qwen/qwen3.5-122b-a10b",
+      "from": "0.3/2.4@262144",
+      "to": "0.24/1.92@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "from": "0.225/1.8@262144",
+      "to": "0.14/1@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "from": "1.5/4.5@1000000",
+      "to": "1.413/4.24@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "stepfun-ai/step-3.7-flash",
+      "from": "0/0@262144",
+      "to": "0.2/1.15@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini",
+      "from": "0.1/0.4@1048576",
+      "to": "0.075/0.3@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "from": "0.3/1@1048576",
+      "to": "0.15/0.5@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "upstage/solar-mini4",
+      "from": "0/0@524288",
+      "to": "0.05/0.2@524288",
+      "kind": "price-rise"
+    },
+    {
+      "id": "x-ai/grok-4.1-fast-reasoning",
+      "from": "0/0@131072",
+      "to": "0.2/0.5@131072",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-4.5-air",
+      "from": "0.122232/0.672276@131072",
+      "to": "0.13/0.85@131072",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-4.5-flash",
+      "from": "0/0@128000",
+      "to": "0.1/0.1@128000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-4.5v",
+      "from": "0.566712/1.700136@65536",
+      "to": "0.6/1.8@65536",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-5-turbo",
+      "from": "1.2/3.9996@256000",
+      "to": "0.73/3.19@256000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "z-ai/glm-5v-turbo",
+      "from": "1.2/4@202752",
+      "to": "0.726/3.1946@202752",
+      "kind": "price-cut"
+    },
+    {
+      "id": "minimax/minimax-latest",
+      "from": "0.23/0.96@1048576",
+      "to": "0.8/3.1@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "nvidia/nemotron-super-latest",
+      "from": "0.085/0.4@1048576",
+      "to": "0.075/0.4@1048576",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [
+    "stealth/glyph-cluster"
+  ],
+  "spotlight": {
+    "id": "minimax/m4",
+    "name": "MiniMax M4",
+    "provider": "minimax",
+    "logo": "minimax-color.svg",
+    "context": 1000000,
+    "inPrice": 0.8,
+    "outPrice": 3.1,
+    "free": false,
+    "created": 1796256000,
+    "category": "multimodal",
+    "excerpt": "MiniMax M4 is MiniMax's flagship multimodal reasoning model with 2.74T total and 66B active parameters."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+minimax/m4@0.8/3.1@1000000",
+    "+qwen/qwen4-35b-a3b@0.057/0.339@1048576",
+    "+recursive/flint-v1.1@0/0@262144",
+    "+scaledown/toolcall@0.05/0@1000000",
+    "+openai/gpt-6.1-sol-healthcare@2/10@1050000",
+    "+openai/gpt-6.2-sol-healthcare@2/10@1050000",
+    "+xiaomi/mimo-v2.6-flash-mopd@0.1587/0.44436@1048576",
+    "+mistralai/codestral-embed@0.15/0@8192",
+    "+mistralai/mistral-embed@0.1/0@8192",
+    "~aion-labs/aion-2.0 0.88896/1.77792@131072->0.8/1.6@131072",
+    "~aion-labs/aion-3.0 3.3336/6.6672@131072->3/6@131072",
+    "~aion-labs/aion-rp-llama-3.1-8b 0.88896/1.77792@32768->0.8/1.6@32768",
+    "~amazon/ergo 1/3@1000000->0.9/2.7@1000000",
+    "~amazon/nova-2-lite-v1 0.566712/4.7226@1000000->0.3/2.5@1000000",
+    "~amazon/nova-lite-v1 0.0661164/0.2644656@300000->0.06/0.24@300000",
+    "~amazon/nova-pro-v1 0.8878488/3.5513952@300000->0.8/3.2@300000",
+    "~baidu/ernie-5.5-flash-preview 0.28/1.13@1024000->0.15/0.6@1024000",
+    "~bytedance-seed/seed-1.6 0.36114/2.88912@262144->0.25/2@262144",
+    "~cohere/command-r-plus-08-2024 3.1735872/15.8301552@128000->2.5/10@128000",
+    "~deepseek/deepseek-chat-v3.1 0.22224/0.77784@163840->0.21/0.79@163840",
+    "~deepseek/deepseek-chat 0.12188/0.51799@163840->0.14/0.28@163840",
+    "~deepseek/deepseek-v3.1-terminus 0.2778/0.77784@163840->0.27/0.95@163840",
+    "~inception/mercury-2 0.18057/0.54171@128000->0.25/0.75@128000",
+    "~inclusionai/ling-3.2-flash 0/0@1000000->0.3/0.9@1000000",
+    "~inclusionai/lingsante-3.1-air-vl 0/0@262144->0.06/0.18@262144",
+    "~meta/llama-4-maverick 0.17756976/0.566712@524288->0.15/0.6@524288",
+    "~microsoft/phi-4 0.077784/0.155568@16384->0.07/0.14@16384",
+    "~mistralai/codestral-2508 0.33336/1.00008@256000->0.3/0.9@256000",
+    "~mistralai/ministral-14b-2512 0.22224/0.22224@262144->0.2/0.2@262144",
+    "~mistralai/ministral-3b-2512 0.11112/0.11112@131072->0.1/0.1@131072",
+    "~mistralai/ministral-8b-2512 0.16668/0.16668@262144->0.15/0.15@262144",
+    "~mistralai/mistral-large 2.2290672/6.6683112@128000->2/6@128000",
+    "~mistralai/mistral-nemo 0.0322248/0.033336@131072->0.029/0.03@131072",
+    "~mistralai/mistral-saba 0.22101768/0.661164@32768->0.2/0.6@32768",
+    "~mistralai/mistral-small-24b-instruct-2501 0.05556/0.088896@32768->0.05/0.08@32768",
+    "~morph/morph-v3-fast 0.577824/0.866736@262144->0.8/1.2@262144",
+    "~morph/morph-v3-large 0.850068/1.794588@262144->0.9/1.9@262144",
+    "~nvidia/nemotron-3-super-120b-a12b 0.085/0.4@1048576->0.075/0.4@1048576",
+    "~openai/gpt-3.5-turbo 1/2@4095->0.5/1.5@4095",
+    "~openai/gpt-4 30/60@8191->24/48@8191",
+    "~openai/gpt-5-pro 15/120@400000->12/96@400000",
+    "~perplexity/sonar-pro 3.56158149/17.807907446@200000->3/15@200000",
+    "~perplexity/sonar 0.4875/4.875@127072->1/1@127072",
+    "~poolside/laguna-xs-2.1 0.06348/0.12696@262144->0.06/0.12@262144",
+    "~qwen/qwen-2.5-7b-instruct 0.047504224/0.118760561@32768->0.1/0.2@32768",
+    "~qwen/qwen2.5-vl-72b-instruct 0.834581571/0.834581571@128000->0.8/1@128000",
+    "~qwen/qwen3-30b-a3b-instruct-2507 0.22224/0.5556@262144->0.1/0.3@262144",
+    "~qwen/qwen3-coder-next 0.142524963/0.950166412@262144->0.12/0.8@262144",
+    "~qwen/qwen3-coder 0.144456/0.5556@262144->0.3/1@262144",
+    "~qwen/qwen3-next-80b-a3b-instruct 0.108342/0.866736@262144->0.09/1.1@262144",
+    "~qwen/qwen3-vl-235b-a22b-instruct 0.22224/0.977856@262144->0.2/0.88@262144",
+    "~qwen/qwen3-vl-30b-a3b-instruct 0.141678/0.566712@262144->0.15/0.6@262144",
+    "~qwen/qwen3.5-122b-a10b 0.3/2.4@262144->0.24/1.92@262144",
+    "~qwen/qwen3.5-35b-a3b 0.225/1.8@262144->0.14/1@262144",
+    "~qwen/qwen4-max 1.5/4.5@1000000->1.413/4.24@1000000",
+    "~stepfun-ai/step-3.7-flash 0/0@262144->0.2/1.15@262144",
+    "~thinkingmachines/inkling-2-mini 0.1/0.4@1048576->0.075/0.3@1048576",
+    "~thinkingmachines/inkling-2-small 0.3/1@1048576->0.15/0.5@1048576",
+    "~upstage/solar-mini4 0/0@524288->0.05/0.2@524288",
+    "~x-ai/grok-4.1-fast-reasoning 0/0@131072->0.2/0.5@131072",
+    "~z-ai/glm-4.5-air 0.122232/0.672276@131072->0.13/0.85@131072",
+    "~z-ai/glm-4.5-flash 0/0@128000->0.1/0.1@128000",
+    "~z-ai/glm-4.5v 0.566712/1.700136@65536->0.6/1.8@65536",
+    "~z-ai/glm-5-turbo 1.2/3.9996@256000->0.73/3.19@256000",
+    "~z-ai/glm-5v-turbo 1.2/4@202752->0.726/3.1946@202752",
+    "~minimax/minimax-latest 0.23/0.96@1048576->0.8/3.1@1000000",
+    "~nvidia/nemotron-super-latest 0.085/0.4@1048576->0.075/0.4@1048576",
+    "-stealth/glyph-cluster"
+  ]
+}

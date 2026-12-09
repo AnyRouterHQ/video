@@ -384,6 +384,885 @@
       "published": {
         "github": "https://github.com/anyrouter-dev/video/releases/tag/model-drop-018-20261025-models-pricing-7c617b51ae"
       }
+    },
+    {
+      "id": "019-20261027-models-pricing-65c2c1b78c",
+      "hash": "65c2c1b78c",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "openai/gpt-6.1-terra is live on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-10-27T13:16:23.124Z",
+      "commit": "8a09cb7",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-019-20261027-models-pricing-65c2c1b78c.mp4",
+          "cover": "renders/model-drop-019-20261027-models-pricing-65c2c1b78c.png"
+        }
+      },
+      "source": "renders/model-drop-019-20261027-models-pricing-65c2c1b78c-source.tar.gz",
+      "createdAt": "2026-10-27T13:16:23.128Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/model-drop-019-20261027-models-pricing-65c2c1b78c"
+      }
+    },
+    {
+      "id": "020-20261028-models-pricing-8a74ada075",
+      "hash": "8a74ada075",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "2 new models: ornith-1.5-122b, pareto-26.10",
+      "seconds": 20,
+      "renderedAt": "2026-10-28T14:05:50.812Z",
+      "commit": "de3226c",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-020-20261028-models-pricing-8a74ada075.mp4",
+          "cover": "renders/model-drop-020-20261028-models-pricing-8a74ada075.png"
+        }
+      },
+      "source": "renders/model-drop-020-20261028-models-pricing-8a74ada075-source.tar.gz",
+      "createdAt": "2026-10-28T14:05:50.816Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-0991cf5617ba9d4833c5",
+        "draft": true
+      }
+    },
+    {
+      "id": "021-20261029-models-pricing-75b00da50c",
+      "hash": "75b00da50c",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "26 new models: particle-1, gpt-6.1-terra-pro, d3-ultra +23 more",
+      "seconds": 20,
+      "renderedAt": "2026-10-29T14:25:21.976Z",
+      "commit": "0649f7c",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-021-20261029-models-pricing-75b00da50c.mp4",
+          "cover": "renders/model-drop-021-20261029-models-pricing-75b00da50c.png"
+        }
+      },
+      "source": "renders/model-drop-021-20261029-models-pricing-75b00da50c-source.tar.gz",
+      "createdAt": "2026-10-29T14:25:21.985Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-2b4e57a9b868eaa692d5",
+        "draft": true
+      }
+    },
+    {
+      "id": "022-20261030-models-pricing-911d17e1e6",
+      "hash": "911d17e1e6",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "3 new models: ultramarine-1-flash, clef, moondream3-preview",
+      "seconds": 20,
+      "renderedAt": "2026-10-30T14:15:19.734Z",
+      "commit": "69e6180",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-022-20261030-models-pricing-911d17e1e6.mp4",
+          "cover": "renders/model-drop-022-20261030-models-pricing-911d17e1e6.png"
+        }
+      },
+      "source": "renders/model-drop-022-20261030-models-pricing-911d17e1e6-source.tar.gz",
+      "createdAt": "2026-10-30T14:15:19.744Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-10371a37e5466e69d191",
+        "draft": true
+      }
+    },
+    {
+      "id": "023-20261031-models-pricing-da3fc84069",
+      "hash": "da3fc84069",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "5 new models: classify-1, extract, summarize +2 more",
+      "seconds": 20,
+      "renderedAt": "2026-10-31T13:42:39.217Z",
+      "commit": "fae8a6b",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-023-20261031-models-pricing-da3fc84069.mp4",
+          "cover": "renders/model-drop-023-20261031-models-pricing-da3fc84069.png"
+        }
+      },
+      "source": "renders/model-drop-023-20261031-models-pricing-da3fc84069-source.tar.gz",
+      "createdAt": "2026-10-31T13:42:39.222Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-d64f4638aba8322c364f",
+        "draft": true
+      }
+    },
+    {
+      "id": "024-20261101-price-cut-1b35490e07",
+      "hash": "1b35490e07",
+      "kind": "model-drop",
+      "label": "price-cut",
+      "title": "Price drop: qwen3.8-27b down 55%",
+      "seconds": 20,
+      "renderedAt": "2026-11-01T14:18:28.304Z",
+      "commit": "3799148",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-024-20261101-price-cut-1b35490e07.mp4",
+          "cover": "renders/model-drop-024-20261101-price-cut-1b35490e07.png"
+        }
+      },
+      "source": "renders/model-drop-024-20261101-price-cut-1b35490e07-source.tar.gz",
+      "createdAt": "2026-11-01T14:18:28.313Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-225d94adc1ed00df9e7e",
+        "draft": true
+      }
+    },
+    {
+      "id": "025-20261102-models-pricing-c0c33ba02a",
+      "hash": "c0c33ba02a",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "4 new models: aion-3.5, hy-mt2-1.8b, aion-3.0-mini +1 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-02T17:11:06.214Z",
+      "commit": "b7f220c",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-025-20261102-models-pricing-c0c33ba02a.mp4",
+          "cover": "renders/model-drop-025-20261102-models-pricing-c0c33ba02a.png"
+        }
+      },
+      "source": "renders/model-drop-025-20261102-models-pricing-c0c33ba02a-source.tar.gz",
+      "createdAt": "2026-11-02T17:11:06.223Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-9d64df56fb5263c953fb",
+        "draft": true
+      }
+    },
+    {
+      "id": "026-20261103-models-pricing-b02d1876d8",
+      "hash": "b02d1876d8",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "4 new models: longcat-2.5, glm-5.3-flashx-legal, pareto-26.9 +1 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-03T15:15:00.091Z",
+      "commit": "2055792",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-026-20261103-models-pricing-b02d1876d8.mp4",
+          "cover": "renders/model-drop-026-20261103-models-pricing-b02d1876d8.png"
+        }
+      },
+      "source": "renders/model-drop-026-20261103-models-pricing-b02d1876d8-source.tar.gz",
+      "createdAt": "2026-11-03T15:15:00.101Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-d290cc81217d8e7f65f0",
+        "draft": true
+      }
+    },
+    {
+      "id": "027-20261104-models-pricing-951738b17b",
+      "hash": "951738b17b",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "2 new models: hy4, crouton-alpha",
+      "seconds": 20,
+      "renderedAt": "2026-11-04T15:28:47.225Z",
+      "commit": "c7c75fd",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-027-20261104-models-pricing-951738b17b.mp4",
+          "cover": "renders/model-drop-027-20261104-models-pricing-951738b17b.png"
+        }
+      },
+      "source": "renders/model-drop-027-20261104-models-pricing-951738b17b-source.tar.gz",
+      "createdAt": "2026-11-04T15:28:47.232Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-01566b078deb19513c77",
+        "draft": true
+      }
+    },
+    {
+      "id": "028-20261105-price-cut-9bda0a0060",
+      "hash": "9bda0a0060",
+      "kind": "model-drop",
+      "label": "price-cut",
+      "title": "Price drop: deepseek-v3.2-exp down 5%",
+      "seconds": 20,
+      "renderedAt": "2026-11-05T15:30:15.818Z",
+      "commit": "ecdc102",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-028-20261105-price-cut-9bda0a0060.mp4",
+          "cover": "renders/model-drop-028-20261105-price-cut-9bda0a0060.png"
+        }
+      },
+      "source": "renders/model-drop-028-20261105-price-cut-9bda0a0060-source.tar.gz",
+      "createdAt": "2026-11-05T15:30:15.824Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-32e47a29d929e60eeee4",
+        "draft": true
+      }
+    },
+    {
+      "id": "029-20261106-models-pricing-c5d268199a",
+      "hash": "c5d268199a",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "55 new models: glide-27b, gpt-6-cyber, embed-5-fast +52 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-06T15:09:02.641Z",
+      "commit": "1c4ef26",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-029-20261106-models-pricing-c5d268199a.mp4",
+          "cover": "renders/model-drop-029-20261106-models-pricing-c5d268199a.png"
+        }
+      },
+      "source": "renders/model-drop-029-20261106-models-pricing-c5d268199a-source.tar.gz",
+      "createdAt": "2026-11-06T15:09:02.646Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-a76d4afedafff08e0e0c",
+        "draft": true
+      }
+    },
+    {
+      "id": "030-20261107-models-pricing-97fc5f9300",
+      "hash": "97fc5f9300",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "13 new -latest aliases on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-11-07T14:04:31.876Z",
+      "commit": "789899e",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-030-20261107-models-pricing-97fc5f9300.mp4",
+          "cover": "renders/model-drop-030-20261107-models-pricing-97fc5f9300.png"
+        }
+      },
+      "source": "renders/model-drop-030-20261107-models-pricing-97fc5f9300-source.tar.gz",
+      "createdAt": "2026-11-07T14:04:31.883Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-c6666949b4252e816a65",
+        "draft": true
+      }
+    },
+    {
+      "id": "031-20261108-models-pricing-e8ecd0d0e9",
+      "hash": "e8ecd0d0e9",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "3 new models: decisions-fast, inkling-2-small, ampersand-v0.1",
+      "seconds": 20,
+      "renderedAt": "2026-11-08T14:21:13.212Z",
+      "commit": "601ac5a",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-031-20261108-models-pricing-e8ecd0d0e9.mp4",
+          "cover": "renders/model-drop-031-20261108-models-pricing-e8ecd0d0e9.png"
+        }
+      },
+      "source": "renders/model-drop-031-20261108-models-pricing-e8ecd0d0e9-source.tar.gz",
+      "createdAt": "2026-11-08T14:21:13.221Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-3011a261b12a5daf8c77",
+        "draft": true
+      }
+    },
+    {
+      "id": "032-20261109-models-pricing-5ab24846b3",
+      "hash": "5ab24846b3",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "4 new models: frantic-ferret, embeddinggemma-2, qwen2.5-coder-0.5b-instruct +1 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-09T17:34:14.026Z",
+      "commit": "b228b79",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-032-20261109-models-pricing-5ab24846b3.mp4",
+          "cover": "renders/model-drop-032-20261109-models-pricing-5ab24846b3.png"
+        }
+      },
+      "source": "renders/model-drop-032-20261109-models-pricing-5ab24846b3-source.tar.gz",
+      "createdAt": "2026-11-09T17:34:14.032Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-1d3bb5b5600b18159ff2",
+        "draft": true
+      }
+    },
+    {
+      "id": "033-20261110-models-pricing-ce0af60ee2",
+      "hash": "ce0af60ee2",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "10 new models: claude-fable-5-2, muse-ember, drex-max-finance +7 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-10T15:40:38.003Z",
+      "commit": "fcd88fd",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-033-20261110-models-pricing-ce0af60ee2.mp4",
+          "cover": "renders/model-drop-033-20261110-models-pricing-ce0af60ee2.png"
+        }
+      },
+      "source": "renders/model-drop-033-20261110-models-pricing-ce0af60ee2-source.tar.gz",
+      "createdAt": "2026-11-10T15:40:38.012Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-804b52967a1b149388e3",
+        "draft": true
+      }
+    },
+    {
+      "id": "034-20261111-models-pricing-9c9ea3816a",
+      "hash": "9c9ea3816a",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "4 new models: ernie-5.5-flash-preview, gemini-4-carbon, midm-k-3.0-pro +1 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-11T15:17:41.351Z",
+      "commit": "3475207",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-034-20261111-models-pricing-9c9ea3816a.mp4",
+          "cover": "renders/model-drop-034-20261111-models-pricing-9c9ea3816a.png"
+        }
+      },
+      "source": "renders/model-drop-034-20261111-models-pricing-9c9ea3816a-source.tar.gz",
+      "createdAt": "2026-11-11T15:17:41.359Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-e9af72d80e9a0a3365d9",
+        "draft": true
+      }
+    },
+    {
+      "id": "035-20261112-new-models-e5667b69ae",
+      "hash": "e5667b69ae",
+      "kind": "model-drop",
+      "label": "new-models",
+      "title": "3 new models: gemini-decision-1, subq-snap-1.2, nex-n2.6",
+      "seconds": 20,
+      "renderedAt": "2026-11-12T16:03:33.006Z",
+      "commit": "392fecd",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-035-20261112-new-models-e5667b69ae.mp4",
+          "cover": "renders/model-drop-035-20261112-new-models-e5667b69ae.png"
+        }
+      },
+      "source": "renders/model-drop-035-20261112-new-models-e5667b69ae-source.tar.gz",
+      "createdAt": "2026-11-12T16:03:33.016Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-8f1d66730470f6bc7247",
+        "draft": true
+      }
+    },
+    {
+      "id": "036-20261113-new-models-e43ee2c296",
+      "hash": "e43ee2c296",
+      "kind": "model-drop",
+      "label": "new-models",
+      "title": "3 new models: gemini-4-hydrogen, pplx-decider-flash-v1.3, pplx-decider-v1.3",
+      "seconds": 20,
+      "renderedAt": "2026-11-13T15:26:13.742Z",
+      "commit": "ed45186",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-036-20261113-new-models-e43ee2c296.mp4",
+          "cover": "renders/model-drop-036-20261113-new-models-e43ee2c296.png"
+        }
+      },
+      "source": "renders/model-drop-036-20261113-new-models-e43ee2c296-source.tar.gz",
+      "createdAt": "2026-11-13T15:26:13.750Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-c877a7a3aa28e375ef98",
+        "draft": true
+      }
+    },
+    {
+      "id": "037-20261114-models-pricing-ddcb62ddb5",
+      "hash": "ddcb62ddb5",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "qwen/qwen4-max is live on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-11-14T14:13:01.368Z",
+      "commit": "66e26ae",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-037-20261114-models-pricing-ddcb62ddb5.mp4",
+          "cover": "renders/model-drop-037-20261114-models-pricing-ddcb62ddb5.png"
+        }
+      },
+      "source": "renders/model-drop-037-20261114-models-pricing-ddcb62ddb5-source.tar.gz",
+      "createdAt": "2026-11-14T14:13:01.376Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-8de671b9070ce06fcde4",
+        "draft": true
+      }
+    },
+    {
+      "id": "038-20261115-models-pricing-7280197868",
+      "hash": "7280197868",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "4 new models: ernie-light-dt-1.0, ripple-65b-preview, lfm-3-1.7b +1 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-15T14:50:04.314Z",
+      "commit": "2126073",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-038-20261115-models-pricing-7280197868.mp4",
+          "cover": "renders/model-drop-038-20261115-models-pricing-7280197868.png"
+        }
+      },
+      "source": "renders/model-drop-038-20261115-models-pricing-7280197868-source.tar.gz",
+      "createdAt": "2026-11-15T14:50:04.321Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-00e75bc872caa94e6aad",
+        "draft": true
+      }
+    },
+    {
+      "id": "039-20261116-models-pricing-d2dde85629",
+      "hash": "d2dde85629",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "tencent/hy4-flash is live on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-11-16T17:05:48.371Z",
+      "commit": "29eb119",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-039-20261116-models-pricing-d2dde85629.mp4",
+          "cover": "renders/model-drop-039-20261116-models-pricing-d2dde85629.png"
+        }
+      },
+      "source": "renders/model-drop-039-20261116-models-pricing-d2dde85629-source.tar.gz",
+      "createdAt": "2026-11-16T17:05:48.378Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-e30566a29e7f48c94899",
+        "draft": true
+      }
+    },
+    {
+      "id": "040-20261117-models-pricing-f981a94e90",
+      "hash": "f981a94e90",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "3 new models: sage-s2.1-flash, d1.2-ultra, d1.2",
+      "seconds": 20,
+      "renderedAt": "2026-11-17T16:58:11.185Z",
+      "commit": "6cf0b51",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-040-20261117-models-pricing-f981a94e90.mp4",
+          "cover": "renders/model-drop-040-20261117-models-pricing-f981a94e90.png"
+        }
+      },
+      "source": "renders/model-drop-040-20261117-models-pricing-f981a94e90-source.tar.gz",
+      "createdAt": "2026-11-17T16:58:11.192Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-c5c411cebfa2af23be00",
+        "draft": true
+      }
+    },
+    {
+      "id": "041-20261118-models-pricing-59a576d068",
+      "hash": "59a576d068",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "48 new models: microsoft-decision-1.1, gpt-6.2-astra-pro, gpt-6.2-astra +45 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-18T16:32:54.679Z",
+      "commit": "91a4ad6",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-041-20261118-models-pricing-59a576d068.mp4",
+          "cover": "renders/model-drop-041-20261118-models-pricing-59a576d068.png"
+        }
+      },
+      "source": "renders/model-drop-041-20261118-models-pricing-59a576d068-source.tar.gz",
+      "createdAt": "2026-11-18T16:32:54.686Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-e56e7939668ffc59fac1",
+        "draft": true
+      }
+    },
+    {
+      "id": "042-20261119-new-model-459c3f191c",
+      "hash": "459c3f191c",
+      "kind": "model-drop",
+      "label": "new-model",
+      "title": "google/gemini-4-neon is live on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-11-19T16:37:28.037Z",
+      "commit": "bafc464",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-042-20261119-new-model-459c3f191c.mp4",
+          "cover": "renders/model-drop-042-20261119-new-model-459c3f191c.png"
+        }
+      },
+      "source": "renders/model-drop-042-20261119-new-model-459c3f191c-source.tar.gz",
+      "createdAt": "2026-11-19T16:37:28.044Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-623a34d1b8e089d3b020",
+        "draft": true
+      }
+    },
+    {
+      "id": "043-20261120-price-cut-0d39babb41",
+      "hash": "0d39babb41",
+      "kind": "model-drop",
+      "label": "price-cut",
+      "title": "Price drop: deepseek-v4.1-flash down 63%",
+      "seconds": 20,
+      "renderedAt": "2026-11-20T16:11:22.841Z",
+      "commit": "e23f9b5",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-043-20261120-price-cut-0d39babb41.mp4",
+          "cover": "renders/model-drop-043-20261120-price-cut-0d39babb41.png"
+        }
+      },
+      "source": "renders/model-drop-043-20261120-price-cut-0d39babb41-source.tar.gz",
+      "createdAt": "2026-11-20T16:11:22.849Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-6adf7d3ebc9031673cbf",
+        "draft": true
+      }
+    },
+    {
+      "id": "044-20261121-models-pricing-581f6aa70f",
+      "hash": "581f6aa70f",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "3 new models: bison-1, groundhog-1, inkling-2-mini",
+      "seconds": 20,
+      "renderedAt": "2026-11-21T15:27:14.932Z",
+      "commit": "7c0df78",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-044-20261121-models-pricing-581f6aa70f.mp4",
+          "cover": "renders/model-drop-044-20261121-models-pricing-581f6aa70f.png"
+        }
+      },
+      "source": "renders/model-drop-044-20261121-models-pricing-581f6aa70f-source.tar.gz",
+      "createdAt": "2026-11-21T15:27:14.940Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-ed461991899a3c6f4704",
+        "draft": true
+      }
+    },
+    {
+      "id": "045-20261122-models-pricing-b2b5df1ca6",
+      "hash": "b2b5df1ca6",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "2 new models: interfaze-1.1-lite, interfaze-1",
+      "seconds": 20,
+      "renderedAt": "2026-11-22T15:21:04.208Z",
+      "commit": "7b8f1e4",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-045-20261122-models-pricing-b2b5df1ca6.mp4",
+          "cover": "renders/model-drop-045-20261122-models-pricing-b2b5df1ca6.png"
+        }
+      },
+      "source": "renders/model-drop-045-20261122-models-pricing-b2b5df1ca6-source.tar.gz",
+      "createdAt": "2026-11-22T15:21:04.214Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-2f71623edffae22d7907",
+        "draft": true
+      }
+    },
+    {
+      "id": "046-20261123-models-pricing-88df312930",
+      "hash": "88df312930",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "2 new models: glm-5.4, sarvam-105b",
+      "seconds": 20,
+      "renderedAt": "2026-11-23T19:18:33.499Z",
+      "commit": "bdf28e1",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-046-20261123-models-pricing-88df312930.mp4",
+          "cover": "renders/model-drop-046-20261123-models-pricing-88df312930.png"
+        }
+      },
+      "source": "renders/model-drop-046-20261123-models-pricing-88df312930-source.tar.gz",
+      "createdAt": "2026-11-23T19:18:33.508Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-6c23d83f06fe9a8d5770",
+        "draft": true
+      }
+    },
+    {
+      "id": "047-20261124-price-rise-7b8a8258d6",
+      "hash": "7b8a8258d6",
+      "kind": "model-drop",
+      "label": "price-rise",
+      "title": "Pricing update: gpt-5.6-luna",
+      "seconds": 20,
+      "renderedAt": "2026-11-24T18:55:22.916Z",
+      "commit": "209242c",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-047-20261124-price-rise-7b8a8258d6.mp4",
+          "cover": "renders/model-drop-047-20261124-price-rise-7b8a8258d6.png"
+        }
+      },
+      "source": "renders/model-drop-047-20261124-price-rise-7b8a8258d6-source.tar.gz",
+      "createdAt": "2026-11-24T18:55:22.920Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-a298830ea4e8fb45e5bb",
+        "draft": true
+      }
+    },
+    {
+      "id": "048-20261125-new-models-ea440b5a2d",
+      "hash": "ea440b5a2d",
+      "kind": "model-drop",
+      "label": "new-models",
+      "title": "4 new models: solar-mini-4-5, solar-pro-4-contributor, gpt-6.2-astra-healthcare +1 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-25T18:02:51.535Z",
+      "commit": "969aca6",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-048-20261125-new-models-ea440b5a2d.mp4",
+          "cover": "renders/model-drop-048-20261125-new-models-ea440b5a2d.png"
+        }
+      },
+      "source": "renders/model-drop-048-20261125-new-models-ea440b5a2d-source.tar.gz",
+      "createdAt": "2026-11-25T18:02:51.545Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-c436515aa05820fd9545",
+        "draft": true
+      }
+    },
+    {
+      "id": "049-20261126-models-pricing-c19b89c50c",
+      "hash": "c19b89c50c",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "nace-ai/drex-max-v1.2 is live on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-11-26T17:46:44.780Z",
+      "commit": "b2f5c84",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-049-20261126-models-pricing-c19b89c50c.mp4",
+          "cover": "renders/model-drop-049-20261126-models-pricing-c19b89c50c.png"
+        }
+      },
+      "source": "renders/model-drop-049-20261126-models-pricing-c19b89c50c-source.tar.gz",
+      "createdAt": "2026-11-26T17:46:44.787Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-070c5af45da9014b5121",
+        "draft": true
+      }
+    },
+    {
+      "id": "050-20261127-new-model-35a0546982",
+      "hash": "35a0546982",
+      "kind": "model-drop",
+      "label": "new-model",
+      "title": "antdigital/lingdt-decision-fast-1.0 is now free on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-11-27T17:29:41.348Z",
+      "commit": "9c5825f",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-050-20261127-new-model-35a0546982.mp4",
+          "cover": "renders/model-drop-050-20261127-new-model-35a0546982.png"
+        }
+      },
+      "source": "renders/model-drop-050-20261127-new-model-35a0546982-source.tar.gz",
+      "createdAt": "2026-11-27T17:29:41.355Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-47640397a3f8cdcca29a",
+        "draft": true
+      }
+    },
+    {
+      "id": "051-20261128-models-pricing-739de9ee49",
+      "hash": "739de9ee49",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "mistralai/pixtral-large is live on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-11-28T16:12:54.908Z",
+      "commit": "d54844b",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-051-20261128-models-pricing-739de9ee49.mp4",
+          "cover": "renders/model-drop-051-20261128-models-pricing-739de9ee49.png"
+        }
+      },
+      "source": "renders/model-drop-051-20261128-models-pricing-739de9ee49-source.tar.gz",
+      "createdAt": "2026-11-28T16:12:54.915Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-8017fbf7b0e54e055ef9",
+        "draft": true
+      }
+    },
+    {
+      "id": "052-20261130-models-pricing-e33eeaaab3",
+      "hash": "e33eeaaab3",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "4 new models: step-5, glm-ocr, lingsante-3.1-air-vl +1 more",
+      "seconds": 20,
+      "renderedAt": "2026-11-30T20:16:38.790Z",
+      "commit": "451f6da",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-052-20261130-models-pricing-e33eeaaab3.mp4",
+          "cover": "renders/model-drop-052-20261130-models-pricing-e33eeaaab3.png"
+        }
+      },
+      "source": "renders/model-drop-052-20261130-models-pricing-e33eeaaab3-source.tar.gz",
+      "createdAt": "2026-11-30T20:16:38.797Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-067b0278cc5b6c44dd75",
+        "draft": true
+      }
+    },
+    {
+      "id": "053-20261202-new-model-b25096826a",
+      "hash": "b25096826a",
+      "kind": "model-drop",
+      "label": "new-model",
+      "title": "amazon/ergo is live on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-12-02T04:33:58.724Z",
+      "commit": "7fa3bc7",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-053-20261202-new-model-b25096826a.mp4",
+          "cover": "renders/model-drop-053-20261202-new-model-b25096826a.png"
+        }
+      },
+      "source": "renders/model-drop-053-20261202-new-model-b25096826a-source.tar.gz",
+      "createdAt": "2026-12-02T04:33:58.731Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-28b55e50684b941cdc6a",
+        "draft": true
+      }
+    },
+    {
+      "id": "054-20261203-price-rise-56c82bb32f",
+      "hash": "56c82bb32f",
+      "kind": "model-drop",
+      "label": "price-rise",
+      "title": "Pricing update: glm-5.4",
+      "seconds": 20,
+      "renderedAt": "2026-12-03T09:05:28.806Z",
+      "commit": "09b1e4a",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-054-20261203-price-rise-56c82bb32f.mp4",
+          "cover": "renders/model-drop-054-20261203-price-rise-56c82bb32f.png"
+        }
+      },
+      "source": "renders/model-drop-054-20261203-price-rise-56c82bb32f-source.tar.gz",
+      "createdAt": "2026-12-03T09:05:28.811Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-36ee251b0675864568c3",
+        "draft": true
+      }
+    },
+    {
+      "id": "055-20261204-models-pricing-ce37beb3eb",
+      "hash": "ce37beb3eb",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "9 new models: m4, qwen4-35b-a3b, flint-v1.1 +6 more",
+      "seconds": 20,
+      "renderedAt": "2026-12-04T16:01:50.530Z",
+      "commit": "438329d",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-055-20261204-models-pricing-ce37beb3eb.mp4",
+          "cover": "renders/model-drop-055-20261204-models-pricing-ce37beb3eb.png"
+        }
+      },
+      "source": "renders/model-drop-055-20261204-models-pricing-ce37beb3eb-source.tar.gz",
+      "createdAt": "2026-12-04T16:01:50.539Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-199fb38a921c21ef5f8b",
+        "draft": true
+      }
+    },
+    {
+      "id": "056-20261205-models-pricing-2c0742413f",
+      "hash": "2c0742413f",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "stealth/tinsel-alpha is now free on AnyRouter",
+      "seconds": 20,
+      "renderedAt": "2026-12-05T16:24:39.758Z",
+      "commit": "f1e66ee",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-056-20261205-models-pricing-2c0742413f.mp4",
+          "cover": "renders/model-drop-056-20261205-models-pricing-2c0742413f.png"
+        }
+      },
+      "source": "renders/model-drop-056-20261205-models-pricing-2c0742413f-source.tar.gz",
+      "createdAt": "2026-12-05T16:24:39.768Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-736d435ef62a094ca1c9",
+        "draft": true
+      }
+    },
+    {
+      "id": "057-20261207-models-pricing-134017ff2c",
+      "hash": "134017ff2c",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "7 new models: transcribe-2.0-nano, transcribe-2.0, flux-3.1-image +4 more",
+      "seconds": 20,
+      "renderedAt": "2026-12-07T20:50:41.612Z",
+      "commit": "a431492",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-057-20261207-models-pricing-134017ff2c.mp4",
+          "cover": "renders/model-drop-057-20261207-models-pricing-134017ff2c.png"
+        }
+      },
+      "source": "renders/model-drop-057-20261207-models-pricing-134017ff2c-source.tar.gz",
+      "createdAt": "2026-12-07T20:50:41.622Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-7fff23742ae02ac4f10a",
+        "draft": true
+      }
+    },
+    {
+      "id": "058-20261208-models-pricing-f28b19f87e",
+      "hash": "f28b19f87e",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "3 new models: d1.3-ultra, ling-3.2-air, daisyrose-27b",
+      "seconds": 20,
+      "renderedAt": "2026-12-08T19:33:37.544Z",
+      "commit": "2e5e306",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-058-20261208-models-pricing-f28b19f87e.mp4",
+          "cover": "renders/model-drop-058-20261208-models-pricing-f28b19f87e.png"
+        }
+      },
+      "source": "renders/model-drop-058-20261208-models-pricing-f28b19f87e-source.tar.gz",
+      "createdAt": "2026-12-08T19:33:37.551Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-b52dce4be4f34404a616",
+        "draft": true
+      }
     }
   ]
 }

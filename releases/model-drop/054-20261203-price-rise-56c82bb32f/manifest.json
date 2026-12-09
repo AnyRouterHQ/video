@@ -1,0 +1,22 @@
+{
+  "id": "054-20261203-price-rise-56c82bb32f",
+  "hash": "56c82bb32f",
+  "kind": "model-drop",
+  "label": "price-rise",
+  "title": "Pricing update: glm-5.4",
+  "seconds": 20,
+  "renderedAt": "2026-12-03T09:05:28.806Z",
+  "commit": "09b1e4a",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-054-20261203-price-rise-56c82bb32f.mp4",
+      "cover": "renders/model-drop-054-20261203-price-rise-56c82bb32f.png"
+    }
+  },
+  "source": "renders/model-drop-054-20261203-price-rise-56c82bb32f-source.tar.gz",
+  "createdAt": "2026-12-03T09:05:28.811Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-36ee251b0675864568c3",
+    "draft": true
+  }
+}

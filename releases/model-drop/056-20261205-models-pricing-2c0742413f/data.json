@@ -1,0 +1,63 @@
+{
+  "generatedAt": "2026-12-05T16:23:14.191Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 525,
+    "listed": 516,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 102,
+    "providerBackends": 102,
+    "free": 78
+  },
+  "pool": {
+    "keys": 474,
+    "donors": 296,
+    "requests": 407339
+  },
+  "added": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "provider": "stealth",
+      "logo": "stealth.svg",
+      "context": 1048576,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1796342400,
+      "category": "multimodal",
+      "excerpt": "Tinsel Alpha is a small stealth-preview language model for scalable coding and agent workflows, focused on repeated coding subtasks, tool calling and high-volume cost-sensitive tasks."
+    }
+  ],
+  "changed": [
+    {
+      "id": "qwen/qwen3.5-plus",
+      "from": "0.4/2.4@1048576",
+      "to": "0.36/2.21@1048576",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "stealth/tinsel-alpha",
+    "name": "Tinsel Alpha",
+    "provider": "stealth",
+    "logo": "stealth.svg",
+    "context": 1048576,
+    "inPrice": 0,
+    "outPrice": 0,
+    "free": true,
+    "created": 1796342400,
+    "category": "multimodal",
+    "excerpt": "Tinsel Alpha is a small stealth-preview language model for scalable coding and agent workflows, focused on repeated coding subtasks, tool calling and high-volume cost-sensitive tasks."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+stealth/tinsel-alpha@0/0@1048576",
+    "~qwen/qwen3.5-plus 0.4/2.4@1048576->0.36/2.21@1048576"
+  ]
+}

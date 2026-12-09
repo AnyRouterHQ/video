@@ -24,6 +24,10 @@ Output lands in `renders/`.
 | `model-drop` | models added to the catalog, and price moves | [`/api/v1/models`](https://anyrouter.dev/api/v1/models?all=1), diffed against a baseline | nightly |
 | `changelog` | one day of changelog entries | the *Model releases* section of [`/llms.txt`](https://anyrouter.dev/llms.txt) | nightly |
 | `use-case` | one short silent film per use case, for its page on anyrouter.dev/use-cases. Each use case is its own release | [`/use-cases.json`](https://anyrouter.dev/use-cases.json) | on demand |
+| `artifacts-launch-day1` | the Artifacts launch-day film (38 s), HyperFrames page from `build.py`; screenshots of public pages with sample data | its own files; `python3 build.py 16x9\|9x16 > index.html`, then render | on demand, not a CLI kind |
+| `relay-intro` | narrated `anyr relay` intro, HyperFrames page from `build.py`; `facts.md` is its claim ledger | its own files; needs `narration.wav` (kept out of git, see its `.gitignore`) and the segment and word timing JSON, which is missing from the source folder | on demand, not a CLI kind |
+| `artifacts-intro` | AnyRouter Artifacts: the narrated intro film and the 7-episode series (`series.md`), Remotion project in `remotion/` | `facts.md` (the shipped `anyr` CLI and the Artifacts API docs) | on demand, not a CLI kind |
+| `launch-recap-2026-11` | the launch recap (AnyRouter turns 3 months), Remotion project in `remotion/`, ElevenLabs voice-over; renders with `render_d5.sh` | its claim ledger `facts.md` and the raw reads in `facts-data/` stay local (private product repo and D1 numbers) | on demand, not a CLI kind |
 
 Every kind is a folder under `videos/` with a `kind.mjs`. Adding a fifth means
 adding a folder — nothing in the engine changes. The contract is the header of
@@ -222,21 +226,40 @@ repo, and by hand (pick a kind, optionally force). One job:
    OpenCode reads the facts and the brief and writes `.build/<kind>/plan.json`:
    which items lead, the copy, or `limit: 0` to decline. Skipped without
    `OPENCODE_API_KEY`, and it can never fail the build.
-4. **render → publish → accept**, one kind at a time. One kind failing does not
-   stop the others. Kokoro is installed for the voice-over first (optional),
-   and the `ANYROUTER_API_KEY` repository secret, when set, polishes a new
-   voice-over script.
+4. **render → draft → accept**, one kind at a time (`--publish --draft
+   --no-youtube`). Each film lands on a **draft** GitHub Release, and a
+   posting.anyrouter.dev draft folder per film goes in the `posting-drafts`
+   artifact. One kind failing does not stop the others. Kokoro is installed for
+   the voice-over first (optional), and the `ANYROUTER_API_KEY` repository
+   secret, when set, polishes a new voice-over script.
 5. **record** — one commit with the ledger and the baseline.
 
-Releases and commits only happen on `main`. A run on a branch renders and keeps
+Nothing this job does is public. The owner reviews the draft Release and
+presses Publish, pushes the posting draft with the AnyRouter repo's
+`npx tsx scripts/posting-draft.ts <folder>`, and dispatches `youtube.yml`. The job
+holds no YouTube credentials; `lib/publish.mjs` refuses a YouTube upload or a
+non-draft Release on a `schedule` or `repository_dispatch` run, and
+`lib/unattended.test.mjs` fails CI if a workflow could do either.
+
+posting.anyrouter.dev dispatches this workflow with `requested_by: posting`.
+That run gets the same draft-only rules, and refuses `regen` and `force`. Each
+folder in `posting-drafts` holds `posting.json` (schema
+`anyrouter.posting-film/v1`, written by `lib/handoff.mjs`): the draft posting
+imports (its `AgentDraft` JSON, keyed on the Release tag), the film's file
+name, sha256, size and frame, the cover, and the model ids. posting reads it
+out of the artifact, so keep the artifact name and the `<tag>/posting.json`
+layout.
+
+Draft Releases and commits only happen on `main`. A run on a branch renders and keeps
 the mp4 as a workflow artifact.
 
 By hand, the `regen` input (a release id, or `all`, with a kind) re-renders
 released films instead and replaces their Release assets.
 
-**`youtube.yml`** — by hand, with a kind and a release id: uploads each film of
-that release that is not on YouTube yet (an upload that failed, or a portrait
-film a regen added) and commits the links.
+**`youtube.yml`** — by the owner only, with a kind and a release id: uploads each
+film of that release that is not on YouTube yet as a **private** video, and
+commits the links. The owner makes a video public in YouTube Studio.
+`YT_PRIVACY` accepts only `private` or `unlisted`.
 
 **`ci.yml`** — on pull requests and pushes that touch the code: the unit tests,
 then the HyperFrames checker on each kind built from its committed fixture.

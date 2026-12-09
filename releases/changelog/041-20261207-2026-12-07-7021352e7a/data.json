@@ -1,0 +1,19 @@
+{
+  "notable": true,
+  "label": "2026-12-07",
+  "parts": [
+    "2026-12-07-catalog"
+  ],
+  "date": "2026-12-07",
+  "entries": [
+    {
+      "slug": "2026-12-07-catalog",
+      "date": "2026-12-07",
+      "title": "FLUX 3.1 Image, Embed English v3.0, Embed Multilingual v3.0 and 3 more added",
+      "summary": "6 models from 2 providers joined the catalog the week of 2026-12-07.",
+      "link": "https://anyrouter.dev/blog/releases/2026-12-07-catalog",
+      "type": "added"
+    }
+  ],
+  "total": 1
+}

@@ -1,0 +1,175 @@
+{
+  "generatedAt": "2026-12-07T20:46:52.330Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 532,
+    "listed": 523,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 103,
+    "providerBackends": 103,
+    "free": 83
+  },
+  "pool": {
+    "keys": 511,
+    "donors": 331,
+    "requests": 422619
+  },
+  "added": [
+    {
+      "id": "cohere/transcribe-2.0-nano",
+      "name": "Transcribe 2.0 Nano",
+      "provider": "Cohere",
+      "logo": "cohere-color.svg",
+      "context": null,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1796601600,
+      "category": "audio",
+      "excerpt": "Transcribe 2.0 Nano is the small, faster tier of Cohere's open-weight Transcribe 2.0 speech-to-text family, released under Apache 2.0."
+    },
+    {
+      "id": "cohere/transcribe-2.0",
+      "name": "Transcribe 2.0",
+      "provider": "Cohere",
+      "logo": "cohere-color.svg",
+      "context": null,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1796601600,
+      "category": "audio",
+      "excerpt": "Transcribe 2.0 is Cohere's open-weight speech-to-text model, released under Apache 2.0."
+    },
+    {
+      "id": "black-forest-labs/flux-3.1-image",
+      "name": "FLUX 3.1 Image",
+      "provider": "Black Forest Labs",
+      "logo": "black-forest-labs.svg",
+      "context": null,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1796256000,
+      "category": "image",
+      "excerpt": "FLUX 3.1 Image is Black Forest Labs' model for generating and editing images from a text prompt."
+    },
+    {
+      "id": "cohere/embed-v4.0",
+      "name": "Embed v4.0",
+      "provider": "Cohere",
+      "logo": "cohere-color.svg",
+      "context": 128000,
+      "inPrice": 0.12,
+      "outPrice": 0,
+      "free": false,
+      "created": 1744675200,
+      "category": "embedding",
+      "excerpt": "Embed v4.0 is Cohere's embedding model for business search."
+    },
+    {
+      "id": "meta/llama-guard-3-8b",
+      "name": "Llama Guard 3 8B",
+      "provider": "meta",
+      "logo": "meta-color.svg",
+      "context": null,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1737504000,
+      "category": "text",
+      "excerpt": "Llama Guard 3 8B is Meta's content safety classifier, a fine-tuned Llama-3.1-8B model."
+    },
+    {
+      "id": "cohere/embed-english-v3.0",
+      "name": "Embed English v3.0",
+      "provider": "Cohere",
+      "logo": "cohere-color.svg",
+      "context": 512,
+      "inPrice": 0.1,
+      "outPrice": 0,
+      "free": false,
+      "created": 1698883200,
+      "category": "embedding",
+      "excerpt": "Embed English v3.0 is Cohere's English text embedding model."
+    },
+    {
+      "id": "cohere/embed-multilingual-v3.0",
+      "name": "Embed Multilingual v3.0",
+      "provider": "Cohere",
+      "logo": "cohere-color.svg",
+      "context": 512,
+      "inPrice": 0.1,
+      "outPrice": 0,
+      "free": false,
+      "created": 1698883200,
+      "category": "embedding",
+      "excerpt": "Embed Multilingual v3.0 is Cohere's multilingual text embedding model."
+    }
+  ],
+  "changed": [
+    {
+      "id": "amazon/ergo",
+      "from": "0.9/2.7@1000000",
+      "to": "0.9/2.7@1048576",
+      "kind": "context"
+    },
+    {
+      "id": "meta/llama-4-maverick",
+      "from": "0.15/0.6@524288",
+      "to": "0.17756976/0.566712@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.4",
+      "from": "0.1/0.5@4194304",
+      "to": "0/0@4194304",
+      "kind": "price-cut"
+    },
+    {
+      "id": "tencent/hy4",
+      "from": "0.417/1.2505@1048576",
+      "to": "0.3336/1.0004@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "tencent/hy-latest",
+      "from": "0.417/1.2505@1048576",
+      "to": "0.3336/1.0004@1048576",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "cohere/transcribe-2.0-nano",
+    "name": "Transcribe 2.0 Nano",
+    "provider": "Cohere",
+    "logo": "cohere-color.svg",
+    "context": null,
+    "inPrice": 0,
+    "outPrice": 0,
+    "free": true,
+    "created": 1796601600,
+    "category": "audio",
+    "excerpt": "Transcribe 2.0 Nano is the small, faster tier of Cohere's open-weight Transcribe 2.0 speech-to-text family, released under Apache 2.0."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+cohere/transcribe-2.0-nano@0/0@x",
+    "+cohere/transcribe-2.0@0/0@x",
+    "+black-forest-labs/flux-3.1-image@0/0@x",
+    "+cohere/embed-v4.0@0.12/0@128000",
+    "+meta/llama-guard-3-8b@0/0@x",
+    "+cohere/embed-english-v3.0@0.1/0@512",
+    "+cohere/embed-multilingual-v3.0@0.1/0@512",
+    "~amazon/ergo 0.9/2.7@1000000->0.9/2.7@1048576",
+    "~meta/llama-4-maverick 0.15/0.6@524288->0.17756976/0.566712@1048576",
+    "~subquadratic/subq-savant-1.4 0.1/0.5@4194304->0/0@4194304",
+    "~tencent/hy4 0.417/1.2505@1048576->0.3336/1.0004@1048576",
+    "~tencent/hy-latest 0.417/1.2505@1048576->0.3336/1.0004@1048576"
+  ]
+}

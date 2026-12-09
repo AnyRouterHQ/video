@@ -1,0 +1,19 @@
+{
+  "notable": true,
+  "label": "2026-12-04",
+  "parts": [
+    "2026-12-04-disabled"
+  ],
+  "date": "2026-12-04",
+  "entries": [
+    {
+      "slug": "2026-12-04-disabled",
+      "date": "2026-12-04",
+      "title": "Glyph Cluster disabled",
+      "summary": "The stealth preview has ended. The detail page stays for history and usage; the id is unlisted and the API answers with model_ended (owner, 2026-11-17).",
+      "link": "https://anyrouter.dev/blog/releases/2026-12-04-disabled",
+      "type": "disabled"
+    }
+  ],
+  "total": 1
+}

@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-12-08T19:32:24.315Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 535,
+    "listed": 526,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 104,
+    "providerBackends": 104,
+    "free": 78
+  },
+  "pool": {
+    "keys": 550,
+    "donors": 363,
+    "requests": 427422
+  },
+  "added": [
+    {
+      "id": "liquid/d1.3-ultra",
+      "name": "Liquid d1.3 Ultra",
+      "provider": "liquid",
+      "logo": "liquid.svg",
+      "context": 65536,
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "free": false,
+      "created": 1795737600,
+      "category": "text",
+      "excerpt": "Liquid d1.3 Ultra is Liquid AI's flagship hosted decision model, recursively improved from d1-ultra."
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "name": "Ling-3.2-air",
+      "provider": "inclusionai",
+      "logo": "inclusionai.svg",
+      "context": 262144,
+      "inPrice": 0.5,
+      "outPrice": 1,
+      "free": false,
+      "created": 1795392000,
+      "category": "multimodal",
+      "excerpt": "Ling-3.2-air is inclusionAI's open-weight multimodal MoE with 124B total and 5.5B active parameters."
+    },
+    {
+      "id": "radixark/daisyrose-27b",
+      "name": "DaisyRose 27B",
+      "provider": "radixark",
+      "logo": null,
+      "context": 262144,
+      "inPrice": 0.2,
+      "outPrice": 2.5,
+      "free": false,
+      "created": 1794960000,
+      "category": "multimodal",
+      "excerpt": "DaisyRose 27B is RadixArk's open-weight reasoning model for long-horizon agent tasks."
+    }
+  ],
+  "changed": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "from": "0/0@1050000",
+      "to": "0.015/0.06@1050000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "meituan/longcat-2.5",
+      "from": "0/0@1048576",
+      "to": "0.3/1.18@1048576",
+      "kind": "price-rise"
+    },
+    {
+      "id": "meta/llama-guard-3-8b",
+      "from": "0/0@x",
+      "to": "0/0@131072",
+      "kind": "context"
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "from": "0/0@131072",
+      "to": "0.25/1@131072",
+      "kind": "price-rise"
+    },
+    {
+      "id": "reflection/beam-1.0",
+      "from": "0/0@1048576",
+      "to": "0.25/1@1048576",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-5.3",
+      "from": "0/0@1310720",
+      "to": "0.06/0.22@1310720",
+      "kind": "price-rise"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "liquid/d1.3-ultra",
+    "name": "Liquid d1.3 Ultra",
+    "provider": "liquid",
+    "logo": "liquid.svg",
+    "context": 65536,
+    "inPrice": 0.042,
+    "outPrice": 0,
+    "free": false,
+    "created": 1795737600,
+    "category": "text",
+    "excerpt": "Liquid d1.3 Ultra is Liquid AI's flagship hosted decision model, recursively improved from d1-ultra."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+liquid/d1.3-ultra@0.042/0@65536",
+    "+inclusionai/ling-3.2-air@0.5/1@262144",
+    "+radixark/daisyrose-27b@0.2/2.5@262144",
+    "~deepseek/deepseek-v4.1-flash 0/0@1050000->0.015/0.06@1050000",
+    "~meituan/longcat-2.5 0/0@1048576->0.3/1.18@1048576",
+    "~meta/llama-guard-3-8b 0/0@x->0/0@131072",
+    "~meta/muse-glimmer-30b 0/0@131072->0.25/1@131072",
+    "~reflection/beam-1.0 0/0@1048576->0.25/1@1048576",
+    "~z-ai/glm-5.3 0/0@1310720->0.06/0.22@1310720"
+  ]
+}

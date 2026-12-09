@@ -12,7 +12,7 @@ collect  →  .build/<kind>/data.json     (the facts, from a live public source)
 gen      →  .build/<kind>/film/          (a HyperFrames project, 1920x1080)
 check    →  lint + runtime + layout + motion + contrast, for every rendition
 render   →  renders/<kind>-<id>.mp4      (+ -portrait.mp4, a cover each, + source tarball)
-publish  →  a GitHub Release tagged <kind>-<id>, and one YouTube video per rendition
+publish  →  a GitHub Release tagged <kind>-<id> (a DRAFT on every unattended run), and, by owner dispatch only, one private YouTube video per rendition
 ```
 
 Same inputs, same mp4, every time. `npm run video -- <kind>` is the whole
@@ -57,7 +57,12 @@ releases/<kind>/   the ledger, and the facts each film was cut from (committed)
 | `teaser` | the 20s brand film, two themes — its own generator in `videos/teaser/release/` | its own files | on demand |
 | `explainer` | the narrated newcomer explainer, built with the HyperFrames product-launch workflow; tools in `shared/authoring/` | its own files | on demand |
 | `openrouter-unblock` | the narrated OpenRouter rate-limit tutorial, same series look and tools | its own files | on demand |
+| `launch` | the narrated launch film in the landing page's Rail figure language: routing and fallback, the Pool, the MCP gateway, the `anyr` CLI. 4K renders with `hyperframes render --resolution`; the 9:16 reel is its own cut built by `videos/launch/tools/reel.mjs` | its own files; live facts in `videos/launch/facts.json` (`tools/facts.mjs`) | on demand |
 | `use-case` | one short silent film per use case, embedded on its anyrouter.dev/use-cases page. Each use case is its own release | `/use-cases.json` | on demand |
+| `artifacts-launch-day1` | the Artifacts launch-day film (38 s), HyperFrames page from `build.py`; screenshots of public pages with sample data | its own files; `python3 build.py 16x9\|9x16 > index.html`, then render | on demand, not a CLI kind |
+| `relay-intro` | narrated `anyr relay` intro, HyperFrames page from `build.py`; `facts.md` is its claim ledger | its own files; needs `narration.wav` (kept out of git, see its `.gitignore`) and the segment and word timing JSON, which is missing from the source folder | on demand, not a CLI kind |
+| `artifacts-intro` | AnyRouter Artifacts: the narrated intro film and the 7-episode series (`series.md`), Remotion project in `remotion/` | `facts.md` (the shipped `anyr` CLI and the Artifacts API docs) | on demand, not a CLI kind |
+| `launch-recap-2026-11` | the launch recap (AnyRouter turns 3 months), Remotion project in `remotion/`, ElevenLabs voice-over; renders with `render_d5.sh` | its claim ledger `facts.md` and the raw reads in `facts-data/` stay local (private product repo and D1 numbers) | on demand, not a CLI kind |
 
 A **generated** kind has a `film()` and is built into `.build/<kind>/film/`.
 An **authored** kind has none: `videos/<kind>/index.html` is rendered as it is,
@@ -97,6 +102,7 @@ view. Today every kind says it:
 | `intro` | `index.html` draws its camera and two SVG layers at 1920×1080 |
 | `teaser` | its generator lays out 1920×1080 only |
 | `explainer`, `openrouter-unblock` | their portrait layouts are in progress; delete the line once `check <kind>` passes without it |
+| `launch` | its 9:16 reel is a separate 71s cut (own takes, the site's tall layouts) built by `tools/reel.mjs` into `.build/launch-reel/`, not a portrait copy of the 16:9 master |
 
 ## Commands
 

@@ -329,6 +329,707 @@
       "published": {
         "github": "https://github.com/anyrouter-dev/video/releases/tag/changelog-014-20261025-2026-10-24-cfb3055e79"
       }
+    },
+    {
+      "id": "015-20261027-2026-10-27-80ac36fe49",
+      "hash": "80ac36fe49",
+      "kind": "changelog",
+      "label": "2026-10-27",
+      "title": "GPT-6.1 Terra",
+      "seconds": 15,
+      "renderedAt": "2026-10-27T13:15:13.903Z",
+      "commit": "8a09cb7",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-015-20261027-2026-10-27-80ac36fe49.mp4",
+          "cover": "renders/changelog-015-20261027-2026-10-27-80ac36fe49.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-015-20261027-2026-10-27-80ac36fe49-portrait.mp4",
+          "cover": "renders/changelog-015-20261027-2026-10-27-80ac36fe49-portrait.png"
+        }
+      },
+      "source": "renders/changelog-015-20261027-2026-10-27-80ac36fe49-source.tar.gz",
+      "createdAt": "2026-10-27T13:15:13.907Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/changelog-015-20261027-2026-10-27-80ac36fe49"
+      }
+    },
+    {
+      "id": "016-20261028-2026-10-28-4b1b8a912c",
+      "hash": "4b1b8a912c",
+      "kind": "changelog",
+      "label": "2026-10-28",
+      "title": "Ornith 1.5 122B",
+      "seconds": 14.5,
+      "renderedAt": "2026-10-28T14:04:27.973Z",
+      "commit": "de3226c",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-016-20261028-2026-10-28-4b1b8a912c.mp4",
+          "cover": "renders/changelog-016-20261028-2026-10-28-4b1b8a912c.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-016-20261028-2026-10-28-4b1b8a912c-portrait.mp4",
+          "cover": "renders/changelog-016-20261028-2026-10-28-4b1b8a912c-portrait.png"
+        }
+      },
+      "source": "renders/changelog-016-20261028-2026-10-28-4b1b8a912c-source.tar.gz",
+      "createdAt": "2026-10-28T14:04:27.977Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-d75a29f962d5824ec918",
+        "draft": true
+      }
+    },
+    {
+      "id": "017-20261029-2026-10-29-679c357449",
+      "hash": "679c357449",
+      "kind": "changelog",
+      "label": "2026-10-29",
+      "title": "2 changelog updates: GPT-5.6 Terra Pro, Particle-1",
+      "seconds": 21,
+      "renderedAt": "2026-10-29T14:24:13.454Z",
+      "commit": "0649f7c",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-017-20261029-2026-10-29-679c357449.mp4",
+          "cover": "renders/changelog-017-20261029-2026-10-29-679c357449.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-017-20261029-2026-10-29-679c357449-portrait.mp4",
+          "cover": "renders/changelog-017-20261029-2026-10-29-679c357449-portrait.png"
+        }
+      },
+      "source": "renders/changelog-017-20261029-2026-10-29-679c357449-source.tar.gz",
+      "createdAt": "2026-10-29T14:24:13.463Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-ae6dd7816d5f5a554a16",
+        "draft": true
+      }
+    },
+    {
+      "id": "018-20261030-2026-10-30-ab03f7aa45",
+      "hash": "ab03f7aa45",
+      "kind": "changelog",
+      "label": "2026-10-30",
+      "title": "2 changelog updates: Moondream 3 Preview, Ultramarine 1 Flash",
+      "seconds": 21,
+      "renderedAt": "2026-10-30T14:13:50.910Z",
+      "commit": "69e6180",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-018-20261030-2026-10-30-ab03f7aa45.mp4",
+          "cover": "renders/changelog-018-20261030-2026-10-30-ab03f7aa45.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-018-20261030-2026-10-30-ab03f7aa45-portrait.mp4",
+          "cover": "renders/changelog-018-20261030-2026-10-30-ab03f7aa45-portrait.png"
+        }
+      },
+      "source": "renders/changelog-018-20261030-2026-10-30-ab03f7aa45-source.tar.gz",
+      "createdAt": "2026-10-30T14:13:50.919Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-a63a9345924797f4cbe0",
+        "draft": true
+      }
+    },
+    {
+      "id": "019-20261031-2026-10-31-4d47fc3c16",
+      "hash": "4d47fc3c16",
+      "kind": "changelog",
+      "label": "2026-10-31",
+      "title": "Mistral Large 3",
+      "seconds": 14.5,
+      "renderedAt": "2026-10-31T13:41:28.629Z",
+      "commit": "fae8a6b",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-019-20261031-2026-10-31-4d47fc3c16.mp4",
+          "cover": "renders/changelog-019-20261031-2026-10-31-4d47fc3c16.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-019-20261031-2026-10-31-4d47fc3c16-portrait.mp4",
+          "cover": "renders/changelog-019-20261031-2026-10-31-4d47fc3c16-portrait.png"
+        }
+      },
+      "source": "renders/changelog-019-20261031-2026-10-31-4d47fc3c16-source.tar.gz",
+      "createdAt": "2026-10-31T13:41:28.633Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-c893ba1f516f92d1471c",
+        "draft": true
+      }
+    },
+    {
+      "id": "020-20261102-2026-11-02-27b00bc160",
+      "hash": "27b00bc160",
+      "kind": "changelog",
+      "label": "2026-11-02",
+      "title": "3 changelog updates: Aion 3.0 Mini, Aion 3.5 +1 more",
+      "seconds": 28,
+      "renderedAt": "2026-11-02T17:09:35.532Z",
+      "commit": "b7f220c",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-020-20261102-2026-11-02-27b00bc160.mp4",
+          "cover": "renders/changelog-020-20261102-2026-11-02-27b00bc160.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-020-20261102-2026-11-02-27b00bc160-portrait.mp4",
+          "cover": "renders/changelog-020-20261102-2026-11-02-27b00bc160-portrait.png"
+        }
+      },
+      "source": "renders/changelog-020-20261102-2026-11-02-27b00bc160-source.tar.gz",
+      "createdAt": "2026-11-02T17:09:35.541Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-5e6d434fedb26a0ff7d9",
+        "draft": true
+      }
+    },
+    {
+      "id": "021-20261103-2026-11-03-80bb386de1",
+      "hash": "80bb386de1",
+      "kind": "changelog",
+      "label": "2026-11-03",
+      "title": "2 changelog updates: Granite 4.2 30B, Llamport: four OpenAI GPT models at 10% of the OpenAI price",
+      "seconds": 21,
+      "renderedAt": "2026-11-03T15:13:25.898Z",
+      "commit": "2055792",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-021-20261103-2026-11-03-80bb386de1.mp4",
+          "cover": "renders/changelog-021-20261103-2026-11-03-80bb386de1.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-021-20261103-2026-11-03-80bb386de1-portrait.mp4",
+          "cover": "renders/changelog-021-20261103-2026-11-03-80bb386de1-portrait.png"
+        }
+      },
+      "source": "renders/changelog-021-20261103-2026-11-03-80bb386de1-source.tar.gz",
+      "createdAt": "2026-11-03T15:13:25.907Z",
+      "published": {
+        "github": "https://github.com/anyrouter-dev/video/releases/tag/untagged-c2b1c5406dea10756b78",
+        "draft": true
+      }
+    },
+    {
+      "id": "022-20261106-2026-11-05-f9427d7603",
+      "hash": "f9427d7603",
+      "kind": "changelog",
+      "label": "2026-11-05",
+      "title": "2 changelog updates: Fastino GLiDE 27B, Llama 3.2 11B Vision Instruct disabled",
+      "seconds": 21,
+      "renderedAt": "2026-11-06T15:07:33.090Z",
+      "commit": "1c4ef26",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-022-20261106-2026-11-05-f9427d7603.mp4",
+          "cover": "renders/changelog-022-20261106-2026-11-05-f9427d7603.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-022-20261106-2026-11-05-f9427d7603-portrait.mp4",
+          "cover": "renders/changelog-022-20261106-2026-11-05-f9427d7603-portrait.png"
+        }
+      },
+      "source": "renders/changelog-022-20261106-2026-11-05-f9427d7603-source.tar.gz",
+      "createdAt": "2026-11-06T15:07:33.099Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-6c4924c4bb678d7763ed",
+        "draft": true
+      }
+    },
+    {
+      "id": "023-20261108-2026-11-08-50f4b0df2b",
+      "hash": "50f4b0df2b",
+      "kind": "changelog",
+      "label": "2026-11-08",
+      "title": "Ampersand v0.1",
+      "seconds": 15,
+      "renderedAt": "2026-11-08T14:20:13.450Z",
+      "commit": "601ac5a",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-023-20261108-2026-11-08-50f4b0df2b.mp4",
+          "cover": "renders/changelog-023-20261108-2026-11-08-50f4b0df2b.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-023-20261108-2026-11-08-50f4b0df2b-portrait.mp4",
+          "cover": "renders/changelog-023-20261108-2026-11-08-50f4b0df2b-portrait.png"
+        }
+      },
+      "source": "renders/changelog-023-20261108-2026-11-08-50f4b0df2b-source.tar.gz",
+      "createdAt": "2026-11-08T14:20:13.456Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-320460764d8622a2dd78",
+        "draft": true
+      }
+    },
+    {
+      "id": "024-20261109-2026-11-09-1979d6678f",
+      "hash": "1979d6678f",
+      "kind": "changelog",
+      "label": "2026-11-09",
+      "title": "2 changelog updates: Ollama models over Relay, EmbeddingGemma 2 added",
+      "seconds": 21,
+      "renderedAt": "2026-11-09T17:32:56.586Z",
+      "commit": "b228b79",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-024-20261109-2026-11-09-1979d6678f.mp4",
+          "cover": "renders/changelog-024-20261109-2026-11-09-1979d6678f.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-024-20261109-2026-11-09-1979d6678f-portrait.mp4",
+          "cover": "renders/changelog-024-20261109-2026-11-09-1979d6678f-portrait.png"
+        }
+      },
+      "source": "renders/changelog-024-20261109-2026-11-09-1979d6678f-source.tar.gz",
+      "createdAt": "2026-11-09T17:32:56.590Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-ceb319d4c376e1900b54",
+        "draft": true
+      }
+    },
+    {
+      "id": "025-20261110-2026-11-10-be633c46ec",
+      "hash": "be633c46ec",
+      "kind": "changelog",
+      "label": "2026-11-10",
+      "title": "2 changelog updates: Muse Ember, Claude Fable 5.2 and Drex Max, Crouton Alpha disabled",
+      "seconds": 23.5,
+      "renderedAt": "2026-11-10T15:39:29.133Z",
+      "commit": "fcd88fd",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-025-20261110-2026-11-10-be633c46ec.mp4",
+          "cover": "renders/changelog-025-20261110-2026-11-10-be633c46ec.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-025-20261110-2026-11-10-be633c46ec-portrait.mp4",
+          "cover": "renders/changelog-025-20261110-2026-11-10-be633c46ec-portrait.png"
+        }
+      },
+      "source": "renders/changelog-025-20261110-2026-11-10-be633c46ec-source.tar.gz",
+      "createdAt": "2026-11-10T15:39:29.141Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-4ba4635a0af686a4fbdd",
+        "draft": true
+      }
+    },
+    {
+      "id": "026-20261111-2026-11-11-4e9c38edd9",
+      "hash": "4e9c38edd9",
+      "kind": "changelog",
+      "label": "2026-11-11",
+      "title": "ERNIE 5.5 Flash Preview",
+      "seconds": 13.5,
+      "renderedAt": "2026-11-11T15:16:17.711Z",
+      "commit": "3475207",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-026-20261111-2026-11-11-4e9c38edd9.mp4",
+          "cover": "renders/changelog-026-20261111-2026-11-11-4e9c38edd9.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-026-20261111-2026-11-11-4e9c38edd9-portrait.mp4",
+          "cover": "renders/changelog-026-20261111-2026-11-11-4e9c38edd9-portrait.png"
+        }
+      },
+      "source": "renders/changelog-026-20261111-2026-11-11-4e9c38edd9-source.tar.gz",
+      "createdAt": "2026-11-11T15:16:17.717Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-41104415a25b8b66f13c",
+        "draft": true
+      }
+    },
+    {
+      "id": "027-20261112-2026-11-12-aa39562d44",
+      "hash": "aa39562d44",
+      "kind": "changelog",
+      "label": "2026-11-12",
+      "title": "2 changelog updates: Raon-1 nano, SubQ Snap 1.2",
+      "seconds": 22,
+      "renderedAt": "2026-11-12T16:02:05.692Z",
+      "commit": "392fecd",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-027-20261112-2026-11-12-aa39562d44.mp4",
+          "cover": "renders/changelog-027-20261112-2026-11-12-aa39562d44.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-027-20261112-2026-11-12-aa39562d44-portrait.mp4",
+          "cover": "renders/changelog-027-20261112-2026-11-12-aa39562d44-portrait.png"
+        }
+      },
+      "source": "renders/changelog-027-20261112-2026-11-12-aa39562d44-source.tar.gz",
+      "createdAt": "2026-11-12T16:02:05.701Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-f2c0a0e2b70bcfb92fe0",
+        "draft": true
+      }
+    },
+    {
+      "id": "028-20261114-2026-11-14-c2ea851a1b",
+      "hash": "c2ea851a1b",
+      "kind": "changelog",
+      "label": "2026-11-14",
+      "title": "LFM 2.5 Embedding 350M disabled",
+      "seconds": 15,
+      "renderedAt": "2026-11-14T14:11:51.606Z",
+      "commit": "66e26ae",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-028-20261114-2026-11-14-c2ea851a1b.mp4",
+          "cover": "renders/changelog-028-20261114-2026-11-14-c2ea851a1b.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-028-20261114-2026-11-14-c2ea851a1b-portrait.mp4",
+          "cover": "renders/changelog-028-20261114-2026-11-14-c2ea851a1b-portrait.png"
+        }
+      },
+      "source": "renders/changelog-028-20261114-2026-11-14-c2ea851a1b-source.tar.gz",
+      "createdAt": "2026-11-14T14:11:51.612Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-616e74cbc3f3d44845a4",
+        "draft": true
+      }
+    },
+    {
+      "id": "029-20261115-2026-11-15-9f9712e88f",
+      "hash": "9f9712e88f",
+      "kind": "changelog",
+      "label": "2026-11-15",
+      "title": "4 changelog updates: ERNIE Light DT 1.0, LFM3 1.7B +2 more",
+      "seconds": 26,
+      "renderedAt": "2026-11-15T14:48:48.757Z",
+      "commit": "2126073",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-029-20261115-2026-11-15-9f9712e88f.mp4",
+          "cover": "renders/changelog-029-20261115-2026-11-15-9f9712e88f.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-029-20261115-2026-11-15-9f9712e88f-portrait.mp4",
+          "cover": "renders/changelog-029-20261115-2026-11-15-9f9712e88f-portrait.png"
+        }
+      },
+      "source": "renders/changelog-029-20261115-2026-11-15-9f9712e88f-source.tar.gz",
+      "createdAt": "2026-11-15T14:48:48.764Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-6c74a7df30ce781d415c",
+        "draft": true
+      }
+    },
+    {
+      "id": "030-20261116-2026-11-16-d5ab07f369",
+      "hash": "d5ab07f369",
+      "kind": "changelog",
+      "label": "2026-11-16",
+      "title": "Hy4 flash",
+      "seconds": 13,
+      "renderedAt": "2026-11-16T17:04:40.720Z",
+      "commit": "29eb119",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-030-20261116-2026-11-16-d5ab07f369.mp4",
+          "cover": "renders/changelog-030-20261116-2026-11-16-d5ab07f369.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-030-20261116-2026-11-16-d5ab07f369-portrait.mp4",
+          "cover": "renders/changelog-030-20261116-2026-11-16-d5ab07f369-portrait.png"
+        }
+      },
+      "source": "renders/changelog-030-20261116-2026-11-16-d5ab07f369-source.tar.gz",
+      "createdAt": "2026-11-16T17:04:40.726Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-554ca056d12091192b83",
+        "draft": true
+      }
+    },
+    {
+      "id": "031-20261117-2026-11-17-bb1416b7bf",
+      "hash": "bb1416b7bf",
+      "kind": "changelog",
+      "label": "2026-11-17",
+      "title": "2 changelog updates: Liquid d1.2 and d1.2 Ultra, Sage S2.1 Flash",
+      "seconds": 21,
+      "renderedAt": "2026-11-17T16:56:45.383Z",
+      "commit": "6cf0b51",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-031-20261117-2026-11-17-bb1416b7bf.mp4",
+          "cover": "renders/changelog-031-20261117-2026-11-17-bb1416b7bf.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-031-20261117-2026-11-17-bb1416b7bf-portrait.mp4",
+          "cover": "renders/changelog-031-20261117-2026-11-17-bb1416b7bf-portrait.png"
+        }
+      },
+      "source": "renders/changelog-031-20261117-2026-11-17-bb1416b7bf-source.tar.gz",
+      "createdAt": "2026-11-17T16:56:45.391Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-b0392613816319b08689",
+        "draft": true
+      }
+    },
+    {
+      "id": "032-20261118-2026-11-18-a9bdadde25",
+      "hash": "a9bdadde25",
+      "kind": "changelog",
+      "label": "2026-11-18",
+      "title": "7 changelog updates: GPT-6.2 Astra, GPT-6.2 Astra Pro +5 more",
+      "seconds": 25,
+      "renderedAt": "2026-11-18T16:31:29.907Z",
+      "commit": "91a4ad6",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-032-20261118-2026-11-18-a9bdadde25.mp4",
+          "cover": "renders/changelog-032-20261118-2026-11-18-a9bdadde25.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-032-20261118-2026-11-18-a9bdadde25-portrait.mp4",
+          "cover": "renders/changelog-032-20261118-2026-11-18-a9bdadde25-portrait.png"
+        }
+      },
+      "source": "renders/changelog-032-20261118-2026-11-18-a9bdadde25-source.tar.gz",
+      "createdAt": "2026-11-18T16:31:29.913Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-d39531e451e6e25ab05c",
+        "draft": true
+      }
+    },
+    {
+      "id": "033-20261119-2026-11-19-10301400f7",
+      "hash": "10301400f7",
+      "kind": "changelog",
+      "label": "2026-11-19",
+      "title": "Gemini 4 Neon",
+      "seconds": 15,
+      "renderedAt": "2026-11-19T16:36:29.901Z",
+      "commit": "bafc464",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-033-20261119-2026-11-19-10301400f7.mp4",
+          "cover": "renders/changelog-033-20261119-2026-11-19-10301400f7.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-033-20261119-2026-11-19-10301400f7-portrait.mp4",
+          "cover": "renders/changelog-033-20261119-2026-11-19-10301400f7-portrait.png"
+        }
+      },
+      "source": "renders/changelog-033-20261119-2026-11-19-10301400f7-source.tar.gz",
+      "createdAt": "2026-11-19T16:36:29.907Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-f976831d02cc0d54a8ee",
+        "draft": true
+      }
+    },
+    {
+      "id": "034-20261121-2026-11-21-9f71768d63",
+      "hash": "9f71768d63",
+      "kind": "changelog",
+      "label": "2026-11-21",
+      "title": "3 changelog updates: Bison 1, Groundhog 1 +1 more",
+      "seconds": 26,
+      "renderedAt": "2026-11-21T15:26:03.850Z",
+      "commit": "7c0df78",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-034-20261121-2026-11-21-9f71768d63.mp4",
+          "cover": "renders/changelog-034-20261121-2026-11-21-9f71768d63.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-034-20261121-2026-11-21-9f71768d63-portrait.mp4",
+          "cover": "renders/changelog-034-20261121-2026-11-21-9f71768d63-portrait.png"
+        }
+      },
+      "source": "renders/changelog-034-20261121-2026-11-21-9f71768d63-source.tar.gz",
+      "createdAt": "2026-11-21T15:26:03.858Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-5562f68b375dfc0cc328",
+        "draft": true
+      }
+    },
+    {
+      "id": "035-20261122-2026-11-18-43db3cb95c",
+      "hash": "43db3cb95c",
+      "kind": "changelog",
+      "label": "2026-11-18",
+      "title": "GPT-6.2 Astra",
+      "seconds": 13.5,
+      "renderedAt": "2026-11-22T15:20:00.160Z",
+      "commit": "7b8f1e4",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-035-20261122-2026-11-18-43db3cb95c.mp4",
+          "cover": "renders/changelog-035-20261122-2026-11-18-43db3cb95c.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-035-20261122-2026-11-18-43db3cb95c-portrait.mp4",
+          "cover": "renders/changelog-035-20261122-2026-11-18-43db3cb95c-portrait.png"
+        }
+      },
+      "source": "renders/changelog-035-20261122-2026-11-18-43db3cb95c-source.tar.gz",
+      "createdAt": "2026-11-22T15:20:00.164Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-895403e3f59bd0f0e134",
+        "draft": true
+      }
+    },
+    {
+      "id": "036-20261123-2026-11-23-1d23fddf4d",
+      "hash": "1d23fddf4d",
+      "kind": "changelog",
+      "label": "2026-11-23",
+      "title": "Nemotron 3 Embed 1B disabled",
+      "seconds": 13.5,
+      "renderedAt": "2026-11-23T19:17:10.950Z",
+      "commit": "bdf28e1",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-036-20261123-2026-11-23-1d23fddf4d.mp4",
+          "cover": "renders/changelog-036-20261123-2026-11-23-1d23fddf4d.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-036-20261123-2026-11-23-1d23fddf4d-portrait.mp4",
+          "cover": "renders/changelog-036-20261123-2026-11-23-1d23fddf4d-portrait.png"
+        }
+      },
+      "source": "renders/changelog-036-20261123-2026-11-23-1d23fddf4d-source.tar.gz",
+      "createdAt": "2026-11-23T19:17:10.957Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-49385d864183627a0816",
+        "draft": true
+      }
+    },
+    {
+      "id": "037-20261125-2026-11-23-d47ef45289",
+      "hash": "d47ef45289",
+      "kind": "changelog",
+      "label": "2026-11-23",
+      "title": "2 changelog updates: GPT-6 Astra Healthcare, GPT-6.2 Astra Healthcare, Solar Mini 4.5 (Preview) and 1 more added, Nemotron 3 Embed 1B disabled",
+      "seconds": 21.5,
+      "renderedAt": "2026-11-25T18:01:23.009Z",
+      "commit": "969aca6",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-037-20261125-2026-11-23-d47ef45289.mp4",
+          "cover": "renders/changelog-037-20261125-2026-11-23-d47ef45289.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-037-20261125-2026-11-23-d47ef45289-portrait.mp4",
+          "cover": "renders/changelog-037-20261125-2026-11-23-d47ef45289-portrait.png"
+        }
+      },
+      "source": "renders/changelog-037-20261125-2026-11-23-d47ef45289-source.tar.gz",
+      "createdAt": "2026-11-25T18:01:23.017Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-634b9d91a34e848a9488",
+        "draft": true
+      }
+    },
+    {
+      "id": "038-20261126-2026-11-25-90053e4f7f",
+      "hash": "90053e4f7f",
+      "kind": "changelog",
+      "label": "2026-11-25",
+      "title": "Drex Max v1.1 disabled",
+      "seconds": 12.5,
+      "renderedAt": "2026-11-26T17:45:34.582Z",
+      "commit": "b2f5c84",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-038-20261126-2026-11-25-90053e4f7f.mp4",
+          "cover": "renders/changelog-038-20261126-2026-11-25-90053e4f7f.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-038-20261126-2026-11-25-90053e4f7f-portrait.mp4",
+          "cover": "renders/changelog-038-20261126-2026-11-25-90053e4f7f-portrait.png"
+        }
+      },
+      "source": "renders/changelog-038-20261126-2026-11-25-90053e4f7f-source.tar.gz",
+      "createdAt": "2026-11-26T17:45:34.587Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-3b0ccb80941c2c24f77e",
+        "draft": true
+      }
+    },
+    {
+      "id": "039-20261202-2026-11-30-88ae5b3d42",
+      "hash": "88ae5b3d42",
+      "kind": "changelog",
+      "label": "2026-11-30",
+      "title": "Amazon Ergo added",
+      "seconds": 13,
+      "renderedAt": "2026-12-02T04:32:39.141Z",
+      "commit": "7fa3bc7",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-039-20261202-2026-11-30-88ae5b3d42.mp4",
+          "cover": "renders/changelog-039-20261202-2026-11-30-88ae5b3d42.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-039-20261202-2026-11-30-88ae5b3d42-portrait.mp4",
+          "cover": "renders/changelog-039-20261202-2026-11-30-88ae5b3d42-portrait.png"
+        }
+      },
+      "source": "renders/changelog-039-20261202-2026-11-30-88ae5b3d42-source.tar.gz",
+      "createdAt": "2026-12-02T04:32:39.146Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-76dc9a87c0aeb48d37d1",
+        "draft": true
+      }
+    },
+    {
+      "id": "040-20261204-2026-12-04-b5b9c04a8a",
+      "hash": "b5b9c04a8a",
+      "kind": "changelog",
+      "label": "2026-12-04",
+      "title": "Glyph Cluster disabled",
+      "seconds": 12,
+      "renderedAt": "2026-12-04T16:00:20.441Z",
+      "commit": "438329d",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a.mp4",
+          "cover": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a-portrait.mp4",
+          "cover": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a-portrait.png"
+        }
+      },
+      "source": "renders/changelog-040-20261204-2026-12-04-b5b9c04a8a-source.tar.gz",
+      "createdAt": "2026-12-04T16:00:20.448Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-2eb871d42e14431b627d",
+        "draft": true
+      }
+    },
+    {
+      "id": "041-20261207-2026-12-07-7021352e7a",
+      "hash": "7021352e7a",
+      "kind": "changelog",
+      "label": "2026-12-07",
+      "title": "FLUX 3.1 Image, Embed English v3.0, Embed Multilingual v3.0 and 3 more added",
+      "seconds": 15.5,
+      "renderedAt": "2026-12-07T20:49:15.767Z",
+      "commit": "a431492",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-041-20261207-2026-12-07-7021352e7a.mp4",
+          "cover": "renders/changelog-041-20261207-2026-12-07-7021352e7a.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-041-20261207-2026-12-07-7021352e7a-portrait.mp4",
+          "cover": "renders/changelog-041-20261207-2026-12-07-7021352e7a-portrait.png"
+        }
+      },
+      "source": "renders/changelog-041-20261207-2026-12-07-7021352e7a-source.tar.gz",
+      "createdAt": "2026-12-07T20:49:15.775Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-47d9a0d84803a0866ba1",
+        "draft": true
+      }
     }
   ]
 }

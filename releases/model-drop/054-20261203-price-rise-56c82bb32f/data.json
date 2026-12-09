@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-03T09:04:14.815Z",
+  "mode": "diff",
+  "kind": "price-rise",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 516,
+    "listed": 507,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 102,
+    "providerBackends": 102,
+    "free": 83
+  },
+  "pool": {
+    "keys": 465,
+    "donors": 288,
+    "requests": 390257
+  },
+  "added": [],
+  "changed": [
+    {
+      "id": "z-ai/glm-5.4",
+      "from": "0/0@1048576",
+      "to": "1.4/4.4@1048576",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-latest",
+      "from": "0/0@1048576",
+      "to": "1.4/4.4@1048576",
+      "kind": "price-rise"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "z-ai/glm-5.4",
+    "name": "GLM-5.4",
+    "provider": "Zhipu AI",
+    "logo": "z-ai.svg",
+    "context": 1048576,
+    "inPrice": 1.4,
+    "outPrice": 4.4,
+    "free": false,
+    "created": 1795392000,
+    "category": "text",
+    "excerpt": "GLM-5.4 is Z.ai's first flagship Loop Transformer."
+  },
+  "notable": true,
+  "label": "price-rise",
+  "parts": [
+    "~z-ai/glm-5.4 0/0@1048576->1.4/4.4@1048576",
+    "~z-ai/glm-latest 0/0@1048576->1.4/4.4@1048576"
+  ]
+}

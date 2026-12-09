@@ -210,7 +210,8 @@ export default {
 
   /** The page a film is about: its model's, when one model leads it. */
   link(rel) {
-    const { models } = chooseModels(rel);
+    // Aliases share their model's page, so only real models count.
+    const models = chooseModels(rel).models.filter(m => !isAlias(m));
     return models.length === 1 ? `https://anyrouter.dev/model/${models[0].id}` : 'https://anyrouter.dev/models';
   },
 
@@ -240,6 +241,10 @@ export default {
     if (rise) return `Pricing update: ${short(rise.id)}`;
     if (changed.length) return `Context windows updated on ${short(changed[0].id)}`;
     return `Catalog update: ${removed.length} model(s) retired`;
+  },
+
+  modelIds(rel) {
+    return rel.added.map(m => m.id);
   },
 
   notes(rel, plan = {}) {
