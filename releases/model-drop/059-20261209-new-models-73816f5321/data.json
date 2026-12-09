@@ -1,0 +1,69 @@
+{
+  "generatedAt": "2026-12-09T22:27:46.745Z",
+  "mode": "diff",
+  "kind": "new-models",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 537,
+    "listed": 528,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 104,
+    "providerBackends": 104,
+    "free": 80
+  },
+  "pool": {
+    "keys": 576,
+    "donors": 385,
+    "requests": 433435
+  },
+  "added": [
+    {
+      "id": "meta/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "provider": "meta",
+      "logo": "meta-color.svg",
+      "context": 1048576,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1796688000,
+      "category": "multimodal",
+      "excerpt": "Muse Ember 1.1 is Meta's smallest Muse model, built for repeated agent work: coding subtasks, tool calls, routing and extraction."
+    },
+    {
+      "id": "stealth/crux-alpha",
+      "name": "Crux Alpha",
+      "provider": "stealth",
+      "logo": "stealth.svg",
+      "context": 1048576,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1796601600,
+      "category": "text",
+      "excerpt": "Crux Alpha is a reasoning model for long-horizon coding and business tasks."
+    }
+  ],
+  "changed": [],
+  "removed": [],
+  "spotlight": {
+    "id": "meta/muse-ember-1.1",
+    "name": "Muse Ember 1.1",
+    "provider": "meta",
+    "logo": "meta-color.svg",
+    "context": 1048576,
+    "inPrice": 0,
+    "outPrice": 0,
+    "free": true,
+    "created": 1796688000,
+    "category": "multimodal",
+    "excerpt": "Muse Ember 1.1 is Meta's smallest Muse model, built for repeated agent work: coding subtasks, tool calls, routing and extraction."
+  },
+  "notable": true,
+  "label": "new-models",
+  "parts": [
+    "+meta/muse-ember-1.1@0/0@1048576",
+    "+stealth/crux-alpha@0/0@1048576"
+  ]
+}

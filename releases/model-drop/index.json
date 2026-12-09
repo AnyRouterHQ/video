@@ -1263,6 +1263,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-b52dce4be4f34404a616",
         "draft": true
       }
+    },
+    {
+      "id": "059-20261209-new-models-73816f5321",
+      "hash": "73816f5321",
+      "kind": "model-drop",
+      "label": "new-models",
+      "title": "2 new models: muse-ember-1.1, crux-alpha",
+      "seconds": 34.5,
+      "renderedAt": "2026-12-09T22:30:06.273Z",
+      "commit": "ba436be",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-059-20261209-new-models-73816f5321.mp4",
+          "cover": "renders/model-drop-059-20261209-new-models-73816f5321.png"
+        }
+      },
+      "source": "renders/model-drop-059-20261209-new-models-73816f5321-source.tar.gz",
+      "scenes": {
+        "hook": "count",
+        "news": "dossier",
+        "compare": "specsheet",
+        "howto": "curl",
+        "cta": "classic"
+      },
+      "createdAt": "2026-12-09T22:30:06.279Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-95312f90b9d5a9d33ec6",
+        "draft": true
+      }
     }
   ]
 }

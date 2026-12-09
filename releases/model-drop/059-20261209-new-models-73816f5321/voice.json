@@ -1,0 +1,38 @@
+{
+  "seed": "059-20261209-new-models-73816f5321",
+  "picks": {
+    "hook": "count",
+    "news": "dossier",
+    "compare": "specsheet",
+    "howto": "curl",
+    "cta": "classic"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "2 new models on AnyRouter, from 2 makers.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "On file: Muse Ember 1.1 and Crux Alpha, each with its maker and context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Muse Ember 1.1 costs $0 in and $0 out per 1M tokens, with a 1M context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "Any HTTP client works: send your AnyRouter key to the chat completions endpoint.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Get started with the setup script: 528 models from 17+ providers.",
+      "source": "facts"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-08T19:32:24.316Z",
+  "acceptedAt": "2026-12-09T22:27:46.746Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -168,6 +168,7 @@
     "meta/llama-4-maverick",
     "meta/llama-4-scout-17b-16e-instruct",
     "meta/llama-guard-3-8b",
+    "meta/muse-ember-1.1",
     "meta/muse-ember",
     "meta/muse-glimmer-30b",
     "meta/muse-spark-1.1",
@@ -409,6 +410,7 @@
     "sentence-transformers/all-minilm-l6-v2",
     "sentence-transformers/all-minilm",
     "snowflakeai/snowflake-arctic-embed",
+    "stealth/crux-alpha",
     "stealth/frantic-ferret",
     "stealth/tinsel-alpha",
     "stepfun/step-5-preview",
@@ -1530,6 +1532,12 @@
       "inPrice": 0,
       "outPrice": 0,
       "context": 131072
+    },
+    {
+      "id": "meta/muse-ember-1.1",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 1048576
     },
     {
       "id": "meta/muse-ember",
@@ -2976,6 +2984,12 @@
       "inPrice": 0,
       "outPrice": 0,
       "context": null
+    },
+    {
+      "id": "stealth/crux-alpha",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 1048576
     },
     {
       "id": "stealth/frantic-ferret",
