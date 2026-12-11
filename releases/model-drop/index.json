@@ -1292,6 +1292,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-95312f90b9d5a9d33ec6",
         "draft": true
       }
+    },
+    {
+      "id": "060-20261211-price-cut-c007bf601e",
+      "hash": "c007bf601e",
+      "kind": "model-drop",
+      "label": "price-cut",
+      "title": "Price drop: trinity-large-thinking down 7%",
+      "seconds": 37,
+      "renderedAt": "2026-12-11T00:16:32.734Z",
+      "commit": "e5c9bac",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-060-20261211-price-cut-c007bf601e.mp4",
+          "cover": "renders/model-drop-060-20261211-price-cut-c007bf601e.png"
+        }
+      },
+      "source": "renders/model-drop-060-20261211-price-cut-c007bf601e-source.tar.gz",
+      "scenes": {
+        "hook": "headline",
+        "news": "classic",
+        "compare": "beforeafter",
+        "howto": "sdk",
+        "cta": "one-key"
+      },
+      "createdAt": "2026-12-11T00:16:32.739Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-c0f2a01fd552e410301d",
+        "draft": true
+      }
     }
   ]
 }

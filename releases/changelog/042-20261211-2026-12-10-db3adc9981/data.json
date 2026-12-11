@@ -1,0 +1,19 @@
+{
+  "notable": true,
+  "label": "2026-12-10",
+  "parts": [
+    "2026-12-10-disabled"
+  ],
+  "date": "2026-12-10",
+  "entries": [
+    {
+      "slug": "2026-12-10-disabled",
+      "date": "2026-12-10",
+      "title": "5 models disabled",
+      "summary": "Its only upstream no longer lists this model in two fresh /models reads and no replacement id exists. Re-enable when a serving upstream is found. Plus 4 more.",
+      "link": "https://anyrouter.dev/blog/releases/2026-12-10-disabled",
+      "type": "disabled"
+    }
+  ],
+  "total": 1
+}

@@ -1,0 +1,38 @@
+{
+  "seed": "060-20261211-price-cut-c007bf601e",
+  "picks": {
+    "hook": "headline",
+    "news": "classic",
+    "compare": "beforeafter",
+    "howto": "sdk",
+    "cta": "one-key"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "Magnum V4 72B has a price update on AnyRouter.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "Magnum V4 72B is a text model from anthracite-org.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "It goes from $2.50 in and $5.00 out to $3.17 in and $5.29 out.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "On the OpenAI SDK? Point its base URL at AnyRouter, and keep your code.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "520 models, 73 of them free, from 17+ providers, on a single AnyRouter key.",
+      "source": "facts"
+    }
+  ]
+}

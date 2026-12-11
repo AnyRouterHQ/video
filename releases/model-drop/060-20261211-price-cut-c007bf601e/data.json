@@ -1,0 +1,338 @@
+{
+  "generatedAt": "2026-12-11T00:12:47.575Z",
+  "mode": "diff",
+  "kind": "price-cut",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 529,
+    "listed": 520,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 102,
+    "providerBackends": 102,
+    "free": 73
+  },
+  "pool": {
+    "keys": 597,
+    "donors": 406,
+    "requests": 445109
+  },
+  "added": [],
+  "changed": [
+    {
+      "id": "anthracite-org/magnum-v4-72b",
+      "from": "2.5/5@32768",
+      "to": "3.174/5.29@32768",
+      "kind": "price-rise"
+    },
+    {
+      "id": "arcee-ai/trinity-large-thinking",
+      "from": "0.25/0.8@262144",
+      "to": "0.23276/0.8993@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "cohere/command-a-plus",
+      "from": "0.3/1.5@192000",
+      "to": "0.3/1.5@436000",
+      "kind": "context"
+    },
+    {
+      "id": "cohere/command-a",
+      "from": "2.5/10@262144",
+      "to": "2.5/10@288000",
+      "kind": "context"
+    },
+    {
+      "id": "cohere/command-r7b-12-2024",
+      "from": "0.0375/0.15@128000",
+      "to": "0.0375/0.15@132000",
+      "kind": "context"
+    },
+    {
+      "id": "ibm-granite/granite-4.0-h-micro",
+      "from": "0.017/0.112@128000",
+      "to": "0.017986/0.118496@131000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "ibm-granite/granite-4.2-30b",
+      "from": "0.16/0.65@131072",
+      "to": "0/0@131072",
+      "kind": "price-cut"
+    },
+    {
+      "id": "inception/mercury-2.5",
+      "from": "0.04/0.15@260000",
+      "to": "0.2116/0.7935@260000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "mancer/weaver",
+      "from": "0.3/0.5@8000",
+      "to": "0.7935/1.058@8000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "meituan/longcat-2.0",
+      "from": "0.3/1.2@1048576",
+      "to": "0.75/2.95@1048576",
+      "kind": "price-rise"
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "from": "0.25/1@131072",
+      "to": "0.3/1.2@131072",
+      "kind": "price-rise"
+    },
+    {
+      "id": "mistralai/mistral-medium-3",
+      "from": "0.44448/2.2224@131072",
+      "to": "0.44448/2.2224@262144",
+      "kind": "context"
+    },
+    {
+      "id": "mistralai/mistral-saba",
+      "from": "0.2/0.6@32768",
+      "to": "0.22101768/0.661164@32768",
+      "kind": "price-rise"
+    },
+    {
+      "id": "mistralai/mistral-small-24b-instruct-2501",
+      "from": "0.05/0.08@32768",
+      "to": "0.05/0.08@128000",
+      "kind": "context"
+    },
+    {
+      "id": "nex-agi/nex-n2.5-pro",
+      "from": "0.075/0.25@262144",
+      "to": "0.089225/0.297415@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "nex-agi/nex-n2.6",
+      "from": "0.12/0.4@262144",
+      "to": "0/0@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "from": "0.075/0.4@1048576",
+      "to": "0.075/0.4@262144",
+      "kind": "context"
+    },
+    {
+      "id": "openai/gpt-3.5-turbo",
+      "from": "0.5/1.5@4095",
+      "to": "0.5/1.5@4097",
+      "kind": "context"
+    },
+    {
+      "id": "openai/gpt-6-astra-healthcare",
+      "from": "8/40@1050000",
+      "to": "10/50@1050000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "openai/o1-mini",
+      "from": "0.9075/3.63@128000",
+      "to": "1.1/4.4@128000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "openai/o1",
+      "from": "11.25/45@200000",
+      "to": "15/60@200000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "poolside/laguna-s-2.1",
+      "from": "0.09/0.18@1000000",
+      "to": "0.09522/0.19044@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "qwen/qwen2.5-72b-instruct",
+      "from": "0.36/0.4@128000",
+      "to": "0.36/0.4@131072",
+      "kind": "context"
+    },
+    {
+      "id": "qwen/qwen3-235b-a22b-thinking-2507",
+      "from": "0.356737455/0.594562425@128000",
+      "to": "0.356737455/0.594562425@262144",
+      "kind": "context"
+    },
+    {
+      "id": "qwen/qwen3-8b",
+      "from": "0.05/0.35@128000",
+      "to": "0.522264/0.522264@128000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "sao10k/l3.1-euryale-70b",
+      "from": "0.85/0.85@131072",
+      "to": "1.534523/1.534523@128000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "stepfun/step-5",
+      "from": "1/2.7@1000000",
+      "to": "1/2.7@1048576",
+      "kind": "context"
+    },
+    {
+      "id": "tencent/hy4-preview",
+      "from": "0.417/1.25@1048576",
+      "to": "0.834/2.501@1048576",
+      "kind": "price-rise"
+    },
+    {
+      "id": "undi95/remm-slerp-l2-13b",
+      "from": "0.3/0.5@6144",
+      "to": "0.529/0.7935@6144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "upstage/solar-mini4",
+      "from": "0.05/0.2@524288",
+      "to": "0.05556/0.22224@524288",
+      "kind": "price-rise"
+    },
+    {
+      "id": "x-ai/grok-4.1-fast-reasoning",
+      "from": "0.2/0.5@131072",
+      "to": "0.2/0.5@2000000",
+      "kind": "context"
+    },
+    {
+      "id": "x-ai/grok-build-0.1",
+      "from": "0.8/1.6@262144",
+      "to": "1/2@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "xiaomi/mimo-v2.5-pro",
+      "from": "0.3045/0.609@1050000",
+      "to": "0.435/0.87@1050000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "xiaomi/mimo-v2.5",
+      "from": "0.119/0.238@1050000",
+      "to": "0.14/0.28@1050000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-4.7-flash",
+      "from": "0.06/0.4@202753",
+      "to": "0.06/0.4@203000",
+      "kind": "context"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "from": "0/0@1050000",
+      "to": "0.09/0.3@1050000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-5v-turbo",
+      "from": "0.726/3.1946@202752",
+      "to": "0.726/3.1946@204800",
+      "kind": "context"
+    },
+    {
+      "id": "z-ai/glm-flash-latest",
+      "from": "0/0@1050000",
+      "to": "0.09/0.3@1050000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "cohere/command-a-latest",
+      "from": "0.3/1.5@192000",
+      "to": "0.3/1.5@436000",
+      "kind": "context"
+    },
+    {
+      "id": "nvidia/nemotron-super-latest",
+      "from": "0.075/0.4@1048576",
+      "to": "0.075/0.4@262144",
+      "kind": "context"
+    }
+  ],
+  "removed": [
+    "atria-asi/atria-dawn-preview",
+    "dots-studio/dots-3-note-preview",
+    "nvidia/nemotron-parse-2.0",
+    "parallel/decisions-fast",
+    "stealth/frantic-ferret",
+    "stealth/tinsel-alpha",
+    "venice/hermes-3-llama-3.1-405b",
+    "venice/minimax-m27"
+  ],
+  "spotlight": {
+    "id": "anthracite-org/magnum-v4-72b",
+    "name": "Magnum V4 72B",
+    "provider": "anthracite-org",
+    "logo": null,
+    "context": 32768,
+    "inPrice": 3.174,
+    "outPrice": 5.29,
+    "free": false,
+    "created": 1729555200,
+    "category": "text",
+    "excerpt": "Magnum V4 72B is an Anthracite fine-tune of Qwen 2.5 72B that aims to match the prose quality of Claude 3 Sonnet and Opus."
+  },
+  "notable": true,
+  "label": "price-cut",
+  "parts": [
+    "~anthracite-org/magnum-v4-72b 2.5/5@32768->3.174/5.29@32768",
+    "~arcee-ai/trinity-large-thinking 0.25/0.8@262144->0.23276/0.8993@262144",
+    "~cohere/command-a-plus 0.3/1.5@192000->0.3/1.5@436000",
+    "~cohere/command-a 2.5/10@262144->2.5/10@288000",
+    "~cohere/command-r7b-12-2024 0.0375/0.15@128000->0.0375/0.15@132000",
+    "~ibm-granite/granite-4.0-h-micro 0.017/0.112@128000->0.017986/0.118496@131000",
+    "~ibm-granite/granite-4.2-30b 0.16/0.65@131072->0/0@131072",
+    "~inception/mercury-2.5 0.04/0.15@260000->0.2116/0.7935@260000",
+    "~mancer/weaver 0.3/0.5@8000->0.7935/1.058@8000",
+    "~meituan/longcat-2.0 0.3/1.2@1048576->0.75/2.95@1048576",
+    "~meta/muse-glimmer-30b 0.25/1@131072->0.3/1.2@131072",
+    "~mistralai/mistral-medium-3 0.44448/2.2224@131072->0.44448/2.2224@262144",
+    "~mistralai/mistral-saba 0.2/0.6@32768->0.22101768/0.661164@32768",
+    "~mistralai/mistral-small-24b-instruct-2501 0.05/0.08@32768->0.05/0.08@128000",
+    "~nex-agi/nex-n2.5-pro 0.075/0.25@262144->0.089225/0.297415@262144",
+    "~nex-agi/nex-n2.6 0.12/0.4@262144->0/0@262144",
+    "~nvidia/nemotron-3-super-120b-a12b 0.075/0.4@1048576->0.075/0.4@262144",
+    "~openai/gpt-3.5-turbo 0.5/1.5@4095->0.5/1.5@4097",
+    "~openai/gpt-6-astra-healthcare 8/40@1050000->10/50@1050000",
+    "~openai/o1-mini 0.9075/3.63@128000->1.1/4.4@128000",
+    "~openai/o1 11.25/45@200000->15/60@200000",
+    "~poolside/laguna-s-2.1 0.09/0.18@1000000->0.09522/0.19044@1000000",
+    "~qwen/qwen2.5-72b-instruct 0.36/0.4@128000->0.36/0.4@131072",
+    "~qwen/qwen3-235b-a22b-thinking-2507 0.356737455/0.594562425@128000->0.356737455/0.594562425@262144",
+    "~qwen/qwen3-8b 0.05/0.35@128000->0.522264/0.522264@128000",
+    "~sao10k/l3.1-euryale-70b 0.85/0.85@131072->1.534523/1.534523@128000",
+    "~stepfun/step-5 1/2.7@1000000->1/2.7@1048576",
+    "~tencent/hy4-preview 0.417/1.25@1048576->0.834/2.501@1048576",
+    "~undi95/remm-slerp-l2-13b 0.3/0.5@6144->0.529/0.7935@6144",
+    "~upstage/solar-mini4 0.05/0.2@524288->0.05556/0.22224@524288",
+    "~x-ai/grok-4.1-fast-reasoning 0.2/0.5@131072->0.2/0.5@2000000",
+    "~x-ai/grok-build-0.1 0.8/1.6@262144->1/2@262144",
+    "~xiaomi/mimo-v2.5-pro 0.3045/0.609@1050000->0.435/0.87@1050000",
+    "~xiaomi/mimo-v2.5 0.119/0.238@1050000->0.14/0.28@1050000",
+    "~z-ai/glm-4.7-flash 0.06/0.4@202753->0.06/0.4@203000",
+    "~z-ai/glm-5.3-flash 0/0@1050000->0.09/0.3@1050000",
+    "~z-ai/glm-5v-turbo 0.726/3.1946@202752->0.726/3.1946@204800",
+    "~z-ai/glm-flash-latest 0/0@1050000->0.09/0.3@1050000",
+    "~cohere/command-a-latest 0.3/1.5@192000->0.3/1.5@436000",
+    "~nvidia/nemotron-super-latest 0.075/0.4@1048576->0.075/0.4@262144",
+    "-atria-asi/atria-dawn-preview",
+    "-dots-studio/dots-3-note-preview",
+    "-nvidia/nemotron-parse-2.0",
+    "-parallel/decisions-fast",
+    "-stealth/frantic-ferret",
+    "-stealth/tinsel-alpha",
+    "-venice/hermes-3-llama-3.1-405b",
+    "-venice/minimax-m27"
+  ]
+}
