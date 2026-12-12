@@ -1,0 +1,29 @@
+{
+  "id": "061-20261212-models-pricing-a7be55f6ef",
+  "hash": "a7be55f6ef",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "3 new models: clef-2, drex-max-v2, gpt-6.3-astra",
+  "seconds": 29.5,
+  "renderedAt": "2026-12-12T23:08:39.486Z",
+  "commit": "9e7f8b9",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-061-20261212-models-pricing-a7be55f6ef.mp4",
+      "cover": "renders/model-drop-061-20261212-models-pricing-a7be55f6ef.png"
+    }
+  },
+  "source": "renders/model-drop-061-20261212-models-pricing-a7be55f6ef-source.tar.gz",
+  "scenes": {
+    "hook": "print",
+    "news": "spotlight",
+    "compare": "table",
+    "howto": "curl",
+    "cta": "model-page"
+  },
+  "createdAt": "2026-12-12T23:08:39.491Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-5a9b3f5f349fd4a8372d",
+    "draft": true
+  }
+}

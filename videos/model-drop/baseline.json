@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-11T00:12:47.575Z",
+  "acceptedAt": "2026-12-12T23:07:09.326Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -61,6 +61,7 @@
     "bytedance-seed/seed-2.0-lite",
     "bytedance-seed/seed-2.0-mini",
     "chinhnc/quyet-1.0-large",
+    "cloudflare/clef-2",
     "cloudflare/clef",
     "cognitivecomputations/dolphin-mistral-24b-venice-edition",
     "cohere/command-a-plus",
@@ -226,6 +227,7 @@
     "motif-technologies/motif-3",
     "nace-ai/drex-max-finance",
     "nace-ai/drex-max-v1.2",
+    "nace-ai/drex-max-v2",
     "nace-ai/drex-v1.5",
     "nace-ai/drex-v2.0",
     "nex-agi/nex-n2.5-mini",
@@ -300,6 +302,7 @@
     "openai/gpt-6.2-sol-healthcare",
     "openai/gpt-6.2-sol-pro",
     "openai/gpt-6.2-sol",
+    "openai/gpt-6.3-astra",
     "openai/gpt-oss-120b",
     "openai/gpt-oss-20b",
     "openai/o1-mini",
@@ -651,20 +654,20 @@
     },
     {
       "id": "anthropic/claude-fable-5-1",
-      "inPrice": 10,
-      "outPrice": 50,
+      "inPrice": 11,
+      "outPrice": 55,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-fable-5-2",
-      "inPrice": 8,
-      "outPrice": 40,
+      "inPrice": 8.8,
+      "outPrice": 44,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-fable-5",
-      "inPrice": 10,
-      "outPrice": 50,
+      "inPrice": 11,
+      "outPrice": 55,
       "context": 1000000
     },
     {
@@ -681,8 +684,8 @@
     },
     {
       "id": "anthropic/claude-opus-4-5",
-      "inPrice": 5,
-      "outPrice": 25,
+      "inPrice": 5.5,
+      "outPrice": 27.5,
       "context": 1000000
     },
     {
@@ -693,14 +696,14 @@
     },
     {
       "id": "anthropic/claude-opus-4-7",
-      "inPrice": 5,
-      "outPrice": 25,
+      "inPrice": 5.5,
+      "outPrice": 27.5,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-opus-4-8",
-      "inPrice": 5,
-      "outPrice": 25,
+      "inPrice": 5.5,
+      "outPrice": 27.5,
       "context": 1000000
     },
     {
@@ -711,8 +714,8 @@
     },
     {
       "id": "anthropic/claude-opus-5-5",
-      "inPrice": 4,
-      "outPrice": 20,
+      "inPrice": 4.4,
+      "outPrice": 22,
       "context": 1000000
     },
     {
@@ -723,8 +726,8 @@
     },
     {
       "id": "anthropic/claude-opus-5",
-      "inPrice": 5,
-      "outPrice": 25,
+      "inPrice": 5.5,
+      "outPrice": 27.5,
       "context": 1000000
     },
     {
@@ -747,14 +750,14 @@
     },
     {
       "id": "anthropic/claude-sonnet-5-5",
-      "inPrice": 2,
-      "outPrice": 10,
+      "inPrice": 2.2,
+      "outPrice": 11,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-sonnet-5",
-      "inPrice": 2,
-      "outPrice": 10,
+      "inPrice": 2.2,
+      "outPrice": 11,
       "context": 1000000
     },
     {
@@ -809,7 +812,7 @@
       "id": "baidu/ernie-5.5-flash-preview",
       "inPrice": 0.15,
       "outPrice": 0.6,
-      "context": 1024000
+      "context": 1048576
     },
     {
       "id": "baidu/ernie-light-dt-1.0",
@@ -882,6 +885,12 @@
       "inPrice": 0.08,
       "outPrice": 0,
       "context": 10000
+    },
+    {
+      "id": "cloudflare/clef-2",
+      "inPrice": 0.24,
+      "outPrice": 0,
+      "context": 65536
     },
     {
       "id": "cloudflare/clef",
@@ -1874,6 +1883,12 @@
       "context": 262144
     },
     {
+      "id": "nace-ai/drex-max-v2",
+      "inPrice": 0.04,
+      "outPrice": 0,
+      "context": 262144
+    },
+    {
       "id": "nace-ai/drex-v1.5",
       "inPrice": 0.05,
       "outPrice": 0,
@@ -2315,6 +2330,12 @@
       "id": "openai/gpt-6.2-sol",
       "inPrice": 1,
       "outPrice": 5,
+      "context": 1050000
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "inPrice": 8,
+      "outPrice": 40,
       "context": 1050000
     },
     {
@@ -3489,14 +3510,14 @@
     },
     {
       "id": "anthropic/claude-opus-latest",
-      "inPrice": 4,
-      "outPrice": 20,
+      "inPrice": 4.4,
+      "outPrice": 22,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-sonnet-latest",
-      "inPrice": 2,
-      "outPrice": 10,
+      "inPrice": 2.2,
+      "outPrice": 11,
       "context": 1000000
     },
     {

@@ -1,0 +1,38 @@
+{
+  "seed": "061-20261212-models-pricing-a7be55f6ef",
+  "picks": {
+    "hook": "print",
+    "news": "spotlight",
+    "compare": "table",
+    "howto": "curl",
+    "cta": "model-page"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "3 new models just landed on AnyRouter.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "Meet Clef 2, Drex Max v2 and GPT-6.3 Astra.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Per 1M tokens: $0.24 in, $0 out. Context: 66K tokens.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "Any HTTP client works: send your AnyRouter key to the decisions endpoint.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Every model in this drop is on the AnyRouter models page.",
+      "source": "facts"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "generatedAt": "2026-12-12T23:07:09.326Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 532,
+    "listed": 523,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 102,
+    "providerBackends": 102,
+    "free": 73
+  },
+  "pool": {
+    "keys": 677,
+    "donors": 482,
+    "requests": 462191
+  },
+  "added": [
+    {
+      "id": "cloudflare/clef-2",
+      "name": "Clef 2",
+      "provider": "cloudflare",
+      "logo": "cloudflare-color.svg",
+      "context": 65536,
+      "inPrice": 0.24,
+      "outPrice": 0,
+      "free": false,
+      "created": 1796947200,
+      "category": "text",
+      "excerpt": "Clef 2 is Cloudflare's most accurate multimodal decision model.",
+      "api": "decision"
+    },
+    {
+      "id": "nace-ai/drex-max-v2",
+      "name": "Drex Max v2",
+      "provider": "nace-ai",
+      "logo": null,
+      "context": 262144,
+      "inPrice": 0.04,
+      "outPrice": 0,
+      "free": false,
+      "created": 1796947200,
+      "category": "multimodal",
+      "excerpt": "Drex Max v2 is Nace AI's strongest multimodal decision model, the successor to Drex Max v1.2.",
+      "api": "decision"
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "logo": "openai-color.svg",
+      "context": 1050000,
+      "inPrice": 8,
+      "outPrice": 40,
+      "free": false,
+      "created": 1796947200,
+      "category": "multimodal",
+      "excerpt": "GPT-6.3 Astra is OpenAI's frontier model for complex professional work, from software and documents to computer use and 3D design."
+    }
+  ],
+  "changed": [
+    {
+      "id": "anthropic/claude-fable-5-1",
+      "from": "10/50@1000000",
+      "to": "11/55@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-fable-5-2",
+      "from": "8/40@1000000",
+      "to": "8.8/44@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-fable-5",
+      "from": "10/50@1000000",
+      "to": "11/55@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-opus-4-5",
+      "from": "5/25@1000000",
+      "to": "5.5/27.5@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-opus-4-7",
+      "from": "5/25@1000000",
+      "to": "5.5/27.5@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-opus-4-8",
+      "from": "5/25@1000000",
+      "to": "5.5/27.5@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-opus-5-5",
+      "from": "4/20@1000000",
+      "to": "4.4/22@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-opus-5",
+      "from": "5/25@1000000",
+      "to": "5.5/27.5@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-5",
+      "from": "2/10@1000000",
+      "to": "2.2/11@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5",
+      "from": "2/10@1000000",
+      "to": "2.2/11@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "from": "0.15/0.6@1024000",
+      "to": "0.15/0.6@1048576",
+      "kind": "context"
+    },
+    {
+      "id": "anthropic/claude-opus-latest",
+      "from": "4/20@1000000",
+      "to": "4.4/22@1000000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "anthropic/claude-sonnet-latest",
+      "from": "2/10@1000000",
+      "to": "2.2/11@1000000",
+      "kind": "price-rise"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "cloudflare/clef-2",
+    "name": "Clef 2",
+    "provider": "cloudflare",
+    "logo": "cloudflare-color.svg",
+    "context": 65536,
+    "inPrice": 0.24,
+    "outPrice": 0,
+    "free": false,
+    "created": 1796947200,
+    "category": "text",
+    "excerpt": "Clef 2 is Cloudflare's most accurate multimodal decision model.",
+    "api": "decision"
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+cloudflare/clef-2@0.24/0@65536",
+    "+nace-ai/drex-max-v2@0.04/0@262144",
+    "+openai/gpt-6.3-astra@8/40@1050000",
+    "~anthropic/claude-fable-5-1 10/50@1000000->11/55@1000000",
+    "~anthropic/claude-fable-5-2 8/40@1000000->8.8/44@1000000",
+    "~anthropic/claude-fable-5 10/50@1000000->11/55@1000000",
+    "~anthropic/claude-opus-4-5 5/25@1000000->5.5/27.5@1000000",
+    "~anthropic/claude-opus-4-7 5/25@1000000->5.5/27.5@1000000",
+    "~anthropic/claude-opus-4-8 5/25@1000000->5.5/27.5@1000000",
+    "~anthropic/claude-opus-5-5 4/20@1000000->4.4/22@1000000",
+    "~anthropic/claude-opus-5 5/25@1000000->5.5/27.5@1000000",
+    "~anthropic/claude-sonnet-5-5 2/10@1000000->2.2/11@1000000",
+    "~anthropic/claude-sonnet-5 2/10@1000000->2.2/11@1000000",
+    "~baidu/ernie-5.5-flash-preview 0.15/0.6@1024000->0.15/0.6@1048576",
+    "~anthropic/claude-opus-latest 4/20@1000000->4.4/22@1000000",
+    "~anthropic/claude-sonnet-latest 2/10@1000000->2.2/11@1000000"
+  ]
+}
