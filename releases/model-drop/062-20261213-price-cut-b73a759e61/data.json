@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-12-13T22:51:57.006Z",
+  "mode": "diff",
+  "kind": "price-cut",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 532,
+    "listed": 523,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 102,
+    "providerBackends": 102,
+    "free": 72
+  },
+  "pool": {
+    "keys": 773,
+    "donors": 574,
+    "requests": 482521
+  },
+  "added": [],
+  "changed": [
+    {
+      "id": "openai/gpt-6.2-astra",
+      "from": "4/20@1050000",
+      "to": "8/40@1050000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "from": "8/40@1050000",
+      "to": "4/20@1050000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.4",
+      "from": "0/0@4194304",
+      "to": "0.11/0.55@4194304",
+      "kind": "price-rise"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "openai/gpt-6.2-astra",
+    "name": "GPT-6.2 Astra",
+    "provider": "OpenAI",
+    "logo": "openai-color.svg",
+    "context": 1050000,
+    "inPrice": 8,
+    "outPrice": 40,
+    "free": false,
+    "created": 1794873600,
+    "category": "multimodal",
+    "excerpt": "GPT-6.2 Astra is OpenAI's frontier model for complex professional work, from software and documents to computer use and 3D design."
+  },
+  "notable": true,
+  "label": "price-cut",
+  "parts": [
+    "~openai/gpt-6.2-astra 4/20@1050000->8/40@1050000",
+    "~openai/gpt-6.3-astra 8/40@1050000->4/20@1050000",
+    "~subquadratic/subq-savant-1.4 0/0@4194304->0.11/0.55@4194304"
+  ]
+}

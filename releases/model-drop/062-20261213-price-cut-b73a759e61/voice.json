@@ -1,0 +1,38 @@
+{
+  "seed": "062-20261213-price-cut-b73a759e61",
+  "picks": {
+    "hook": "terminal",
+    "news": "dossier",
+    "compare": "beforeafter",
+    "howto": "sdk",
+    "cta": "classic"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "GPT-6.2 Astra is in the AnyRouter catalog. Look it up from your terminal.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "On file: GPT-6.2 Astra, by OpenAI, with a 1.1M token context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "It goes from $4.00 in and $20.00 out to $8.00 in and $40.00 out.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "On the OpenAI SDK? Point its base URL at AnyRouter, and keep your code.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Get started with the setup script: 523 models from 17+ providers.",
+      "source": "facts"
+    }
+  ]
+}

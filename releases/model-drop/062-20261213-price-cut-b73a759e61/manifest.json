@@ -1,0 +1,29 @@
+{
+  "id": "062-20261213-price-cut-b73a759e61",
+  "hash": "b73a759e61",
+  "kind": "model-drop",
+  "label": "price-cut",
+  "title": "Price drop: gpt-6.3-astra down 50%",
+  "seconds": 37,
+  "renderedAt": "2026-12-13T22:54:42.546Z",
+  "commit": "3c45ac2",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-062-20261213-price-cut-b73a759e61.mp4",
+      "cover": "renders/model-drop-062-20261213-price-cut-b73a759e61.png"
+    }
+  },
+  "source": "renders/model-drop-062-20261213-price-cut-b73a759e61-source.tar.gz",
+  "scenes": {
+    "hook": "terminal",
+    "news": "dossier",
+    "compare": "beforeafter",
+    "howto": "sdk",
+    "cta": "classic"
+  },
+  "createdAt": "2026-12-13T22:54:42.554Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-d66cb45e42859bb5973e",
+    "draft": true
+  }
+}

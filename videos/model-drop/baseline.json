@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-12T23:07:09.326Z",
+  "acceptedAt": "2026-12-13T22:51:57.007Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -2310,8 +2310,8 @@
     },
     {
       "id": "openai/gpt-6.2-astra",
-      "inPrice": 4,
-      "outPrice": 20,
+      "inPrice": 8,
+      "outPrice": 40,
       "context": 1050000
     },
     {
@@ -2334,8 +2334,8 @@
     },
     {
       "id": "openai/gpt-6.3-astra",
-      "inPrice": 8,
-      "outPrice": 40,
+      "inPrice": 4,
+      "outPrice": 20,
       "context": 1050000
     },
     {
@@ -3018,8 +3018,8 @@
     },
     {
       "id": "subquadratic/subq-savant-1.4",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.11,
+      "outPrice": 0.55,
       "context": 4194304
     },
     {
