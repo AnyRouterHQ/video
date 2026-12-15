@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-13T22:51:57.007Z",
+  "acceptedAt": "2026-12-15T03:39:24.857Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -92,6 +92,7 @@
     "deepseek/deepseek-v4-flash",
     "deepseek/deepseek-v4-pro",
     "deepseek/deepseek-v4.1-flash-1017",
+    "deepseek/deepseek-v4.1-flash-1214",
     "deepseek/deepseek-v4.1-flash",
     "elorian/glimpse",
     "fastino/glide-27b",
@@ -1071,6 +1072,12 @@
       "inPrice": 0.075,
       "outPrice": 0.3,
       "context": 1056784
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "inPrice": 0.15,
+      "outPrice": 0.6,
+      "context": 1048576
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",

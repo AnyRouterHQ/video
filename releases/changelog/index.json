@@ -1056,6 +1056,32 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-c620dd7c78a755c4624e",
         "draft": true
       }
+    },
+    {
+      "id": "043-20261215-2026-12-14-87af21f036",
+      "hash": "87af21f036",
+      "kind": "changelog",
+      "label": "2026-12-14",
+      "title": "DeepSeek V4.1 Flash 1214 added",
+      "seconds": 13.5,
+      "renderedAt": "2026-12-15T03:41:10.997Z",
+      "commit": "bc9dc70",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-043-20261215-2026-12-14-87af21f036.mp4",
+          "cover": "renders/changelog-043-20261215-2026-12-14-87af21f036.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-043-20261215-2026-12-14-87af21f036-portrait.mp4",
+          "cover": "renders/changelog-043-20261215-2026-12-14-87af21f036-portrait.png"
+        }
+      },
+      "source": "renders/changelog-043-20261215-2026-12-14-87af21f036-source.tar.gz",
+      "createdAt": "2026-12-15T03:41:11.001Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-2780e361c46d8f8a6a6c",
+        "draft": true
+      }
     }
   ]
 }

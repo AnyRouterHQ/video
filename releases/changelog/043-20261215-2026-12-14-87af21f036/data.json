@@ -1,0 +1,19 @@
+{
+  "notable": true,
+  "label": "2026-12-14",
+  "parts": [
+    "2026-12-14-catalog"
+  ],
+  "date": "2026-12-14",
+  "entries": [
+    {
+      "slug": "2026-12-14-catalog",
+      "date": "2026-12-14",
+      "title": "DeepSeek V4.1 Flash 1214 added",
+      "summary": "1 model from 1 provider joined the catalog the week of 2026-12-14.",
+      "link": "https://anyrouter.dev/blog/releases/2026-12-14-catalog",
+      "type": "added"
+    }
+  ],
+  "total": 1
+}

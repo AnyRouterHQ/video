@@ -1,0 +1,38 @@
+{
+  "seed": "063-20261215-new-model-e5b5cb9ab6",
+  "picks": {
+    "hook": "headline",
+    "news": "classic",
+    "compare": "specsheet",
+    "howto": "curl",
+    "cta": "one-key"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "DeepSeek V4.1 Flash 1214 is live on AnyRouter.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "DeepSeek V4.1 Flash 1214 is a text model from DeepSeek.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "It costs $0.15 in and $0.60 out per 1M tokens, with a 1M context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "Any HTTP client works: send your AnyRouter key to the chat completions endpoint.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "524 models, 72 of them free, from 17+ providers, on a single AnyRouter key.",
+      "source": "facts"
+    }
+  ]
+}
