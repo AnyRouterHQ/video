@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-15T03:39:24.857Z",
+  "acceptedAt": "2026-12-16T02:57:09.757Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -186,6 +186,7 @@
     "minimax/m2.7",
     "minimax/m2",
     "minimax/m3",
+    "minimax/m4-highspeed",
     "minimax/m4",
     "minimax/minimax-m1",
     "minimax/minimax-m3.1-flash",
@@ -243,6 +244,7 @@
     "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-bolt-e4b",
     "nvidia/nemotron-3.5-content-safety",
+    "nvidia/nemotron-3.5-decision",
     "nvidia/nemotron-3.5-embed-1b",
     "nvidia/nemotron-3.5-embed-8b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -337,6 +339,8 @@
     "poolside/laguna-xs-2.1",
     "prism-ml/ternary-bonsai-2-27b",
     "prism-ml/ternary-bonsai-2-9b",
+    "quiverai/arrow-2.5-telos",
+    "quiverai/arrow-2.5",
     "qwen/qwen-2.5-7b-instruct",
     "qwen/qwen-flash",
     "qwen/qwen-plus",
@@ -1638,6 +1642,12 @@
       "context": 1048576
     },
     {
+      "id": "minimax/m4-highspeed",
+      "inPrice": 1.6,
+      "outPrice": 6.2,
+      "context": 1000000
+    },
+    {
       "id": "minimax/m4",
       "inPrice": 0.8,
       "outPrice": 3.1,
@@ -1977,6 +1987,12 @@
       "id": "nvidia/nemotron-3.5-content-safety",
       "inPrice": 0.05,
       "outPrice": 0.15,
+      "context": 131072
+    },
+    {
+      "id": "nvidia/nemotron-3.5-decision",
+      "inPrice": 0,
+      "outPrice": 0,
       "context": 131072
     },
     {
@@ -2544,6 +2560,18 @@
       "context": 262144
     },
     {
+      "id": "quiverai/arrow-2.5-telos",
+      "inPrice": 6,
+      "outPrice": 30,
+      "context": 131072
+    },
+    {
+      "id": "quiverai/arrow-2.5",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 131072
+    },
+    {
       "id": "qwen/qwen-2.5-7b-instruct",
       "inPrice": 0.1,
       "outPrice": 0.2,
@@ -2809,8 +2837,8 @@
     },
     {
       "id": "radixark/daisyrose-27b",
-      "inPrice": 0.2,
-      "outPrice": 2.5,
+      "inPrice": 0.15,
+      "outPrice": 1.875,
       "context": 262144
     },
     {

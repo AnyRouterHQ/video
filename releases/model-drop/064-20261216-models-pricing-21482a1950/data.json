@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-12-16T02:57:09.756Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 537,
+    "listed": 528,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 103,
+    "providerBackends": 103,
+    "free": 74
+  },
+  "pool": {
+    "keys": 797,
+    "donors": 595,
+    "requests": 499340
+  },
+  "added": [
+    {
+      "id": "nvidia/nemotron-3.5-decision",
+      "name": "Nemotron 3.5 Decision",
+      "provider": "nvidia",
+      "logo": "nvidia-color.svg",
+      "context": 131072,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1797292800,
+      "category": "text",
+      "excerpt": "Nemotron 3.5 Decision is NVIDIA's open 8.49B decision model.",
+      "api": "decision"
+    },
+    {
+      "id": "quiverai/arrow-2.5-telos",
+      "name": "Arrow 2.5 Telos",
+      "provider": "quiverai",
+      "logo": null,
+      "context": 131072,
+      "inPrice": 6,
+      "outPrice": 30,
+      "free": false,
+      "created": 1797292800,
+      "category": "text",
+      "excerpt": "Arrow 2.5 Telos is the higher-refinement Arrow 2.5 preview."
+    },
+    {
+      "id": "quiverai/arrow-2.5",
+      "name": "Arrow 2.5",
+      "provider": "quiverai",
+      "logo": null,
+      "context": 131072,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1797292800,
+      "category": "text",
+      "excerpt": "Arrow 2.5 is QuiverAI's preview SVG model."
+    },
+    {
+      "id": "minimax/m4-highspeed",
+      "name": "MiniMax M4 Highspeed",
+      "provider": "minimax",
+      "logo": "minimax-color.svg",
+      "context": 1000000,
+      "inPrice": 1.6,
+      "outPrice": 6.2,
+      "free": false,
+      "created": 1797206400,
+      "category": "multimodal",
+      "excerpt": "MiniMax M4 Highspeed is the high-speed version of MiniMax M4, with the same model quality and about 2-3x the output speed."
+    }
+  ],
+  "changed": [
+    {
+      "id": "radixark/daisyrose-27b",
+      "from": "0.2/2.5@262144",
+      "to": "0.15/1.875@262144",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "nvidia/nemotron-3.5-decision",
+    "name": "Nemotron 3.5 Decision",
+    "provider": "nvidia",
+    "logo": "nvidia-color.svg",
+    "context": 131072,
+    "inPrice": 0,
+    "outPrice": 0,
+    "free": true,
+    "created": 1797292800,
+    "category": "text",
+    "excerpt": "Nemotron 3.5 Decision is NVIDIA's open 8.49B decision model.",
+    "api": "decision"
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+nvidia/nemotron-3.5-decision@0/0@131072",
+    "+quiverai/arrow-2.5-telos@6/30@131072",
+    "+quiverai/arrow-2.5@0/0@131072",
+    "+minimax/m4-highspeed@1.6/6.2@1000000",
+    "~radixark/daisyrose-27b 0.2/2.5@262144->0.15/1.875@262144"
+  ]
+}

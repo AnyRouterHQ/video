@@ -1,0 +1,38 @@
+{
+  "seed": "064-20261216-models-pricing-21482a1950",
+  "picks": {
+    "hook": "count",
+    "news": "classic",
+    "compare": "free-stamp",
+    "howto": "anyr",
+    "cta": "model-page"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "4 new models on AnyRouter, from 3 makers.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "In this drop: Nemotron 3.5 Decision, Arrow 2.5 Telos, Arrow 2.5 and MiniMax M4 Highspeed.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Nemotron 3.5 Decision is free on AnyRouter: $0 in and $0 out.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "From a terminal: sign in with anyr, then send it state and a question with anyr decision.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Every model in this drop is on the AnyRouter models page.",
+      "source": "facts"
+    }
+  ]
+}

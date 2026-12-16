@@ -1,0 +1,29 @@
+{
+  "id": "064-20261216-models-pricing-21482a1950",
+  "hash": "21482a1950",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "4 new models: nemotron-3.5-decision, arrow-2.5-telos, arrow-2.5 +1 more",
+  "seconds": 35.5,
+  "renderedAt": "2026-12-16T02:59:49.738Z",
+  "commit": "a48f762",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-064-20261216-models-pricing-21482a1950.mp4",
+      "cover": "renders/model-drop-064-20261216-models-pricing-21482a1950.png"
+    }
+  },
+  "source": "renders/model-drop-064-20261216-models-pricing-21482a1950-source.tar.gz",
+  "scenes": {
+    "hook": "count",
+    "news": "classic",
+    "compare": "free-stamp",
+    "howto": "anyr",
+    "cta": "model-page"
+  },
+  "createdAt": "2026-12-16T02:59:49.746Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-f4f695b1f651aa684cd6",
+    "draft": true
+  }
+}
