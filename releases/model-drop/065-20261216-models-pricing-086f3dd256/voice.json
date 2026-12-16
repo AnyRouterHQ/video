@@ -1,0 +1,38 @@
+{
+  "seed": "065-20261216-models-pricing-086f3dd256",
+  "picks": {
+    "hook": "print",
+    "news": "spotlight",
+    "compare": "specsheet",
+    "howto": "curl",
+    "cta": "one-key"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "2 new models just landed on AnyRouter.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "Meet Gemini Decision 2 and Liquid d1.3.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Gemini Decision 2 costs $0.10 in and $0 out per 1M tokens, with a 262K context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "Any HTTP client works: send your AnyRouter key to the decisions endpoint.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "530 models, 71 of them free, from 17+ providers, on a single AnyRouter key.",
+      "source": "facts"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-16T02:57:09.757Z",
+  "acceptedAt": "2026-12-16T17:58:01.741Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -116,6 +116,7 @@
     "google/gemini-4-hydrogen",
     "google/gemini-4-neon",
     "google/gemini-decision-1",
+    "google/gemini-decision-2",
     "google/gemini-embedding-2",
     "google/gemma-2-27b-it",
     "google/gemma-3-4b-it",
@@ -154,6 +155,7 @@
     "liquid/d1-ultra",
     "liquid/d1.2",
     "liquid/d1.3-ultra",
+    "liquid/d1.3",
     "liquid/d1",
     "liquid/lfm-2.5-2.6b",
     "liquid/lfm-2.5-24b-a2b",
@@ -1222,6 +1224,12 @@
       "context": 262144
     },
     {
+      "id": "google/gemini-decision-2",
+      "inPrice": 0.1,
+      "outPrice": 0,
+      "context": 262144
+    },
+    {
       "id": "google/gemini-embedding-2",
       "inPrice": 0.2,
       "outPrice": 0,
@@ -1446,6 +1454,12 @@
     {
       "id": "liquid/d1.3-ultra",
       "inPrice": 0.042,
+      "outPrice": 0,
+      "context": 65536
+    },
+    {
+      "id": "liquid/d1.3",
+      "inPrice": 0.02,
       "outPrice": 0,
       "context": 65536
     },
@@ -1859,8 +1873,8 @@
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 2,
+      "outPrice": 10,
       "context": 1113088
     },
     {
@@ -2567,8 +2581,8 @@
     },
     {
       "id": "quiverai/arrow-2.5",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 4,
+      "outPrice": 20,
       "context": 131072
     },
     {
@@ -3629,8 +3643,8 @@
     },
     {
       "id": "moonshotai/kimi-pro-latest",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 2,
+      "outPrice": 10,
       "context": 1113088
     },
     {

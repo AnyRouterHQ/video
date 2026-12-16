@@ -1,0 +1,29 @@
+{
+  "id": "065-20261216-models-pricing-086f3dd256",
+  "hash": "086f3dd256",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "2 new models: gemini-decision-2, d1.3",
+  "seconds": 33,
+  "renderedAt": "2026-12-16T18:00:10.158Z",
+  "commit": "1fee91f",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-065-20261216-models-pricing-086f3dd256.mp4",
+      "cover": "renders/model-drop-065-20261216-models-pricing-086f3dd256.png"
+    }
+  },
+  "source": "renders/model-drop-065-20261216-models-pricing-086f3dd256-source.tar.gz",
+  "scenes": {
+    "hook": "print",
+    "news": "spotlight",
+    "compare": "specsheet",
+    "howto": "curl",
+    "cta": "one-key"
+  },
+  "createdAt": "2026-12-16T18:00:10.165Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-e9bf7c6ea35b04041b25",
+    "draft": true
+  }
+}

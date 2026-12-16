@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-12-16T17:58:01.741Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 539,
+    "listed": 530,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 103,
+    "providerBackends": 103,
+    "free": 71
+  },
+  "pool": {
+    "keys": 835,
+    "donors": 628,
+    "requests": 503030
+  },
+  "added": [
+    {
+      "id": "google/gemini-decision-2",
+      "name": "Gemini Decision 2",
+      "provider": "Google",
+      "logo": "google-color.svg",
+      "context": 262144,
+      "inPrice": 0.1,
+      "outPrice": 0,
+      "free": false,
+      "created": 1797292800,
+      "category": "text",
+      "excerpt": "Gemini Decision 2 is Google's decision model.",
+      "api": "decision"
+    },
+    {
+      "id": "liquid/d1.3",
+      "name": "Liquid d1.3",
+      "provider": "liquid",
+      "logo": "liquid.svg",
+      "context": 65536,
+      "inPrice": 0.02,
+      "outPrice": 0,
+      "free": false,
+      "created": 1797292800,
+      "category": "text",
+      "excerpt": "Liquid d1.3 is Liquid AI's faster hosted decision model, built on the d1.3-ultra recipe at less than half the price.",
+      "api": "decision"
+    }
+  ],
+  "changed": [
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "from": "0/0@1113088",
+      "to": "2/10@1113088",
+      "kind": "price-rise"
+    },
+    {
+      "id": "quiverai/arrow-2.5",
+      "from": "0/0@131072",
+      "to": "4/20@131072",
+      "kind": "price-rise"
+    },
+    {
+      "id": "moonshotai/kimi-pro-latest",
+      "from": "0/0@1113088",
+      "to": "2/10@1113088",
+      "kind": "price-rise"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "google/gemini-decision-2",
+    "name": "Gemini Decision 2",
+    "provider": "Google",
+    "logo": "google-color.svg",
+    "context": 262144,
+    "inPrice": 0.1,
+    "outPrice": 0,
+    "free": false,
+    "created": 1797292800,
+    "category": "text",
+    "excerpt": "Gemini Decision 2 is Google's decision model.",
+    "api": "decision"
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+google/gemini-decision-2@0.1/0@262144",
+    "+liquid/d1.3@0.02/0@65536",
+    "~moonshotai/kimi-k3.1-pro 0/0@1113088->2/10@1113088",
+    "~quiverai/arrow-2.5 0/0@131072->4/20@131072",
+    "~moonshotai/kimi-pro-latest 0/0@1113088->2/10@1113088"
+  ]
+}
