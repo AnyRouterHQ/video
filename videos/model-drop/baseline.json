@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-16T17:58:01.741Z",
+  "acceptedAt": "2026-12-17T14:23:02.204Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -43,6 +43,7 @@
     "apodex/apodex-1.1-mini",
     "apple/foundation-model",
     "arcee-ai/trinity-large-thinking",
+    "arena/arena-auto",
     "atria-asi/atria-dawn",
     "baai/bge-base-en-v1.5",
     "baai/bge-large",
@@ -152,6 +153,7 @@
     "intfloat/multilingual-e5-large",
     "jaredpalmer/kev-4b",
     "kt/midm-k-3.0-pro",
+    "langchain/raven-1",
     "liquid/d1-ultra",
     "liquid/d1.2",
     "liquid/d1.3-ultra",
@@ -325,6 +327,7 @@
     "particle-ai/particle-1",
     "perceptron/perceptron-mk1.5",
     "perceptron/perceptron-mk1",
+    "perplexity/guardian-1-decider",
     "perplexity/pplx-decider-flash-v1.2",
     "perplexity/pplx-decider-flash-v1.3",
     "perplexity/pplx-decider-v1-27b",
@@ -441,7 +444,9 @@
     "thinkingmachines/inkling-2-small",
     "thinkingmachines/inkling-small",
     "thinkingmachines/inkling",
-    "typesafe/jev",
+    "typesafe/jev-1.13",
+    "typesafe/jev-1.14",
+    "typesafe/jev-1.16",
     "unbiased/pareto-26.10",
     "unbiased/pareto-26.9",
     "undi95/remm-slerp-l2-13b",
@@ -784,6 +789,12 @@
       "inPrice": 0.23276,
       "outPrice": 0.8993,
       "context": 262144
+    },
+    {
+      "id": "arena/arena-auto",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 1000000
     },
     {
       "id": "atria-asi/atria-dawn",
@@ -1438,6 +1449,12 @@
       "inPrice": 0.2,
       "outPrice": 0.8,
       "context": 261795
+    },
+    {
+      "id": "langchain/raven-1",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 5000000
     },
     {
       "id": "liquid/d1-ultra",
@@ -2478,6 +2495,12 @@
       "context": 32768
     },
     {
+      "id": "perplexity/guardian-1-decider",
+      "inPrice": 0.02,
+      "outPrice": 0,
+      "context": 262144
+    },
+    {
       "id": "perplexity/pplx-decider-flash-v1.2",
       "inPrice": 0,
       "outPrice": 0,
@@ -3174,7 +3197,19 @@
       "context": 1048576
     },
     {
-      "id": "typesafe/jev",
+      "id": "typesafe/jev-1.13",
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "context": 64000
+    },
+    {
+      "id": "typesafe/jev-1.14",
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "context": 64000
+    },
+    {
+      "id": "typesafe/jev-1.16",
       "inPrice": 0.042,
       "outPrice": 0,
       "context": 64000

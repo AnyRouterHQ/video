@@ -1466,6 +1466,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-e9bf7c6ea35b04041b25",
         "draft": true
       }
+    },
+    {
+      "id": "066-20261217-new-models-12f952cb3d",
+      "hash": "12f952cb3d",
+      "kind": "model-drop",
+      "label": "new-models",
+      "title": "6 new models: arena-auto, raven-1, guardian-1-decider +3 more",
+      "seconds": 34,
+      "renderedAt": "2026-12-17T14:25:14.780Z",
+      "commit": "6877a84",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-066-20261217-new-models-12f952cb3d.mp4",
+          "cover": "renders/model-drop-066-20261217-new-models-12f952cb3d.png"
+        }
+      },
+      "source": "renders/model-drop-066-20261217-new-models-12f952cb3d-source.tar.gz",
+      "scenes": {
+        "hook": "headline",
+        "news": "classic",
+        "compare": "table",
+        "howto": "sdk",
+        "cta": "model-page"
+      },
+      "createdAt": "2026-12-17T14:25:14.787Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-d8495ecb089d6f45000e",
+        "draft": true
+      }
     }
   ]
 }

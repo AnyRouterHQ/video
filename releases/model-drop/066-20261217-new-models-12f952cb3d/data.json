@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-12-17T14:23:02.204Z",
+  "mode": "diff",
+  "kind": "new-models",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 544,
+    "listed": 535,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 105,
+    "providerBackends": 105,
+    "free": 73
+  },
+  "pool": {
+    "keys": 842,
+    "donors": 634,
+    "requests": 507207
+  },
+  "added": [
+    {
+      "id": "arena/arena-auto",
+      "name": "Arena Auto",
+      "provider": "arena",
+      "logo": null,
+      "context": 1000000,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1797379200,
+      "category": "multimodal",
+      "excerpt": "Arena Auto picks a model for the request."
+    },
+    {
+      "id": "langchain/raven-1",
+      "name": "raven-1",
+      "provider": "langchain",
+      "logo": null,
+      "context": 5000000,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1797379200,
+      "category": "text",
+      "excerpt": "raven-1 is LangChain's trajectory model for evaluating agent runs.",
+      "api": "decision"
+    },
+    {
+      "id": "perplexity/guardian-1-decider",
+      "name": "Guardian 1 Decider",
+      "provider": "perplexity",
+      "logo": null,
+      "context": 262144,
+      "inPrice": 0.02,
+      "outPrice": 0,
+      "free": false,
+      "created": 1797379200,
+      "category": "text",
+      "excerpt": "Guardian 1 Decider is Perplexity's decision model for cybersecurity.",
+      "api": "decision"
+    },
+    {
+      "id": "typesafe/jev-1.16",
+      "name": "Jev 1.16",
+      "provider": "typesafe",
+      "logo": "typesafe-color.svg",
+      "context": 64000,
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "free": false,
+      "created": 1797379200,
+      "category": "text",
+      "excerpt": "Jev 1.16 is TypeSafe's long-term-support decision model.",
+      "api": "decision"
+    },
+    {
+      "id": "typesafe/jev-1.14",
+      "name": "Jev 1.14",
+      "provider": "typesafe",
+      "logo": "typesafe-color.svg",
+      "context": 64000,
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "free": false,
+      "created": 1791936000,
+      "category": "text",
+      "excerpt": "Jev 1.14 is TypeSafe's stable decision model.",
+      "api": "decision"
+    },
+    {
+      "id": "typesafe/jev-1.13",
+      "name": "Jev 1.13",
+      "provider": "typesafe",
+      "logo": "typesafe-color.svg",
+      "context": 64000,
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "free": false,
+      "created": 1789516800,
+      "category": "text",
+      "excerpt": "Jev 1.13 is TypeSafe's decision model.",
+      "api": "decision"
+    }
+  ],
+  "changed": [],
+  "removed": [
+    "typesafe/jev"
+  ],
+  "spotlight": {
+    "id": "arena/arena-auto",
+    "name": "Arena Auto",
+    "provider": "arena",
+    "logo": null,
+    "context": 1000000,
+    "inPrice": 0,
+    "outPrice": 0,
+    "free": true,
+    "created": 1797379200,
+    "category": "multimodal",
+    "excerpt": "Arena Auto picks a model for the request."
+  },
+  "notable": true,
+  "label": "new-models",
+  "parts": [
+    "+arena/arena-auto@0/0@1000000",
+    "+langchain/raven-1@0/0@5000000",
+    "+perplexity/guardian-1-decider@0.02/0@262144",
+    "+typesafe/jev-1.16@0.042/0@64000",
+    "+typesafe/jev-1.14@0.042/0@64000",
+    "+typesafe/jev-1.13@0.042/0@64000",
+    "-typesafe/jev"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "seed": "066-20261217-new-models-12f952cb3d",
+  "picks": {
+    "hook": "headline",
+    "news": "classic",
+    "compare": "table",
+    "howto": "sdk",
+    "cta": "model-page"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "6 new models, all on a single AnyRouter key.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "6 new models from 4 makers, led by Arena Auto.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Context for Arena Auto: 1M tokens.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "On the OpenAI SDK? Point its base URL at AnyRouter, and keep your code.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Every model in this drop is on the AnyRouter models page.",
+      "source": "facts"
+    }
+  ]
+}
