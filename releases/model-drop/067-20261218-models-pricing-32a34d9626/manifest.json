@@ -1,0 +1,29 @@
+{
+  "id": "067-20261218-models-pricing-32a34d9626",
+  "hash": "32a34d9626",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "4 new models: rerank-5-fast, rerank-5-pro, mistral-5-flash +1 more",
+  "seconds": 39.5,
+  "renderedAt": "2026-12-18T13:57:05.234Z",
+  "commit": "b55a996",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-067-20261218-models-pricing-32a34d9626.mp4",
+      "cover": "renders/model-drop-067-20261218-models-pricing-32a34d9626.png"
+    }
+  },
+  "source": "renders/model-drop-067-20261218-models-pricing-32a34d9626-source.tar.gz",
+  "scenes": {
+    "hook": "print",
+    "news": "classic",
+    "compare": "specsheet",
+    "howto": "curl",
+    "cta": "one-key"
+  },
+  "createdAt": "2026-12-18T13:57:05.241Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-10cd286227fed85255f6",
+    "draft": true
+  }
+}

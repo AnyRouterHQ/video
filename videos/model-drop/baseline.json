@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-17T14:23:02.204Z",
+  "acceptedAt": "2026-12-18T13:54:31.022Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -76,6 +76,8 @@
     "cohere/embed-multilingual-v3.0",
     "cohere/embed-v4.0",
     "cohere/north-mini-code",
+    "cohere/rerank-5-fast",
+    "cohere/rerank-5-pro",
     "cohere/rerank-multilingual-v3.0",
     "cohere/rerank-v3.5",
     "cohere/rerank-v4.0-fast",
@@ -201,6 +203,8 @@
     "mistralai/ministral-14b-2512",
     "mistralai/ministral-3b-2512",
     "mistralai/ministral-8b-2512",
+    "mistralai/mistral-5-flash",
+    "mistralai/mistral-5-nano",
     "mistralai/mistral-embed",
     "mistralai/mistral-large-3",
     "mistralai/mistral-large-4",
@@ -989,6 +993,18 @@
       "context": 262144
     },
     {
+      "id": "cohere/rerank-5-fast",
+      "inPrice": 0.02,
+      "outPrice": 0,
+      "context": 32800
+    },
+    {
+      "id": "cohere/rerank-5-pro",
+      "inPrice": 0.05,
+      "outPrice": 0,
+      "context": 32800
+    },
+    {
       "id": "cohere/rerank-multilingual-v3.0",
       "inPrice": 2,
       "outPrice": 0,
@@ -1092,8 +1108,8 @@
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
-      "inPrice": 0.15,
-      "outPrice": 0.6,
+      "inPrice": 0.04,
+      "outPrice": 0.12,
       "context": 1048576
     },
     {
@@ -1737,6 +1753,18 @@
       "inPrice": 0.15,
       "outPrice": 0.15,
       "context": 262144
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "inPrice": 0.105,
+      "outPrice": 0.3,
+      "context": 1048576
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "inPrice": 0.0525,
+      "outPrice": 0.15,
+      "context": 1048576
     },
     {
       "id": "mistralai/mistral-embed",
@@ -2862,8 +2890,8 @@
     },
     {
       "id": "qwen/qwen4-35b-a3b",
-      "inPrice": 0.057,
-      "outPrice": 0.339,
+      "inPrice": 0.04,
+      "outPrice": 0.14,
       "context": 1048576
     },
     {
@@ -2940,8 +2968,8 @@
     },
     {
       "id": "sakana/fugu-max",
-      "inPrice": 2,
-      "outPrice": 6,
+      "inPrice": 1,
+      "outPrice": 4.5,
       "context": 1000000
     },
     {

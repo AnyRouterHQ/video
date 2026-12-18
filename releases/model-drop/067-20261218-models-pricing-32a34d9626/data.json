@@ -1,0 +1,119 @@
+{
+  "generatedAt": "2026-12-18T13:54:31.022Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 548,
+    "listed": 539,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 105,
+    "providerBackends": 105,
+    "free": 73
+  },
+  "pool": {
+    "keys": 854,
+    "donors": 647,
+    "requests": 512389
+  },
+  "added": [
+    {
+      "id": "cohere/rerank-5-fast",
+      "name": "Rerank 5 Fast",
+      "provider": "Cohere",
+      "logo": "cohere-color.svg",
+      "context": 32800,
+      "inPrice": 0.02,
+      "outPrice": 0,
+      "free": false,
+      "created": 1797465600,
+      "category": "rerank",
+      "excerpt": "Rerank 5 Fast scores how relevant each document is to a query."
+    },
+    {
+      "id": "cohere/rerank-5-pro",
+      "name": "Rerank 5 Pro",
+      "provider": "Cohere",
+      "logo": "cohere-color.svg",
+      "context": 32800,
+      "inPrice": 0.05,
+      "outPrice": 0,
+      "free": false,
+      "created": 1797465600,
+      "category": "rerank",
+      "excerpt": "Rerank 5 Pro scores how relevant each document is to a query."
+    },
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "provider": "Mistral AI",
+      "logo": "mistral-color.svg",
+      "context": 1048576,
+      "inPrice": 0.105,
+      "outPrice": 0.3,
+      "free": false,
+      "created": 1797465600,
+      "category": "text",
+      "excerpt": "Mistral 5 Flash is an open-weight Mixture-of-Experts model with 422.1B parameters and 24.1B active."
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "provider": "Mistral AI",
+      "logo": "mistral-color.svg",
+      "context": 1048576,
+      "inPrice": 0.0525,
+      "outPrice": 0.15,
+      "free": false,
+      "created": 1797465600,
+      "category": "text",
+      "excerpt": "Mistral 5 Nano is an open-weight Mixture-of-Experts model with 95.2B parameters and 6.7B active."
+    }
+  ],
+  "changed": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "from": "0.15/0.6@1048576",
+      "to": "0.04/0.12@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "from": "0.057/0.339@1048576",
+      "to": "0.04/0.14@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "sakana/fugu-max",
+      "from": "2/6@1000000",
+      "to": "1/4.5@1000000",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "cohere/rerank-5-fast",
+    "name": "Rerank 5 Fast",
+    "provider": "Cohere",
+    "logo": "cohere-color.svg",
+    "context": 32800,
+    "inPrice": 0.02,
+    "outPrice": 0,
+    "free": false,
+    "created": 1797465600,
+    "category": "rerank",
+    "excerpt": "Rerank 5 Fast scores how relevant each document is to a query."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+cohere/rerank-5-fast@0.02/0@32800",
+    "+cohere/rerank-5-pro@0.05/0@32800",
+    "+mistralai/mistral-5-flash@0.105/0.3@1048576",
+    "+mistralai/mistral-5-nano@0.0525/0.15@1048576",
+    "~deepseek/deepseek-v4.1-flash-1214 0.15/0.6@1048576->0.04/0.12@1048576",
+    "~qwen/qwen4-35b-a3b 0.057/0.339@1048576->0.04/0.14@1048576",
+    "~sakana/fugu-max 2/6@1000000->1/4.5@1000000"
+  ]
+}

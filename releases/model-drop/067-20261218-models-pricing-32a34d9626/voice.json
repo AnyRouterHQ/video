@@ -1,0 +1,38 @@
+{
+  "seed": "067-20261218-models-pricing-32a34d9626",
+  "picks": {
+    "hook": "print",
+    "news": "classic",
+    "compare": "specsheet",
+    "howto": "curl",
+    "cta": "one-key"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "4 new models just landed on AnyRouter.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "In this drop: Rerank 5 Fast, Rerank 5 Pro, Mistral 5 Flash and Mistral 5 Nano.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Rerank 5 Fast costs $0.02 in and $0 out per 1M tokens, with a 33K context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "Any HTTP client works: send your AnyRouter key to the rerank endpoint.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "539 models, 73 of them free, from 17+ providers, on a single AnyRouter key.",
+      "source": "facts"
+    }
+  ]
+}
