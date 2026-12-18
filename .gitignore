@@ -22,3 +22,7 @@ node_modules/
 .env
 .env.local
 .env.*.local
+
+# social/: hand-made posts and one-off films; their renders stay out of git like /renders/
+/social/*/out/
+/social/**/*.mp4

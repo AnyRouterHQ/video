@@ -44,6 +44,7 @@ videos/<kind>/     kind.mjs, its inputs, fixtures/, kind.test.mjs
 .build/<kind>/     scratch — never committed
 renders/           output — never committed, it ships on the GitHub Release
 releases/<kind>/   the ledger, and the facts each film was cut from (committed)
+social/           hand-made posts and one-off films, outside the engine and CI
 ```
 
 ## Kinds

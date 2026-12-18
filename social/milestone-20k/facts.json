@@ -1,0 +1,100 @@
+{
+  "readAt": "2026-12-14T07:25Z",
+  "milestone": 20000,
+  "users": {
+    "definition": "not_banned",
+    "value": 18798,
+    "note": "D1 users rows minus banned. Re-read before render; the guard refuses to render the milestone until value >= milestone."
+  },
+  "usersAlt": {
+    "accountsCreated": 19850,
+    "clerkProduction": 19643,
+    "banned": 1052
+  },
+  "signupsByMonth": [
+    [
+      "2026-04",
+      40,
+      0
+    ],
+    [
+      "2026-05",
+      118,
+      0
+    ],
+    [
+      "2026-06",
+      871,
+      74
+    ],
+    [
+      "2026-07",
+      908,
+      348
+    ],
+    [
+      "2026-08",
+      876,
+      10
+    ],
+    [
+      "2026-09",
+      486,
+      3
+    ],
+    [
+      "2026-10",
+      11356,
+      1
+    ],
+    [
+      "2026-11",
+      3734,
+      589
+    ],
+    [
+      "2026-12",
+      1461,
+      27
+    ]
+  ],
+  "tokensSinceOct": {
+    "value": 167548766150,
+    "show": "167B"
+  },
+  "requestsSinceOct": {
+    "value": 6598423,
+    "show": "6.5M"
+  },
+  "tokensLast30d": {
+    "value": 79974415081,
+    "show": "79.9B",
+    "window": "2026-11-14..2026-12-13"
+  },
+  "requestsLast30d": {
+    "value": 4399506,
+    "show": "4.3M"
+  },
+  "busiestDay": {
+    "day": "2026-10-27",
+    "tokens": 14683898485,
+    "show": "14.6B",
+    "requests": 235740
+  },
+  "tokensByMonth": [
+    [
+      "2026-10",
+      54355984705
+    ],
+    [
+      "2026-11",
+      82501984863
+    ],
+    [
+      "2026-12 (1-14)",
+      30690796582
+    ]
+  ],
+  "modelsLabel": "400+",
+  "freeWithGo": 34
+}

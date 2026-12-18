@@ -1,0 +1,8 @@
+{
+ "pid": "milestone",
+ "length_s": 15.0,
+ "bpm": 118,
+ "chords": "C G Am F",
+ "fade": "afade=t=in:d=0.4,afade=t=out:st=13.00:d=2.0",
+ "source": "local synth, audio/music.py"
+}

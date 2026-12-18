@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+:root{--w:1600px;--h:600px}
+.wrap{position:absolute;inset:0;padding:56px 64px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.title{font-family:var(--serif);font-size:46px;letter-spacing:-0.02em}
+.title span{color:var(--muted)}
+.grid{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;height:320px}
+.cell{padding:40px 30px 28px;border-left:1px solid var(--line)}
+.cell:first-child{border-left:0}
+.n{white-space:nowrap;font-family:var(--serif);font-size:94px;line-height:1;letter-spacing:-0.02em}
+.l{margin-top:22px;font-size:22px;line-height:1.35;color:var(--ink)}
+.s{margin-top:12px;font-family:var(--mono);font-size:16px;line-height:1.4;color:var(--green-ink)}
+.foot{position:absolute;left:64px;bottom:44px;font-size:16px;color:var(--muted)}
+.brandrow .brand{font-size:24px}
+</style></head><body><div class="wrap">
+<div class="top"><div class="title">Drex Max v2 <span>on AnyRouter</span></div>
+
+<div class="brandrow">
+  <div class="brand"><img src="../logos/nace-logo-black.svg" width="34" height="36" alt="">Nace.AI</div>
+  <span class="x" style="width:1px;height:28px;background:#cfcfc5;display:inline-block"></span>
+  <div class="brand"><img src="../logos/anyrouter-logo-black.svg" width="30" height="30" alt="">AnyRouter</div>
+</div></div>
+<div class="grid"><div class="cell"><div class="n">71.8</div><div class="l">Decision Index, public suite</div><div class="s">Up from 71.1 on v1.2</div></div><div class="cell"><div class="n">171 ms</div><div class="l">Median latency per request</div><div class="s">One forward pass, no tokens generated</div></div><div class="cell"><div class="n">$0.04</div><div class="l">Per 1M input tokens</div><div class="s">List price on AnyRouter</div></div><div class="cell"><div class="n">45%</div><div class="l">Fewer function-calling errors than v1.2</div><div class="s">98.4 on BFCL</div></div></div>
+<div class="foot">Source: Nace.AI, “Introducing Drex Max v2”, Dec 11, 2026. Price from anyrouter.dev/model/nace-ai/drex-max-v2.</div>
+</div></body></html>

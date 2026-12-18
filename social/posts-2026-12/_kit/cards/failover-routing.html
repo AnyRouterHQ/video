@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../style.css"></head><body>
+<div class="bg fields"></div>
+<div class="card">
+  <div class="top">
+    <div>
+      <div class="kicker">Routing</div>
+      <div class="title">One model id, <span>several upstreams</span></div>
+    </div>
+    <div class="brandrow">
+      <div class="brand"><img src="../logos/anyrouter-logo-black.svg" alt="">AnyRouter</div>
+    </div>
+  </div>
+  <div class="main">
+    <div class="flow">
+      <div class="box"><div class="k">Your request</div><div class="v">model: one id</div></div>
+      <div class="arrow"></div>
+      <div class="stack">
+        <div class="box bad"><div class="k">First upstream</div><div class="v">fails or rate limited</div><span class="tag bad">Skipped</span></div>
+        <div class="box ok"><div class="k">Next upstream</div><div class="v">returns the reply</div><span class="tag ok">Answered</span></div>
+      </div>
+      <div class="arrow"></div>
+      <div class="box"><div class="k">Your code</div><div class="v">same model id</div></div>
+    </div>
+  </div>
+  <div class="foot"><div>AnyRouter tries the remaining upstreams in order on a retryable error.</div><div class="url">anyrouter.dev/docs/features/routing</div></div>
+</div>
+</body></html>

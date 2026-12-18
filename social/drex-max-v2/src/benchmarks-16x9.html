@@ -1,0 +1,77 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+:root{--w:1600px;--h:900px}
+.wrap{position:absolute;inset:0;padding:44px 64px 0}
+h1{font-family:var(--serif);font-weight:400;font-size:56px;line-height:1.05;letter-spacing:-0.02em}
+.legend{display:flex;gap:30px;margin-top:16px;font-size:21px;color:#3c3c33;align-items:center}
+.legend span{display:flex;align-items:center;gap:10px}
+.legend img{width:22px;height:22px}
+.ld{width:16px;height:16px;border-radius:50%;display:inline-block}
+.rows{margin-top:24px}
+.row{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px}
+.rt{position:absolute;left:32px;top:50%;transform:translateY(-50%)}
+.title{font-size:34px;line-height:1.1;margin-bottom:12px}
+.track{position:absolute;top:61px;height:2px;background:#dcdcd2;border-radius:2px}
+.tick{position:absolute;top:55px;width:1px;height:14px;background:#d0d0c6}
+.tl{position:absolute;top:108px;transform:translateX(-50%);font-size:17px;color:#8c8c78}
+.bar{position:absolute;top:53px;height:18px;background:var(--pale2)}
+.dot{position:absolute;top:62px;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:3px solid var(--panel)}
+.dot.sol{background:var(--sol)} .dot.cl{background:var(--claude)}
+.dot.nace{background:var(--green);width:28px;height:28px;margin:-14px 0 0 -14px}
+.v{position:absolute;transform:translateX(-50%);font-size:17px}
+.vs{top:20px;color:var(--ink)} .vc{top:80px;color:#b8603b}
+.score{position:absolute;right:30px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:14px}
+.sn{font-size:56px;line-height:1;letter-spacing:-0.02em}
+.foot{position:absolute;left:64px;right:64px;bottom:30px;display:flex;justify-content:space-between;align-items:flex-end}
+.note{font-size:18px;line-height:1.45;color:var(--muted);max-width:1100px}
+.brandrow .brand{font-size:22px}
+</style></head><body><div class="wrap">
+<h1>Drex Max v2 against frontier models</h1>
+<div class="legend">
+  <span><i class="ld" style="background:var(--green)"></i><img src="../logos/nace-logo-black.svg">Drex Max v2</span>
+  <span><i class="ld" style="background:var(--sol)"></i><img src="../logos/openai.svg">GPT-6 Sol</span>
+  <span><i class="ld" style="background:var(--claude)"></i><img src="../logos/anthropic-color.svg">Claude Opus 5.5</span>
+</div>
+<div class="rows"><div class="row" style="height:144px">
+      <div class="rt"><div class="title serif">Spotting hallucinations</div><span class="tag">RAGTruth</span></div>
+      <div class="track" style="left:500px;width:620px"></div><div class="tick" style="left:500px"></div><div class="tl mono" style="left:500px">60</div><div class="tick" style="left:655px"></div><div class="tl mono" style="left:655px">70</div><div class="tick" style="left:810px"></div><div class="tl mono" style="left:810px">80</div><div class="tick" style="left:965px"></div><div class="tl mono" style="left:965px">90</div><div class="tick" style="left:1120px"></div><div class="tl mono" style="left:1120px">100</div>
+      <div class="bar" style="left:693.75px;width:206.14999999999986px"></div>
+      <div class="dot sol" style="left:693.75px"></div><div class="v vs mono" style="left:693.75px">72.5</div>
+      <div class="dot cl" style="left:651.9px"></div><div class="v vc mono" style="left:651.9px">69.8</div>
+      <div class="dot nace" style="left:899.8999999999999px"></div>
+      <div class="score"><span class="serif sn">85.8</span><span class="lead">+13.3</span></div>
+    </div><div style="height:12px"></div><div class="row" style="height:144px">
+      <div class="rt"><div class="title serif">Knowing when to call a tool</div><span class="tag">When2Call</span></div>
+      <div class="track" style="left:500px;width:620px"></div><div class="tick" style="left:500px"></div><div class="tl mono" style="left:500px">60</div><div class="tick" style="left:655px"></div><div class="tl mono" style="left:655px">70</div><div class="tick" style="left:810px"></div><div class="tl mono" style="left:810px">80</div><div class="tick" style="left:965px"></div><div class="tl mono" style="left:965px">90</div><div class="tick" style="left:1120px"></div><div class="tl mono" style="left:1120px">100</div>
+      <div class="bar" style="left:913.8500000000001px;width:79.04999999999984px"></div>
+      <div class="dot sol" style="left:783.6499999999999px"></div><div class="v vs mono" style="left:783.6499999999999px">78.3</div>
+      <div class="dot cl" style="left:913.8500000000001px"></div><div class="v vc mono" style="left:913.8500000000001px">86.7</div>
+      <div class="dot nace" style="left:992.9px"></div>
+      <div class="score"><span class="serif sn">91.8</span><span class="lead">+5.1</span></div>
+    </div><div style="height:12px"></div><div class="row" style="height:144px">
+      <div class="rt"><div class="title serif">Multi-step planning</div><span class="tag">Game Bench · win %</span></div>
+      <div class="track" style="left:500px;width:620px"></div><div class="tick" style="left:500px"></div><div class="tl mono" style="left:500px">60</div><div class="tick" style="left:655px"></div><div class="tl mono" style="left:655px">70</div><div class="tick" style="left:810px"></div><div class="tl mono" style="left:810px">80</div><div class="tick" style="left:965px"></div><div class="tl mono" style="left:965px">90</div><div class="tick" style="left:1120px"></div><div class="tl mono" style="left:1120px">100</div>
+      <div class="bar" style="left:577.5px;width:49.60000000000002px"></div>
+      <div class="dot sol" style="left:577.5px"></div><div class="v vs mono" style="left:577.5px">65.0</div>
+      <div class="dot cl" style="left:546.5px"></div><div class="v vc mono" style="left:546.5px">63.0</div>
+      <div class="dot nace" style="left:627.1px"></div>
+      <div class="score"><span class="serif sn">68.2</span><span class="lead">+3.2</span></div>
+    </div><div style="height:12px"></div><div class="row" style="height:144px">
+      <div class="rt"><div class="title serif">Commonsense completion</div><span class="tag">HellaSwag</span></div>
+      <div class="track" style="left:500px;width:620px"></div><div class="tick" style="left:500px"></div><div class="tl mono" style="left:500px">60</div><div class="tick" style="left:655px"></div><div class="tl mono" style="left:655px">70</div><div class="tick" style="left:810px"></div><div class="tl mono" style="left:810px">80</div><div class="tick" style="left:965px"></div><div class="tl mono" style="left:965px">90</div><div class="tick" style="left:1120px"></div><div class="tl mono" style="left:1120px">100</div>
+      <div class="bar" style="left:1058px;width:34.09999999999991px"></div>
+      <div class="dot sol" style="left:1011.5px"></div><div class="v vs mono" style="left:1011.5px">93.0</div>
+      <div class="dot cl" style="left:1058px"></div><div class="v vc mono" style="left:1058px">96.0</div>
+      <div class="dot nace" style="left:1092.1px"></div>
+      <div class="score"><span class="serif sn">98.2</span><span class="lead">+2.2</span></div>
+    </div></div>
+<div class="foot">
+  <div class="note">Scores on a 0 to 100 scale, axis from 60. The green pill is the lead over the better of GPT-6 Sol and Claude Opus 5.5.<br>Source: Nace.AI, “Introducing Drex Max v2”, Dec 11, 2026.</div>
+  
+<div class="brandrow" style="gap:12px">
+  <div class="brand"><img src="../logos/nace-logo-black.svg" width="30" height="32" alt="">Nace.AI</div>
+  <span class="x" style="width:1px;height:28px;background:#cfcfc5;display:inline-block"></span>
+  <div class="brand"><img src="../logos/anyrouter-logo-black.svg" width="27" height="27" alt="">AnyRouter</div>
+</div>
+</div>
+</div></body></html>
