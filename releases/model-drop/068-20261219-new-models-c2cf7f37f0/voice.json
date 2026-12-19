@@ -1,0 +1,38 @@
+{
+  "seed": "068-20261219-new-models-c2cf7f37f0",
+  "picks": {
+    "hook": "headline",
+    "news": "classic",
+    "compare": "table",
+    "howto": "anyr",
+    "cta": "model-page"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "5 new models, all on a single AnyRouter key.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "5 new models from 5 makers, led by Gemini Helium.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Context for Gemini Helium: 1M tokens.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "From a terminal: sign in with anyr, then pipe your work into anyr chat.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Every model in this drop is on the AnyRouter models page.",
+      "source": "facts"
+    }
+  ]
+}

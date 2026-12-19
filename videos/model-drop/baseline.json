@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-18T13:54:31.022Z",
+  "acceptedAt": "2026-12-19T13:15:15.429Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -58,6 +58,7 @@
     "bytedance-seed/doubao-seed-2-1-pro-260628",
     "bytedance-seed/seed-1.6",
     "bytedance-seed/seed-2-1-turbo",
+    "bytedance-seed/seed-2-2-turbo",
     "bytedance-seed/seed-2.0-code",
     "bytedance-seed/seed-2.0-lite",
     "bytedance-seed/seed-2.0-mini",
@@ -121,6 +122,7 @@
     "google/gemini-decision-1",
     "google/gemini-decision-2",
     "google/gemini-embedding-2",
+    "google/gemini-helium",
     "google/gemma-2-27b-it",
     "google/gemma-3-4b-it",
     "google/gemma-3n-e2b",
@@ -168,6 +170,7 @@
     "mancer/weaver",
     "meituan/longcat-2.0",
     "meituan/longcat-2.5",
+    "meituan/longcat-2.6-flash-preview",
     "meta/llama-3.1-70b-instruct",
     "meta/llama-3.1-8b-instruct",
     "meta/llama-3.3-70b-instruct",
@@ -332,6 +335,7 @@
     "perceptron/perceptron-mk1.5",
     "perceptron/perceptron-mk1",
     "perplexity/guardian-1-decider",
+    "perplexity/hydra-1-flash",
     "perplexity/pplx-decider-flash-v1.2",
     "perplexity/pplx-decider-flash-v1.3",
     "perplexity/pplx-decider-v1-27b",
@@ -346,6 +350,7 @@
     "perplexity/sonar",
     "poolside/laguna-s-2.1",
     "poolside/laguna-xs-2.1",
+    "prime-intellect/intellect-4",
     "prism-ml/ternary-bonsai-2-27b",
     "prism-ml/ternary-bonsai-2-9b",
     "quiverai/arrow-2.5-telos",
@@ -885,6 +890,12 @@
       "context": 262144
     },
     {
+      "id": "bytedance-seed/seed-2-2-turbo",
+      "inPrice": 0.4479,
+      "outPrice": 2.2393,
+      "context": 1048576
+    },
+    {
       "id": "bytedance-seed/seed-2.0-code",
       "inPrice": 0.5,
       "outPrice": 3,
@@ -1263,6 +1274,12 @@
       "context": 8192
     },
     {
+      "id": "google/gemini-helium",
+      "inPrice": 1.5,
+      "outPrice": 7.5,
+      "context": 1048576
+    },
+    {
       "id": "google/gemma-2-27b-it",
       "inPrice": 0.65,
       "outPrice": 0.65,
@@ -1542,6 +1559,12 @@
       "id": "meituan/longcat-2.5",
       "inPrice": 0.3,
       "outPrice": 1.18,
+      "context": 1048576
+    },
+    {
+      "id": "meituan/longcat-2.6-flash-preview",
+      "inPrice": 0,
+      "outPrice": 0,
       "context": 1048576
     },
     {
@@ -2529,6 +2552,12 @@
       "context": 262144
     },
     {
+      "id": "perplexity/hydra-1-flash",
+      "inPrice": 0.15,
+      "outPrice": 0.5,
+      "context": 1048576
+    },
+    {
       "id": "perplexity/pplx-decider-flash-v1.2",
       "inPrice": 0,
       "outPrice": 0,
@@ -2611,6 +2640,12 @@
       "inPrice": 0.06,
       "outPrice": 0.12,
       "context": 262144
+    },
+    {
+      "id": "prime-intellect/intellect-4",
+      "inPrice": 0.1,
+      "outPrice": 0.4,
+      "context": 1048576
     },
     {
       "id": "prism-ml/ternary-bonsai-2-27b",

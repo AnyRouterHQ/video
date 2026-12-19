@@ -1,0 +1,29 @@
+{
+  "id": "068-20261219-new-models-c2cf7f37f0",
+  "hash": "c2cf7f37f0",
+  "kind": "model-drop",
+  "label": "new-models",
+  "title": "5 new models: gemini-helium, longcat-2.6-flash-preview, intellect-4 +2 more",
+  "seconds": 34,
+  "renderedAt": "2026-12-19T13:17:31.853Z",
+  "commit": "c68217c",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-068-20261219-new-models-c2cf7f37f0.mp4",
+      "cover": "renders/model-drop-068-20261219-new-models-c2cf7f37f0.png"
+    }
+  },
+  "source": "renders/model-drop-068-20261219-new-models-c2cf7f37f0-source.tar.gz",
+  "scenes": {
+    "hook": "headline",
+    "news": "classic",
+    "compare": "table",
+    "howto": "anyr",
+    "cta": "model-page"
+  },
+  "createdAt": "2026-12-19T13:17:31.859Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-bc28a785f047292e9a14",
+    "draft": true
+  }
+}

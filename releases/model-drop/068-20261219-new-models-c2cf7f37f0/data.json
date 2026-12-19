@@ -1,0 +1,111 @@
+{
+  "generatedAt": "2026-12-19T13:15:15.428Z",
+  "mode": "diff",
+  "kind": "new-models",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 553,
+    "listed": 544,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 106,
+    "providerBackends": 106,
+    "free": 74
+  },
+  "pool": {
+    "keys": 863,
+    "donors": 654,
+    "requests": 519506
+  },
+  "added": [
+    {
+      "id": "google/gemini-helium",
+      "name": "Gemini Helium",
+      "provider": "Google",
+      "logo": "google-color.svg",
+      "context": 1048576,
+      "inPrice": 1.5,
+      "outPrice": 7.5,
+      "free": false,
+      "created": 1797552000,
+      "category": "text",
+      "excerpt": "Gemini Helium is Google's speed-and-efficiency Gemini for high-volume work."
+    },
+    {
+      "id": "meituan/longcat-2.6-flash-preview",
+      "name": "LongCat-2.6-Flash-Preview",
+      "provider": "meituan",
+      "logo": null,
+      "context": 1048576,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1797552000,
+      "category": "text",
+      "excerpt": "LongCat-2.6-Flash-Preview is Meituan's preview flash model (API id LongCat-2.6-Flash-Preview), with a 1,048,576-token context and a 262,144 max_tokens cap."
+    },
+    {
+      "id": "prime-intellect/intellect-4",
+      "name": "INTELLECT-4",
+      "provider": "prime-intellect",
+      "logo": null,
+      "context": 1048576,
+      "inPrice": 0.1,
+      "outPrice": 0.4,
+      "free": false,
+      "created": 1797552000,
+      "category": "text",
+      "excerpt": "INTELLECT-4 is a Mixture-of-Experts model for long-running agentic work, post-trained from DeepSeek-V4-Flash-Base."
+    },
+    {
+      "id": "bytedance-seed/seed-2-2-turbo",
+      "name": "Seed 2.2 Turbo",
+      "provider": "bytedance-seed",
+      "logo": "bytedance-color.svg",
+      "context": 1048576,
+      "inPrice": 0.4479,
+      "outPrice": 2.2393,
+      "free": false,
+      "created": 1797379200,
+      "category": "multimodal",
+      "excerpt": "Seed 2.2 Turbo is ByteDance Seed's multimodal model for agent and coding work."
+    },
+    {
+      "id": "perplexity/hydra-1-flash",
+      "name": "Hydra 1 Flash",
+      "provider": "perplexity",
+      "logo": null,
+      "context": 1048576,
+      "inPrice": 0.15,
+      "outPrice": 0.5,
+      "free": false,
+      "created": 1797379200,
+      "category": "text",
+      "excerpt": "Hydra 1 Flash is Perplexity's open-weight model for single-agent and multi-agent web research, post-trained from GLM-5.3-Flash."
+    }
+  ],
+  "changed": [],
+  "removed": [],
+  "spotlight": {
+    "id": "google/gemini-helium",
+    "name": "Gemini Helium",
+    "provider": "Google",
+    "logo": "google-color.svg",
+    "context": 1048576,
+    "inPrice": 1.5,
+    "outPrice": 7.5,
+    "free": false,
+    "created": 1797552000,
+    "category": "text",
+    "excerpt": "Gemini Helium is Google's speed-and-efficiency Gemini for high-volume work."
+  },
+  "notable": true,
+  "label": "new-models",
+  "parts": [
+    "+google/gemini-helium@1.5/7.5@1048576",
+    "+meituan/longcat-2.6-flash-preview@0/0@1048576",
+    "+prime-intellect/intellect-4@0.1/0.4@1048576",
+    "+bytedance-seed/seed-2-2-turbo@0.4479/2.2393@1048576",
+    "+perplexity/hydra-1-flash@0.15/0.5@1048576"
+  ]
+}
