@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-19T13:15:15.429Z",
+  "acceptedAt": "2026-12-20T13:21:19.258Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -179,6 +179,7 @@
     "meta/llama-guard-3-8b",
     "meta/muse-ember-1.1",
     "meta/muse-ember",
+    "meta/muse-glimmer-1.5",
     "meta/muse-glimmer-30b",
     "meta/muse-spark-1.1",
     "meta/muse-spark-1.2-contributor",
@@ -1121,7 +1122,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "inPrice": 0.04,
       "outPrice": 0.12,
-      "context": 1048576
+      "context": 1050000
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
@@ -1616,6 +1617,12 @@
       "context": 1048576
     },
     {
+      "id": "meta/muse-glimmer-1.5",
+      "inPrice": 0.3,
+      "outPrice": 1.2,
+      "context": 1048576
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "inPrice": 0.3,
       "outPrice": 1.2,
@@ -1721,7 +1728,7 @@
       "id": "minimax/m4",
       "inPrice": 0.8,
       "outPrice": 3.1,
-      "context": 1000000
+      "context": 1048576
     },
     {
       "id": "minimax/minimax-m1",
@@ -3773,7 +3780,7 @@
       "id": "minimax/minimax-latest",
       "inPrice": 0.8,
       "outPrice": 3.1,
-      "context": 1000000
+      "context": 1048576
     },
     {
       "id": "xiaomi/mimo-pro-latest",

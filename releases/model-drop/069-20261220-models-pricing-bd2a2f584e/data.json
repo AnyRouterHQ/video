@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-12-20T13:21:19.257Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 554,
+    "listed": 545,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 106,
+    "providerBackends": 106,
+    "free": 74
+  },
+  "pool": {
+    "keys": 864,
+    "donors": 655,
+    "requests": 526490
+  },
+  "added": [
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Muse Glimmer 1.5",
+      "provider": "meta",
+      "logo": "meta-color.svg",
+      "context": 1048576,
+      "inPrice": 0.3,
+      "outPrice": 1.2,
+      "free": false,
+      "created": 1797552000,
+      "category": "multimodal",
+      "excerpt": "Muse Glimmer 1.5 is Meta's 30B dense open-weights model for agentic and coding work."
+    }
+  ],
+  "changed": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "from": "0.04/0.12@1048576",
+      "to": "0.04/0.12@1050000",
+      "kind": "context"
+    },
+    {
+      "id": "minimax/m4",
+      "from": "0.8/3.1@1000000",
+      "to": "0.8/3.1@1048576",
+      "kind": "context"
+    },
+    {
+      "id": "minimax/minimax-latest",
+      "from": "0.8/3.1@1000000",
+      "to": "0.8/3.1@1048576",
+      "kind": "context"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "meta/muse-glimmer-1.5",
+    "name": "Muse Glimmer 1.5",
+    "provider": "meta",
+    "logo": "meta-color.svg",
+    "context": 1048576,
+    "inPrice": 0.3,
+    "outPrice": 1.2,
+    "free": false,
+    "created": 1797552000,
+    "category": "multimodal",
+    "excerpt": "Muse Glimmer 1.5 is Meta's 30B dense open-weights model for agentic and coding work."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+meta/muse-glimmer-1.5@0.3/1.2@1048576",
+    "~deepseek/deepseek-v4.1-flash-1214 0.04/0.12@1048576->0.04/0.12@1050000",
+    "~minimax/m4 0.8/3.1@1000000->0.8/3.1@1048576",
+    "~minimax/minimax-latest 0.8/3.1@1000000->0.8/3.1@1048576"
+  ]
+}

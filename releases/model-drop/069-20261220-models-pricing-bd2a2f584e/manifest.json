@@ -1,0 +1,29 @@
+{
+  "id": "069-20261220-models-pricing-bd2a2f584e",
+  "hash": "bd2a2f584e",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "meta/muse-glimmer-1.5 is live on AnyRouter",
+  "seconds": 32.5,
+  "renderedAt": "2026-12-20T13:23:32.126Z",
+  "commit": "6d5258b",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-069-20261220-models-pricing-bd2a2f584e.mp4",
+      "cover": "renders/model-drop-069-20261220-models-pricing-bd2a2f584e.png"
+    }
+  },
+  "source": "renders/model-drop-069-20261220-models-pricing-bd2a2f584e-source.tar.gz",
+  "scenes": {
+    "hook": "print",
+    "news": "spotlight",
+    "compare": "specsheet",
+    "howto": "sdk",
+    "cta": "classic"
+  },
+  "createdAt": "2026-12-20T13:23:32.133Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-50efe4fc790cc108ac60",
+    "draft": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "seed": "069-20261220-models-pricing-bd2a2f584e",
+  "picks": {
+    "hook": "print",
+    "news": "spotlight",
+    "compare": "specsheet",
+    "howto": "sdk",
+    "cta": "classic"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "New on AnyRouter: Muse Glimmer 1.5, from meta.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "Meet Muse Glimmer 1.5, a multimodal model from meta.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "It costs $0.30 in and $1.20 out per 1M tokens, with a 1M context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "On the OpenAI SDK? Point its base URL at AnyRouter, and keep your code.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Get started with the setup script: 545 models from 17+ providers.",
+      "source": "facts"
+    }
+  ]
+}
