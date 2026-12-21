@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-20T13:21:19.258Z",
+  "acceptedAt": "2026-12-21T16:52:48.060Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -41,7 +41,6 @@
     "anthropic/claude-sonnet-5-5",
     "anthropic/claude-sonnet-5",
     "apodex/apodex-1.1-mini",
-    "apple/foundation-model",
     "arcee-ai/trinity-large-thinking",
     "arena/arena-auto",
     "atria-asi/atria-dawn",
@@ -125,7 +124,6 @@
     "google/gemini-helium",
     "google/gemma-2-27b-it",
     "google/gemma-3-4b-it",
-    "google/gemma-3n-e2b",
     "google/gemma-4-26b-a4b-it",
     "google/gemma-4-31b",
     "gryphe/mythomax-l2-13b",
@@ -200,7 +198,6 @@
     "minimax/m4",
     "minimax/minimax-m1",
     "minimax/minimax-m3.1-flash",
-    "mistral/mistral-7b-instruct-v0.3",
     "mistralai/codestral-2508",
     "mistralai/codestral-embed",
     "mistralai/devstral-2512",
@@ -337,7 +334,6 @@
     "perceptron/perceptron-mk1",
     "perplexity/guardian-1-decider",
     "perplexity/hydra-1-flash",
-    "perplexity/pplx-decider-flash-v1.2",
     "perplexity/pplx-decider-flash-v1.3",
     "perplexity/pplx-decider-v1-27b",
     "perplexity/pplx-decider-v1.1-27b",
@@ -360,7 +356,6 @@
     "qwen/qwen-flash",
     "qwen/qwen-plus",
     "qwen/qwen2.5-72b-instruct",
-    "qwen/qwen2.5-coder-0.5b-instruct",
     "qwen/qwen2.5-coder-32b-instruct",
     "qwen/qwen2.5-vl-72b-instruct",
     "qwen/qwen2.5-vl-7b-instruct",
@@ -470,6 +465,7 @@
     "venice/nvidia-nemotron-3-ultra-550b-a55b",
     "venice/openai-gpt-54-mini",
     "venice/venice-uncensored-role-play",
+    "viettel-ai/vai-1.3",
     "vllm-sr/d3-edge",
     "vllm-sr/d3-flash",
     "vllm-sr/d3-lite",
@@ -787,12 +783,6 @@
       "inPrice": 0,
       "outPrice": 0,
       "context": 262144
-    },
-    {
-      "id": "apple/foundation-model",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 4096
     },
     {
       "id": "arcee-ai/trinity-large-thinking",
@@ -1293,12 +1283,6 @@
       "context": 131072
     },
     {
-      "id": "google/gemma-3n-e2b",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 32768
-    },
-    {
       "id": "google/gemma-4-26b-a4b-it",
       "inPrice": 0.042,
       "outPrice": 0.22,
@@ -1606,8 +1590,8 @@
     },
     {
       "id": "meta/muse-ember-1.1",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.07,
+      "outPrice": 0.35,
       "context": 1048576
     },
     {
@@ -1741,12 +1725,6 @@
       "inPrice": 0.15,
       "outPrice": 0.6,
       "context": 1048576
-    },
-    {
-      "id": "mistral/mistral-7b-instruct-v0.3",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 32768
     },
     {
       "id": "mistralai/codestral-2508",
@@ -2565,12 +2543,6 @@
       "context": 1048576
     },
     {
-      "id": "perplexity/pplx-decider-flash-v1.2",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": null
-    },
-    {
       "id": "perplexity/pplx-decider-flash-v1.3",
       "inPrice": 0.01,
       "outPrice": 0,
@@ -2703,15 +2675,9 @@
       "context": 131072
     },
     {
-      "id": "qwen/qwen2.5-coder-0.5b-instruct",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 32768
-    },
-    {
       "id": "qwen/qwen2.5-coder-32b-instruct",
-      "inPrice": 0,
-      "outPrice": 0,
+      "inPrice": 0.66,
+      "outPrice": 1,
       "context": 131072
     },
     {
@@ -2842,8 +2808,8 @@
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
-      "inPrice": 0.45,
-      "outPrice": 3,
+      "inPrice": 0.4,
+      "outPrice": 1.6,
       "context": 262144
     },
     {
@@ -2860,8 +2826,8 @@
     },
     {
       "id": "qwen/qwen3.5-plus",
-      "inPrice": 0.36,
-      "outPrice": 2.21,
+      "inPrice": 0.4,
+      "outPrice": 1.6,
       "context": 1048576
     },
     {
@@ -2872,8 +2838,8 @@
     },
     {
       "id": "qwen/qwen3.6-plus",
-      "inPrice": 0.325,
-      "outPrice": 1.95,
+      "inPrice": 0.4,
+      "outPrice": 1.6,
       "context": 1048576
     },
     {
@@ -3361,6 +3327,12 @@
       "inPrice": 0.5,
       "outPrice": 2,
       "context": 128000
+    },
+    {
+      "id": "viettel-ai/vai-1.3",
+      "inPrice": 0.08,
+      "outPrice": 0.15,
+      "context": 524288
     },
     {
       "id": "vllm-sr/d3-edge",
