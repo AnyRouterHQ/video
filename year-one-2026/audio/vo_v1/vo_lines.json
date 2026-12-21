@@ -1,0 +1,42 @@
+[
+ [
+  "l01",
+  "On April sixteenth, one person signed up."
+ ],
+ [
+  "l02",
+  "Then a few more. Then a few thousand."
+ ],
+ [
+  "l03",
+  "In October, eleven thousand people signed up in a single month."
+ ],
+ [
+  "l04",
+  "And on December sixteenth, we passed twenty thousand sign-ups."
+ ],
+ [
+  "l05",
+  "Since October, the router has carried seven million requests,"
+ ],
+ [
+  "l06",
+  "and a hundred and eighty-two billion tokens."
+ ],
+ [
+  "l07",
+  "Most of it was context. Models read about a hundred and ten tokens for every one they wrote."
+ ],
+ [
+  "l08",
+  "More than five hundred models. Twenty-eight of them free on Go."
+ ],
+ [
+  "l09",
+  "Built with agents, every day. More than thirteen thousand commits."
+ ],
+ [
+  "l10",
+  "Year one. Thank you, all twenty thousand of you."
+ ]
+]

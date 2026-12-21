@@ -1,0 +1,8 @@
+out/
+data/facts.json
+data/traffic.json
+facts.md
+node_modules/
+audio/*.wav
+*.log
+.DS_Store
