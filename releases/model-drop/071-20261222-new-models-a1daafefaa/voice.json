@@ -1,0 +1,38 @@
+{
+  "seed": "071-20261222-new-models-a1daafefaa",
+  "picks": {
+    "hook": "terminal",
+    "news": "classic",
+    "compare": "specsheet",
+    "howto": "sdk",
+    "cta": "one-key"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "5 new models in the AnyRouter catalog, starting with Claude Opus 5.6.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "5 new models from 3 makers, led by Claude Opus 5.6.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Claude Opus 5.6 reads up to 1M tokens of context.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "On the OpenAI SDK? Point its base URL at AnyRouter, and keep your code.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "546 models, 67 of them free, from 17+ providers, on a single AnyRouter key.",
+      "source": "facts"
+    }
+  ]
+}

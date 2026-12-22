@@ -1611,6 +1611,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-268724f7b92d17d07927",
         "draft": true
       }
+    },
+    {
+      "id": "071-20261222-new-models-a1daafefaa",
+      "hash": "a1daafefaa",
+      "kind": "model-drop",
+      "label": "new-models",
+      "title": "5 new models: claude-opus-5-6, claude-sonnet-5-6, subq-savant-1.5 +2 more",
+      "seconds": 42.5,
+      "renderedAt": "2026-12-22T15:03:05.908Z",
+      "commit": "6dbeddc",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-071-20261222-new-models-a1daafefaa.mp4",
+          "cover": "renders/model-drop-071-20261222-new-models-a1daafefaa.png"
+        }
+      },
+      "source": "renders/model-drop-071-20261222-new-models-a1daafefaa-source.tar.gz",
+      "scenes": {
+        "hook": "terminal",
+        "news": "classic",
+        "compare": "specsheet",
+        "howto": "sdk",
+        "cta": "one-key"
+      },
+      "createdAt": "2026-12-22T15:03:05.916Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-475fc3c97ca2d2c92f11",
+        "draft": true
+      }
     }
   ]
 }

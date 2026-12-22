@@ -1,0 +1,111 @@
+{
+  "generatedAt": "2026-12-22T15:00:14.880Z",
+  "mode": "diff",
+  "kind": "new-models",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 555,
+    "listed": 546,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 106,
+    "providerBackends": 106,
+    "free": 67
+  },
+  "pool": {
+    "keys": 868,
+    "donors": 658,
+    "requests": 541871
+  },
+  "added": [
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "logo": "anthropic-color.svg",
+      "context": 1000000,
+      "inPrice": 4.4,
+      "outPrice": 22,
+      "free": false,
+      "created": 1797811200,
+      "category": "text",
+      "excerpt": "Claude Opus 5.6 is Anthropic's flagship model for long-running agentic coding and knowledge work."
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "logo": "anthropic-color.svg",
+      "context": 1000000,
+      "inPrice": 2.2,
+      "outPrice": 11,
+      "free": false,
+      "created": 1797811200,
+      "category": "text",
+      "excerpt": "Claude Sonnet 5.6 is Anthropic's balanced model, described as the best combination of speed and intelligence."
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "provider": "subquadratic",
+      "logo": null,
+      "context": 4194304,
+      "inPrice": 0.055,
+      "outPrice": 0.275,
+      "free": false,
+      "created": 1797811200,
+      "category": "text",
+      "excerpt": "SubQ Savant 1.5 is Subquadratic's 4M-token long-context reasoning model for coding, long-horizon agentic tasks and multi-document analysis."
+    },
+    {
+      "id": "jina-ai/jina-embeddings-v5.1-omni-nano",
+      "name": "Jina Embeddings v5.1 Omni Nano",
+      "provider": "jina-ai",
+      "logo": null,
+      "context": 8192,
+      "inPrice": 0.02,
+      "outPrice": 0,
+      "free": false,
+      "created": 1797552000,
+      "category": "embedding",
+      "excerpt": "Jina Embeddings v5.1 Omni Nano is Jina AI's compact open-weight omni-modal embedder for text, images, visual documents, video and audio."
+    },
+    {
+      "id": "jina-ai/jina-embeddings-v5.1-omni-small",
+      "name": "Jina Embeddings v5.1 Omni Small",
+      "provider": "jina-ai",
+      "logo": null,
+      "context": 32768,
+      "inPrice": 0.05,
+      "outPrice": 0,
+      "free": false,
+      "created": 1797552000,
+      "category": "embedding",
+      "excerpt": "Jina Embeddings v5.1 Omni Small is Jina AI's open-weight omni-modal embedder for text, images, visual documents, video and audio."
+    }
+  ],
+  "changed": [],
+  "removed": [],
+  "spotlight": {
+    "id": "anthropic/claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "logo": "anthropic-color.svg",
+    "context": 1000000,
+    "inPrice": 4.4,
+    "outPrice": 22,
+    "free": false,
+    "created": 1797811200,
+    "category": "text",
+    "excerpt": "Claude Opus 5.6 is Anthropic's flagship model for long-running agentic coding and knowledge work."
+  },
+  "notable": true,
+  "label": "new-models",
+  "parts": [
+    "+anthropic/claude-opus-5-6@4.4/22@1000000",
+    "+anthropic/claude-sonnet-5-6@2.2/11@1000000",
+    "+subquadratic/subq-savant-1.5@0.055/0.275@4194304",
+    "+jina-ai/jina-embeddings-v5.1-omni-nano@0.02/0@8192",
+    "+jina-ai/jina-embeddings-v5.1-omni-small@0.05/0@32768"
+  ]
+}
