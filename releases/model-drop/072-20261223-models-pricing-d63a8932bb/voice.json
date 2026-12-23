@@ -1,0 +1,38 @@
+{
+  "seed": "072-20261223-models-pricing-d63a8932bb",
+  "picks": {
+    "hook": "count",
+    "news": "classic",
+    "compare": "table",
+    "howto": "curl",
+    "cta": "model-page"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "8 new models on AnyRouter, from 8 makers.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "8 new models from 8 makers, led by Voxtral Mini Transcribe 3.1.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Context for Voxtral Mini Transcribe 3.1: 64K tokens.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "Any HTTP client works: send your AnyRouter key to the chat completions endpoint.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Every model in this drop is on the AnyRouter models page.",
+      "source": "facts"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "072-20261223-models-pricing-d63a8932bb",
+  "hash": "d63a8932bb",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "8 new models: voxtral-mini-transcribe-3.1, gpt-6.2-cyber, nex-ic +5 more",
+  "seconds": 36.5,
+  "renderedAt": "2026-12-23T14:58:58.997Z",
+  "commit": "f68cc71",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-072-20261223-models-pricing-d63a8932bb.mp4",
+      "cover": "renders/model-drop-072-20261223-models-pricing-d63a8932bb.png"
+    }
+  },
+  "source": "renders/model-drop-072-20261223-models-pricing-d63a8932bb-source.tar.gz",
+  "scenes": {
+    "hook": "count",
+    "news": "classic",
+    "compare": "table",
+    "howto": "curl",
+    "cta": "model-page"
+  },
+  "createdAt": "2026-12-23T14:58:59.004Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-12f88ca41615105dbc96",
+    "draft": true
+  }
+}

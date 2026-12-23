@@ -1,0 +1,26 @@
+{
+  "id": "044-20261223-2026-12-21-568cbf0422",
+  "hash": "568cbf0422",
+  "kind": "changelog",
+  "label": "2026-12-21",
+  "title": "Multilingual E5 Large Instruct, Voxtral Mini Transcribe 3.1, Nex-IC and 4 more added",
+  "seconds": 15.5,
+  "renderedAt": "2026-12-23T14:56:39.921Z",
+  "commit": "f68cc71",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/changelog-044-20261223-2026-12-21-568cbf0422.mp4",
+      "cover": "renders/changelog-044-20261223-2026-12-21-568cbf0422.png"
+    },
+    "portrait": {
+      "artifact": "renders/changelog-044-20261223-2026-12-21-568cbf0422-portrait.mp4",
+      "cover": "renders/changelog-044-20261223-2026-12-21-568cbf0422-portrait.png"
+    }
+  },
+  "source": "renders/changelog-044-20261223-2026-12-21-568cbf0422-source.tar.gz",
+  "createdAt": "2026-12-23T14:56:39.928Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-adcad09f65298beb20ca",
+    "draft": true
+  }
+}

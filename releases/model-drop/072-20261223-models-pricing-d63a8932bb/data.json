@@ -1,0 +1,252 @@
+{
+  "generatedAt": "2026-12-23T14:54:27.135Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 563,
+    "listed": 554,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 108,
+    "providerBackends": 108,
+    "free": 69
+  },
+  "pool": {
+    "keys": 923,
+    "donors": 713,
+    "requests": 547944
+  },
+  "added": [
+    {
+      "id": "mistralai/voxtral-mini-transcribe-3.1",
+      "name": "Voxtral Mini Transcribe 3.1",
+      "provider": "Mistral AI",
+      "logo": "mistral-color.svg",
+      "context": 64000,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1797811200,
+      "category": "audio",
+      "excerpt": "Voxtral Mini Transcribe 3.1 is Mistral's low-cost speech-to-text model for 54 languages, released in public preview."
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "provider": "OpenAI",
+      "logo": "openai-color.svg",
+      "context": 1050000,
+      "inPrice": 40,
+      "outPrice": 200,
+      "free": false,
+      "created": 1797811200,
+      "category": "text",
+      "excerpt": "GPT-6.2 Cyber is OpenAI's model for authorized security research: finding vulnerabilities in code and binaries, then verifying fixes."
+    },
+    {
+      "id": "nex-agi/nex-ic",
+      "name": "Nex-IC",
+      "provider": "nex-agi",
+      "logo": "nex-agi.svg",
+      "context": 262144,
+      "inPrice": 0.6,
+      "outPrice": 2.4,
+      "free": false,
+      "created": 1797465600,
+      "category": "multimodal",
+      "excerpt": "Nex-IC is Nex AGI's multimodal agentic model for chip design, built on DeepSeek-V4.1-Flash."
+    },
+    {
+      "id": "sensenova/sensenova-6.9-flash",
+      "name": "SenseNova 6.9 Flash",
+      "provider": "sensenova",
+      "logo": null,
+      "context": 1048576,
+      "inPrice": 0.15,
+      "outPrice": 0.6,
+      "free": false,
+      "created": 1797206400,
+      "category": "text",
+      "excerpt": "SenseNova 6.9 Flash is SenseTime's lightweight model for office work, coding and visual creation."
+    },
+    {
+      "id": "xingchen-agi/xing4.1-preview",
+      "name": "Xing4.1 Preview",
+      "provider": "xingchen-agi",
+      "logo": null,
+      "context": 1048576,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1795564800,
+      "category": "text",
+      "excerpt": "Xing4.1 Preview is an open-weight sparse mixture-of-experts model from China Telecom's TeleAI."
+    },
+    {
+      "id": "daily-co/phonellm-mini-alpha-2",
+      "name": "PhoneLLM Mini Alpha 2",
+      "provider": "daily-co",
+      "logo": null,
+      "context": 262140,
+      "inPrice": 0.0011,
+      "outPrice": 0.0011,
+      "free": false,
+      "created": 1792108800,
+      "category": "text",
+      "excerpt": "PhoneLLM Mini Alpha 2 is an open model tuned for voice agents, based on Nemotron Nano 30B."
+    },
+    {
+      "id": "z-ai/glm-4.7-flashx",
+      "name": "GLM-4.7-FlashX",
+      "provider": "Zhipu AI",
+      "logo": "z-ai.svg",
+      "context": 200000,
+      "inPrice": 0.06,
+      "outPrice": 0.4,
+      "free": false,
+      "created": 1768780800,
+      "category": "text",
+      "excerpt": "GLM-4.7-FlashX is Z.AI's lightweight, high-speed and low-cost tier of the GLM-4.7 series."
+    },
+    {
+      "id": "intfloat/multilingual-e5-large-instruct",
+      "name": "Multilingual E5 Large Instruct",
+      "provider": "intfloat",
+      "logo": null,
+      "context": 512,
+      "inPrice": 0.01,
+      "outPrice": 0,
+      "free": false,
+      "created": 1707350400,
+      "category": "embedding",
+      "excerpt": "Multilingual E5 Large Instruct is intfloat's instruction-tuned multilingual text embedding model."
+    }
+  ],
+  "changed": [
+    {
+      "id": "anthropic/claude-fable-5-1",
+      "from": "11/55@1000000",
+      "to": "10/50@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-fable-5-2",
+      "from": "8.8/44@1000000",
+      "to": "8/40@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-fable-5",
+      "from": "11/55@1000000",
+      "to": "2.6667/13.3334@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-opus-4-5",
+      "from": "5.5/27.5@1000000",
+      "to": "5/25@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-opus-4-7",
+      "from": "5.5/27.5@1000000",
+      "to": "5/25@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-opus-4-8",
+      "from": "5.5/27.5@1000000",
+      "to": "5/25@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-opus-5-5",
+      "from": "4.4/22@1000000",
+      "to": "4/20@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-opus-5-6",
+      "from": "4.4/22@1000000",
+      "to": "4/20@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-opus-5",
+      "from": "5.5/27.5@1000000",
+      "to": "5/25@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-5",
+      "from": "2.2/11@1000000",
+      "to": "2/10@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "from": "2.2/11@1000000",
+      "to": "2/10@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5",
+      "from": "2.2/11@1000000",
+      "to": "2/10@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-opus-latest",
+      "from": "4.4/22@1000000",
+      "to": "4/20@1000000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "anthropic/claude-sonnet-latest",
+      "from": "2.2/11@1000000",
+      "to": "2/10@1000000",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "mistralai/voxtral-mini-transcribe-3.1",
+    "name": "Voxtral Mini Transcribe 3.1",
+    "provider": "Mistral AI",
+    "logo": "mistral-color.svg",
+    "context": 64000,
+    "inPrice": 0,
+    "outPrice": 0,
+    "free": true,
+    "created": 1797811200,
+    "category": "audio",
+    "excerpt": "Voxtral Mini Transcribe 3.1 is Mistral's low-cost speech-to-text model for 54 languages, released in public preview."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+mistralai/voxtral-mini-transcribe-3.1@0/0@64000",
+    "+openai/gpt-6.2-cyber@40/200@1050000",
+    "+nex-agi/nex-ic@0.6/2.4@262144",
+    "+sensenova/sensenova-6.9-flash@0.15/0.6@1048576",
+    "+xingchen-agi/xing4.1-preview@0/0@1048576",
+    "+daily-co/phonellm-mini-alpha-2@0.0011/0.0011@262140",
+    "+z-ai/glm-4.7-flashx@0.06/0.4@200000",
+    "+intfloat/multilingual-e5-large-instruct@0.01/0@512",
+    "~anthropic/claude-fable-5-1 11/55@1000000->10/50@1000000",
+    "~anthropic/claude-fable-5-2 8.8/44@1000000->8/40@1000000",
+    "~anthropic/claude-fable-5 11/55@1000000->2.6667/13.3334@1000000",
+    "~anthropic/claude-opus-4-5 5.5/27.5@1000000->5/25@1000000",
+    "~anthropic/claude-opus-4-7 5.5/27.5@1000000->5/25@1000000",
+    "~anthropic/claude-opus-4-8 5.5/27.5@1000000->5/25@1000000",
+    "~anthropic/claude-opus-5-5 4.4/22@1000000->4/20@1000000",
+    "~anthropic/claude-opus-5-6 4.4/22@1000000->4/20@1000000",
+    "~anthropic/claude-opus-5 5.5/27.5@1000000->5/25@1000000",
+    "~anthropic/claude-sonnet-5-5 2.2/11@1000000->2/10@1000000",
+    "~anthropic/claude-sonnet-5-6 2.2/11@1000000->2/10@1000000",
+    "~anthropic/claude-sonnet-5 2.2/11@1000000->2/10@1000000",
+    "~anthropic/claude-opus-latest 4.4/22@1000000->4/20@1000000",
+    "~anthropic/claude-sonnet-latest 2.2/11@1000000->2/10@1000000"
+  ]
+}

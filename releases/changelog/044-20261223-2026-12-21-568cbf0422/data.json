@@ -1,0 +1,19 @@
+{
+  "notable": true,
+  "label": "2026-12-21",
+  "parts": [
+    "2026-12-21-catalog"
+  ],
+  "date": "2026-12-21",
+  "entries": [
+    {
+      "slug": "2026-12-21-catalog",
+      "date": "2026-12-21",
+      "title": "Multilingual E5 Large Instruct, Voxtral Mini Transcribe 3.1, Nex-IC and 4 more added",
+      "summary": "7 models from 7 providers joined the catalog the week of 2026-12-21.",
+      "link": "https://anyrouter.dev/blog/releases/2026-12-21-catalog",
+      "type": "added"
+    }
+  ],
+  "total": 1
+}

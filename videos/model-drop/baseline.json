@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-22T15:00:14.880Z",
+  "acceptedAt": "2026-12-23T14:54:27.136Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -87,6 +87,7 @@
     "cohere/transcribe-2.0-nano",
     "cohere/transcribe-2.0",
     "convaiinnovations/laya",
+    "daily-co/phonellm-mini-alpha-2",
     "deepseek/deepseek-chat-v3.1",
     "deepseek/deepseek-chat",
     "deepseek/deepseek-r1",
@@ -154,6 +155,7 @@
     "intern/intern-s2-free",
     "intern/sage-s2.1-flash",
     "intfloat/e5-base-v2",
+    "intfloat/multilingual-e5-large-instruct",
     "intfloat/multilingual-e5-large",
     "jaredpalmer/kev-4b",
     "jina-ai/jina-embeddings-v5.1-omni-nano",
@@ -225,6 +227,7 @@
     "mistralai/mistral-small-4",
     "mistralai/mixtral-8x22b-instruct",
     "mistralai/pixtral-large",
+    "mistralai/voxtral-mini-transcribe-3.1",
     "mistralai/voxtral-small-24b-2507",
     "mixedbread-ai/mxbai-embed-large",
     "moondream/moondream3-preview",
@@ -245,6 +248,7 @@
     "nace-ai/drex-max-v2",
     "nace-ai/drex-v1.5",
     "nace-ai/drex-v2.0",
+    "nex-agi/nex-ic",
     "nex-agi/nex-n2.5-mini",
     "nex-agi/nex-n2.5-pro",
     "nex-agi/nex-n2.6",
@@ -315,6 +319,7 @@
     "openai/gpt-6.2-astra-healthcare",
     "openai/gpt-6.2-astra-pro",
     "openai/gpt-6.2-astra",
+    "openai/gpt-6.2-cyber",
     "openai/gpt-6.2-sol-healthcare",
     "openai/gpt-6.2-sol-pro",
     "openai/gpt-6.2-sol",
@@ -425,6 +430,7 @@
     "scira/amos-1-large",
     "scira/amos-1-mini",
     "scira/amos-1-small",
+    "sensenova/sensenova-6.9-flash",
     "sentence-transformers/all-minilm-l6-v2",
     "sentence-transformers/all-minilm",
     "snowflakeai/snowflake-arctic-embed",
@@ -495,6 +501,7 @@
     "xiaomi/mimo-v2.6-pro",
     "xiaomi/xiaomi-ocr-0",
     "xingchen-agi/xing4.0-29b-a4b",
+    "xingchen-agi/xing4.1-preview",
     "z-ai/glm-4.5-air",
     "z-ai/glm-4.5-flash",
     "z-ai/glm-4.5",
@@ -502,6 +509,7 @@
     "z-ai/glm-4.6",
     "z-ai/glm-4.6v",
     "z-ai/glm-4.7-flash",
+    "z-ai/glm-4.7-flashx",
     "z-ai/glm-4.7",
     "z-ai/glm-5-turbo",
     "z-ai/glm-5.1",
@@ -677,20 +685,20 @@
     },
     {
       "id": "anthropic/claude-fable-5-1",
-      "inPrice": 11,
-      "outPrice": 55,
+      "inPrice": 10,
+      "outPrice": 50,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-fable-5-2",
-      "inPrice": 8.8,
-      "outPrice": 44,
+      "inPrice": 8,
+      "outPrice": 40,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-fable-5",
-      "inPrice": 11,
-      "outPrice": 55,
+      "inPrice": 2.6667,
+      "outPrice": 13.3334,
       "context": 1000000
     },
     {
@@ -707,8 +715,8 @@
     },
     {
       "id": "anthropic/claude-opus-4-5",
-      "inPrice": 5.5,
-      "outPrice": 27.5,
+      "inPrice": 5,
+      "outPrice": 25,
       "context": 1000000
     },
     {
@@ -719,14 +727,14 @@
     },
     {
       "id": "anthropic/claude-opus-4-7",
-      "inPrice": 5.5,
-      "outPrice": 27.5,
+      "inPrice": 5,
+      "outPrice": 25,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-opus-4-8",
-      "inPrice": 5.5,
-      "outPrice": 27.5,
+      "inPrice": 5,
+      "outPrice": 25,
       "context": 1000000
     },
     {
@@ -737,14 +745,14 @@
     },
     {
       "id": "anthropic/claude-opus-5-5",
-      "inPrice": 4.4,
-      "outPrice": 22,
+      "inPrice": 4,
+      "outPrice": 20,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-opus-5-6",
-      "inPrice": 4.4,
-      "outPrice": 22,
+      "inPrice": 4,
+      "outPrice": 20,
       "context": 1000000
     },
     {
@@ -755,8 +763,8 @@
     },
     {
       "id": "anthropic/claude-opus-5",
-      "inPrice": 5.5,
-      "outPrice": 27.5,
+      "inPrice": 5,
+      "outPrice": 25,
       "context": 1000000
     },
     {
@@ -779,20 +787,20 @@
     },
     {
       "id": "anthropic/claude-sonnet-5-5",
-      "inPrice": 2.2,
-      "outPrice": 11,
+      "inPrice": 2,
+      "outPrice": 10,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-sonnet-5-6",
-      "inPrice": 2.2,
-      "outPrice": 11,
+      "inPrice": 2,
+      "outPrice": 10,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-sonnet-5",
-      "inPrice": 2.2,
-      "outPrice": 11,
+      "inPrice": 2,
+      "outPrice": 10,
       "context": 1000000
     },
     {
@@ -1064,6 +1072,12 @@
       "inPrice": 0,
       "outPrice": 0,
       "context": 8192
+    },
+    {
+      "id": "daily-co/phonellm-mini-alpha-2",
+      "inPrice": 0.0011,
+      "outPrice": 0.0011,
+      "context": 262140
     },
     {
       "id": "deepseek/deepseek-chat-v3.1",
@@ -1464,6 +1478,12 @@
     {
       "id": "intfloat/e5-base-v2",
       "inPrice": 0.005,
+      "outPrice": 0,
+      "context": 512
+    },
+    {
+      "id": "intfloat/multilingual-e5-large-instruct",
+      "inPrice": 0.01,
       "outPrice": 0,
       "context": 512
     },
@@ -1894,6 +1914,12 @@
       "context": 128000
     },
     {
+      "id": "mistralai/voxtral-mini-transcribe-3.1",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 64000
+    },
+    {
       "id": "mistralai/voxtral-small-24b-2507",
       "inPrice": 0.1,
       "outPrice": 0.3,
@@ -2012,6 +2038,12 @@
       "inPrice": 0.06,
       "outPrice": 0,
       "context": 131072
+    },
+    {
+      "id": "nex-agi/nex-ic",
+      "inPrice": 0.6,
+      "outPrice": 2.4,
+      "context": 262144
     },
     {
       "id": "nex-agi/nex-n2.5-mini",
@@ -2431,6 +2463,12 @@
       "id": "openai/gpt-6.2-astra",
       "inPrice": 8,
       "outPrice": 40,
+      "context": 1050000
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "inPrice": 40,
+      "outPrice": 200,
       "context": 1050000
     },
     {
@@ -3094,6 +3132,12 @@
       "context": 262144
     },
     {
+      "id": "sensenova/sensenova-6.9-flash",
+      "inPrice": 0.15,
+      "outPrice": 0.6,
+      "context": 1048576
+    },
+    {
       "id": "sentence-transformers/all-minilm-l6-v2",
       "inPrice": 0.005,
       "outPrice": 0,
@@ -3514,6 +3558,12 @@
       "context": 262144
     },
     {
+      "id": "xingchen-agi/xing4.1-preview",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 1048576
+    },
+    {
       "id": "z-ai/glm-4.5-air",
       "inPrice": 0.13,
       "outPrice": 0.85,
@@ -3554,6 +3604,12 @@
       "inPrice": 0.06,
       "outPrice": 0.4,
       "context": 203000
+    },
+    {
+      "id": "z-ai/glm-4.7-flashx",
+      "inPrice": 0.06,
+      "outPrice": 0.4,
+      "context": 200000
     },
     {
       "id": "z-ai/glm-4.7",
@@ -3671,14 +3727,14 @@
     },
     {
       "id": "anthropic/claude-opus-latest",
-      "inPrice": 4.4,
-      "outPrice": 22,
+      "inPrice": 4,
+      "outPrice": 20,
       "context": 1000000
     },
     {
       "id": "anthropic/claude-sonnet-latest",
-      "inPrice": 2.2,
-      "outPrice": 11,
+      "inPrice": 2,
+      "outPrice": 10,
       "context": 1000000
     },
     {
