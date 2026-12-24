@@ -1,0 +1,141 @@
+{
+  "generatedAt": "2026-12-24T14:51:59.816Z",
+  "mode": "diff",
+  "kind": "new-models",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 570,
+    "listed": 561,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 108,
+    "providerBackends": 108,
+    "free": 69
+  },
+  "pool": {
+    "keys": 944,
+    "donors": 733,
+    "requests": 551703
+  },
+  "added": [
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "logo": "moonshotai-color.svg",
+      "context": 1048576,
+      "inPrice": 0.15,
+      "outPrice": 0.6,
+      "free": false,
+      "created": 1797897600,
+      "category": "text",
+      "excerpt": "Kimi K3.2 Flash is Moonshot AI's first Flash model, a smaller Kimi built for speed and cost efficiency with a 1M-token context and native image and video input."
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "name": "Hy4.1 Flash",
+      "provider": "tencent",
+      "logo": "tencent-color.svg",
+      "context": 1048576,
+      "inPrice": 0.035,
+      "outPrice": 0.1405,
+      "free": false,
+      "created": 1797897600,
+      "category": "text",
+      "excerpt": "Hy4.1 flash is Tencent's open-weight multimodal model for knowledge work, frontend tasks and computer use."
+    },
+    {
+      "id": "mistralai/nemochonk-flash-422b-a24b-preview",
+      "name": "Mistral 5 Flash Preview",
+      "provider": "Mistral AI",
+      "logo": "mistral-color.svg",
+      "context": 1048576,
+      "inPrice": 0.105,
+      "outPrice": 0.3,
+      "free": false,
+      "created": 1797465600,
+      "category": "text",
+      "excerpt": "Mistral 5 Flash Preview is the NemoChonk model with 422.1B total parameters and 24.1B active."
+    },
+    {
+      "id": "mistralai/nemochonk-nano-95b-a7b-preview",
+      "name": "Mistral 5 Nano Preview",
+      "provider": "Mistral AI",
+      "logo": "mistral-color.svg",
+      "context": 1048576,
+      "inPrice": 0.0525,
+      "outPrice": 0.15,
+      "free": false,
+      "created": 1797465600,
+      "category": "text",
+      "excerpt": "Mistral 5 Nano Preview is the NemoChonk model with 95.2B total parameters."
+    },
+    {
+      "id": "bytedance/coze-2.2-turbo",
+      "name": "Coze 2.2 Turbo",
+      "provider": "bytedance",
+      "logo": "bytedance-color.svg",
+      "context": 1048576,
+      "inPrice": 0.44785478,
+      "outPrice": 2.23927388,
+      "free": false,
+      "created": 1797379200,
+      "category": "text",
+      "excerpt": "Coze 2.2 Turbo reads text, images, video, and audio and returns text."
+    },
+    {
+      "id": "morph/reflex",
+      "name": "Reflex",
+      "provider": "morph",
+      "logo": null,
+      "context": 65536,
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "free": false,
+      "created": 1793664000,
+      "category": "text",
+      "excerpt": "Reflex is Morph's decision model.",
+      "api": "decision"
+    },
+    {
+      "id": "perplexity/pplx-decider-v1.2",
+      "name": "PPLX Decider v1.2 (27B)",
+      "provider": "perplexity",
+      "logo": null,
+      "context": 262144,
+      "inPrice": 0.02,
+      "outPrice": 0,
+      "free": false,
+      "created": 1792022400,
+      "category": "text",
+      "excerpt": "PPLX Decider v1.2 (27B) is Perplexity's earlier decision model.",
+      "api": "decision"
+    }
+  ],
+  "changed": [],
+  "removed": [],
+  "spotlight": {
+    "id": "moonshotai/kimi-k3.2-flash",
+    "name": "Kimi K3.2 Flash",
+    "provider": "Moonshot AI",
+    "logo": "moonshotai-color.svg",
+    "context": 1048576,
+    "inPrice": 0.15,
+    "outPrice": 0.6,
+    "free": false,
+    "created": 1797897600,
+    "category": "text",
+    "excerpt": "Kimi K3.2 Flash is Moonshot AI's first Flash model, a smaller Kimi built for speed and cost efficiency with a 1M-token context and native image and video input."
+  },
+  "notable": true,
+  "label": "new-models",
+  "parts": [
+    "+moonshotai/kimi-k3.2-flash@0.15/0.6@1048576",
+    "+tencent/hy4.1-flash@0.035/0.1405@1048576",
+    "+mistralai/nemochonk-flash-422b-a24b-preview@0.105/0.3@1048576",
+    "+mistralai/nemochonk-nano-95b-a7b-preview@0.0525/0.15@1048576",
+    "+bytedance/coze-2.2-turbo@0.44785478/2.23927388@1048576",
+    "+morph/reflex@0.042/0@65536",
+    "+perplexity/pplx-decider-v1.2@0.02/0@262144"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-23T14:54:27.136Z",
+  "acceptedAt": "2026-12-24T14:51:59.816Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -55,6 +55,7 @@
     "baselabs/bison-1",
     "baselabs/groundhog-1",
     "black-forest-labs/flux-3.1-image",
+    "bytedance/coze-2.2-turbo",
     "bytedance/ui-tars-1.5-7b",
     "bytedance-seed/doubao-seed-2-1-pro-260628",
     "bytedance-seed/seed-1.6",
@@ -226,6 +227,8 @@
     "mistralai/mistral-small-3.2-24b-instruct",
     "mistralai/mistral-small-4",
     "mistralai/mixtral-8x22b-instruct",
+    "mistralai/nemochonk-flash-422b-a24b-preview",
+    "mistralai/nemochonk-nano-95b-a7b-preview",
     "mistralai/pixtral-large",
     "mistralai/voxtral-mini-transcribe-3.1",
     "mistralai/voxtral-small-24b-2507",
@@ -239,9 +242,11 @@
     "moonshotai/kimi-k2",
     "moonshotai/kimi-k3.1-pro-highspeed",
     "moonshotai/kimi-k3.1-pro",
+    "moonshotai/kimi-k3.2-flash",
     "moonshotai/kimi-k3",
     "morph/morph-v3-fast",
     "morph/morph-v3-large",
+    "morph/reflex",
     "motif-technologies/motif-3",
     "nace-ai/drex-max-finance",
     "nace-ai/drex-max-v1.2",
@@ -346,6 +351,7 @@
     "perplexity/pplx-decider-flash-v1.3",
     "perplexity/pplx-decider-v1-27b",
     "perplexity/pplx-decider-v1.1-27b",
+    "perplexity/pplx-decider-v1.2",
     "perplexity/pplx-decider-v1.3",
     "perplexity/pplx-embed-v1-0.6b",
     "perplexity/pplx-embed-v1-4b",
@@ -451,6 +457,7 @@
     "tencent/hy3-preview",
     "tencent/hy4-flash",
     "tencent/hy4-preview",
+    "tencent/hy4.1-flash",
     "tencent/hy4",
     "thedrummer/cydonia-24b-v4.1",
     "thedrummer/skyfall-36b-v2",
@@ -880,6 +887,12 @@
       "inPrice": 0,
       "outPrice": 0,
       "context": null
+    },
+    {
+      "id": "bytedance/coze-2.2-turbo",
+      "inPrice": 0.44785478,
+      "outPrice": 2.23927388,
+      "context": 1048576
     },
     {
       "id": "bytedance/ui-tars-1.5-7b",
@@ -1908,6 +1921,18 @@
       "context": 65536
     },
     {
+      "id": "mistralai/nemochonk-flash-422b-a24b-preview",
+      "inPrice": 0.105,
+      "outPrice": 0.3,
+      "context": 1048576
+    },
+    {
+      "id": "mistralai/nemochonk-nano-95b-a7b-preview",
+      "inPrice": 0.0525,
+      "outPrice": 0.15,
+      "context": 1048576
+    },
+    {
       "id": "mistralai/pixtral-large",
       "inPrice": 2,
       "outPrice": 6,
@@ -1986,6 +2011,12 @@
       "context": 1113088
     },
     {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "inPrice": 0.15,
+      "outPrice": 0.6,
+      "context": 1048576
+    },
+    {
       "id": "moonshotai/kimi-k3",
       "inPrice": 1.6962,
       "outPrice": 8.4798,
@@ -2002,6 +2033,12 @@
       "inPrice": 0.9,
       "outPrice": 1.9,
       "context": 262144
+    },
+    {
+      "id": "morph/reflex",
+      "inPrice": 0.042,
+      "outPrice": 0,
+      "context": 65536
     },
     {
       "id": "motif-technologies/motif-3",
@@ -2623,6 +2660,12 @@
     },
     {
       "id": "perplexity/pplx-decider-v1.1-27b",
+      "inPrice": 0.02,
+      "outPrice": 0,
+      "context": 262144
+    },
+    {
+      "id": "perplexity/pplx-decider-v1.2",
       "inPrice": 0.02,
       "outPrice": 0,
       "context": 262144
@@ -3255,6 +3298,12 @@
       "id": "tencent/hy4-preview",
       "inPrice": 0.834,
       "outPrice": 2.501,
+      "context": 1048576
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "inPrice": 0.035,
+      "outPrice": 0.1405,
       "context": 1048576
     },
     {

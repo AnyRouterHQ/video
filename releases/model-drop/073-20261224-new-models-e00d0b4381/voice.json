@@ -1,0 +1,38 @@
+{
+  "seed": "073-20261224-new-models-e00d0b4381",
+  "picks": {
+    "hook": "headline",
+    "news": "classic",
+    "compare": "specsheet",
+    "howto": "anyr",
+    "cta": "classic"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "7 new models, all on a single AnyRouter key.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "7 new models from 6 makers, led by Kimi K3.2 Flash.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Kimi K3.2 Flash reads up to 1M tokens of context.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "From a terminal: sign in with anyr, then pipe your work into anyr chat.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Get started with the setup script: 561 models from 17+ providers.",
+      "source": "facts"
+    }
+  ]
+}

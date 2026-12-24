@@ -1669,6 +1669,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-12f88ca41615105dbc96",
         "draft": true
       }
+    },
+    {
+      "id": "073-20261224-new-models-e00d0b4381",
+      "hash": "e00d0b4381",
+      "kind": "model-drop",
+      "label": "new-models",
+      "title": "7 new models: kimi-k3.2-flash, hy4.1-flash, nemochonk-flash-422b-a24b-preview +4 more",
+      "seconds": 37.5,
+      "renderedAt": "2026-12-24T14:54:06.084Z",
+      "commit": "6379ef0",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-073-20261224-new-models-e00d0b4381.mp4",
+          "cover": "renders/model-drop-073-20261224-new-models-e00d0b4381.png"
+        }
+      },
+      "source": "renders/model-drop-073-20261224-new-models-e00d0b4381-source.tar.gz",
+      "scenes": {
+        "hook": "headline",
+        "news": "classic",
+        "compare": "specsheet",
+        "howto": "anyr",
+        "cta": "classic"
+      },
+      "createdAt": "2026-12-24T14:54:06.089Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-2bdb4202fc2405fda926",
+        "draft": true
+      }
     }
   ]
 }
