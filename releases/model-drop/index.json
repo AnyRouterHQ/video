@@ -1698,6 +1698,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-2bdb4202fc2405fda926",
         "draft": true
       }
+    },
+    {
+      "id": "074-20261225-models-pricing-c9b4751b2d",
+      "hash": "c9b4751b2d",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "4 new models: deepseek-v4.1-flash-economy, gpt-6.3-astra-healthcare, deepseek-v4.1-flash-ultrafast +1 more",
+      "seconds": 44,
+      "renderedAt": "2026-12-25T14:50:21.227Z",
+      "commit": "4ed6d75",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-074-20261225-models-pricing-c9b4751b2d.mp4",
+          "cover": "renders/model-drop-074-20261225-models-pricing-c9b4751b2d.png"
+        }
+      },
+      "source": "renders/model-drop-074-20261225-models-pricing-c9b4751b2d-source.tar.gz",
+      "scenes": {
+        "hook": "count",
+        "news": "classic",
+        "compare": "table",
+        "howto": "curl",
+        "cta": "one-key"
+      },
+      "createdAt": "2026-12-25T14:50:21.235Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-b1970164d2840718de5d",
+        "draft": true
+      }
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "seed": "074-20261225-models-pricing-c9b4751b2d",
+  "picks": {
+    "hook": "count",
+    "news": "classic",
+    "compare": "table",
+    "howto": "curl",
+    "cta": "one-key"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "4 new models on AnyRouter, from 3 makers.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "In this drop: DeepSeek V4.1 Flash Economy, GPT-6.3 Astra Healthcare, DeepSeek V4.1 Flash Ultrafast and Qwen3 VL 235B A22B Thinking.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Per 1M tokens: $0.037 in, $0.15 out. Context: 1M tokens.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "Any HTTP client works: send your AnyRouter key to the chat completions endpoint.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "565 models, 69 of them free, from 17+ providers, on a single AnyRouter key.",
+      "source": "facts"
+    }
+  ]
+}
