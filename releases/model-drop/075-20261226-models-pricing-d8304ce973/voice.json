@@ -1,0 +1,38 @@
+{
+  "seed": "075-20261226-models-pricing-d8304ce973",
+  "picks": {
+    "hook": "terminal",
+    "news": "classic",
+    "compare": "specsheet",
+    "howto": "sdk",
+    "cta": "model-page"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "11 new models in the AnyRouter catalog, starting with Ling-3.3-flash.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "11 new models from 6 makers, led by Ling-3.3-flash.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Ling-3.3-flash reads up to 262K tokens of context.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "On the OpenAI SDK? Point its base URL at AnyRouter, and keep your code.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Every model in this drop is on the AnyRouter models page.",
+      "source": "facts"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-25T14:47:39.493Z",
+  "acceptedAt": "2026-12-26T14:12:09.654Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -59,6 +59,7 @@
     "bytedance/ui-tars-1.5-7b",
     "bytedance-seed/doubao-seed-2-1-pro-260628",
     "bytedance-seed/seed-1.6",
+    "bytedance-seed/seed-1.8",
     "bytedance-seed/seed-2-1-turbo",
     "bytedance-seed/seed-2-2-turbo",
     "bytedance-seed/seed-2.0-code",
@@ -110,6 +111,7 @@
     "fireworks/ultramarine-1-flash",
     "fpt-ai/saola-small-32b",
     "google/embeddinggemma-2",
+    "google/gemini-2.5-flash-image",
     "google/gemini-2.5-flash-lite",
     "google/gemini-2.5-pro",
     "google/gemini-3-flash",
@@ -126,8 +128,10 @@
     "google/gemini-4-neon",
     "google/gemini-decision-1",
     "google/gemini-decision-2",
+    "google/gemini-embedding-001",
     "google/gemini-embedding-2",
     "google/gemini-helium",
+    "google/gemini-nano-banana-2.1",
     "google/gemma-2-27b-it",
     "google/gemma-3-4b-it",
     "google/gemma-4-26b-a4b-it",
@@ -150,6 +154,7 @@
     "inclusionai/ling-3.1-flash",
     "inclusionai/ling-3.2-air",
     "inclusionai/ling-3.2-flash",
+    "inclusionai/ling-3.3-flash",
     "inclusionai/lingsante-3.1-air-vl",
     "inference-net/schematron-v2-small",
     "inference-net/schematron-v2-turbo",
@@ -158,6 +163,7 @@
     "intern/intern-s2-free",
     "intern/sage-s2.1-flash",
     "intfloat/e5-base-v2",
+    "intfloat/e5-large-v2",
     "intfloat/multilingual-e5-large-instruct",
     "intfloat/multilingual-e5-large",
     "jaredpalmer/kev-4b",
@@ -334,6 +340,7 @@
     "openai/gpt-6.3-astra",
     "openai/gpt-oss-120b",
     "openai/gpt-oss-20b",
+    "openai/gpt-transcribe",
     "openai/o1-mini",
     "openai/o1",
     "openai/o3-pro",
@@ -372,6 +379,9 @@
     "quiverai/arrow-2.5",
     "qwen/qwen-2.5-7b-instruct",
     "qwen/qwen-flash",
+    "qwen/qwen-max",
+    "qwen/qwen-mt-plus",
+    "qwen/qwen-plus-character",
     "qwen/qwen-plus",
     "qwen/qwen2.5-72b-instruct",
     "qwen/qwen2.5-coder-32b-instruct",
@@ -392,6 +402,7 @@
     "qwen/qwen3-vl-235b-a22b-instruct",
     "qwen/qwen3-vl-235b-a22b-thinking",
     "qwen/qwen3-vl-30b-a3b-instruct",
+    "qwen/qwen3-vl-30b-a3b-thinking",
     "qwen/qwen3-vl-8b-instruct",
     "qwen/qwen3-vl-plus",
     "qwen/qwen3.5-122b-a10b",
@@ -917,6 +928,12 @@
       "context": 262144
     },
     {
+      "id": "bytedance-seed/seed-1.8",
+      "inPrice": 0.25,
+      "outPrice": 2,
+      "context": 256000
+    },
+    {
       "id": "bytedance-seed/seed-2-1-turbo",
       "inPrice": 0.5,
       "outPrice": 2.5,
@@ -1152,8 +1169,8 @@
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
-      "inPrice": 0.075,
-      "outPrice": 0.3,
+      "inPrice": 0.0525,
+      "outPrice": 0.21,
       "context": 1056784
     },
     {
@@ -1221,6 +1238,12 @@
       "inPrice": 0,
       "outPrice": 0,
       "context": 8192
+    },
+    {
+      "id": "google/gemini-2.5-flash-image",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 65536
     },
     {
       "id": "google/gemini-2.5-flash-lite",
@@ -1319,6 +1342,12 @@
       "context": 262144
     },
     {
+      "id": "google/gemini-embedding-001",
+      "inPrice": 0.15,
+      "outPrice": 0,
+      "context": 20000
+    },
+    {
       "id": "google/gemini-embedding-2",
       "inPrice": 0.2,
       "outPrice": 0,
@@ -1329,6 +1358,12 @@
       "inPrice": 1.5,
       "outPrice": 7.5,
       "context": 1048576
+    },
+    {
+      "id": "google/gemini-nano-banana-2.1",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 131072
     },
     {
       "id": "google/gemma-2-27b-it",
@@ -1463,6 +1498,12 @@
       "context": 1000000
     },
     {
+      "id": "inclusionai/ling-3.3-flash",
+      "inPrice": 0.3,
+      "outPrice": 0.9,
+      "context": 262144
+    },
+    {
       "id": "inclusionai/lingsante-3.1-air-vl",
       "inPrice": 0.06,
       "outPrice": 0.18,
@@ -1507,6 +1548,12 @@
     {
       "id": "intfloat/e5-base-v2",
       "inPrice": 0.005,
+      "outPrice": 0,
+      "context": 512
+    },
+    {
+      "id": "intfloat/e5-large-v2",
+      "inPrice": 0.01,
       "outPrice": 0,
       "context": 512
     },
@@ -2567,6 +2614,12 @@
       "context": 131072
     },
     {
+      "id": "openai/gpt-transcribe",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 128000
+    },
+    {
       "id": "openai/o1-mini",
       "inPrice": 1.1,
       "outPrice": 4.4,
@@ -2795,6 +2848,24 @@
       "context": 1000000
     },
     {
+      "id": "qwen/qwen-max",
+      "inPrice": 1.6,
+      "outPrice": 6.4,
+      "context": 32768
+    },
+    {
+      "id": "qwen/qwen-mt-plus",
+      "inPrice": 2.46,
+      "outPrice": 7.37,
+      "context": 8192
+    },
+    {
+      "id": "qwen/qwen-plus-character",
+      "inPrice": 0.5,
+      "outPrice": 1.4,
+      "context": 131072
+    },
+    {
       "id": "qwen/qwen-plus",
       "inPrice": 0.2,
       "outPrice": 0.6,
@@ -2912,6 +2983,12 @@
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
       "inPrice": 0.15,
       "outPrice": 0.6,
+      "context": 262144
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-thinking",
+      "inPrice": 0.155568,
+      "outPrice": 1.866816,
       "context": 262144
     },
     {
@@ -3108,8 +3185,8 @@
     },
     {
       "id": "ricursive/ripple-65b-preview",
-      "inPrice": 0.1,
-      "outPrice": 0.3,
+      "inPrice": 0.2,
+      "outPrice": 0.6,
       "context": 1048576
     },
     {
@@ -3438,8 +3515,8 @@
     },
     {
       "id": "upstage/solar-mini-4-5",
-      "inPrice": 0.01,
-      "outPrice": 0.04,
+      "inPrice": 0.03,
+      "outPrice": 0.12,
       "context": 524288
     },
     {
@@ -3702,8 +3779,8 @@
     },
     {
       "id": "z-ai/glm-5.1",
-      "inPrice": 0.9,
-      "outPrice": 2.9,
+      "inPrice": 0.9334,
+      "outPrice": 2.9334,
       "context": 1048000
     },
     {
@@ -3798,8 +3875,8 @@
     },
     {
       "id": "deepseek/deepseek-flash-latest",
-      "inPrice": 0.075,
-      "outPrice": 0.3,
+      "inPrice": 0.0525,
+      "outPrice": 0.21,
       "context": 1056784
     },
     {

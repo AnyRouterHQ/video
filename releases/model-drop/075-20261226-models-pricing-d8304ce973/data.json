@@ -1,0 +1,231 @@
+{
+  "generatedAt": "2026-12-26T14:12:09.654Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 585,
+    "listed": 576,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 108,
+    "providerBackends": 108,
+    "free": 72
+  },
+  "pool": {
+    "keys": 955,
+    "donors": 743,
+    "requests": 560411
+  },
+  "added": [
+    {
+      "id": "inclusionai/ling-3.3-flash",
+      "name": "Ling-3.3-flash",
+      "provider": "inclusionai",
+      "logo": "inclusionai.svg",
+      "context": 262144,
+      "inPrice": 0.3,
+      "outPrice": 0.9,
+      "free": false,
+      "created": 1798156800,
+      "category": "multimodal",
+      "excerpt": "Ling-3.3-flash is inclusionAI's open-weight native multimodal mixture-of-experts model with 25B active parameters per token."
+    },
+    {
+      "id": "google/gemini-nano-banana-2.1",
+      "name": "Gemini Nano Banana 2.1",
+      "provider": "Google",
+      "logo": "google-color.svg",
+      "context": 131072,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1791244800,
+      "category": "image",
+      "excerpt": "Gemini Nano Banana 2.1 is Google's image model for generation and editing at several output sizes."
+    },
+    {
+      "id": "openai/gpt-transcribe",
+      "name": "GPT Transcribe",
+      "provider": "OpenAI",
+      "logo": "openai-color.svg",
+      "context": 128000,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1785196800,
+      "category": "audio",
+      "excerpt": "GPT Transcribe is OpenAI's speech-to-text model."
+    },
+    {
+      "id": "bytedance-seed/seed-1.8",
+      "name": "Seed 1.8",
+      "provider": "bytedance-seed",
+      "logo": "bytedance-color.svg",
+      "context": 256000,
+      "inPrice": 0.25,
+      "outPrice": 2,
+      "free": false,
+      "created": 1766016000,
+      "category": "multimodal",
+      "excerpt": "Seed 1.8 is ByteDance's multimodal agent model."
+    },
+    {
+      "id": "google/gemini-2.5-flash-image",
+      "name": "Gemini 2.5 Flash Image",
+      "provider": "Google",
+      "logo": "google-color.svg",
+      "context": 65536,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1759795200,
+      "category": "image",
+      "excerpt": "Gemini 2.5 Flash Image (Nano Banana) is Google's image model for fast generation and conversational editing."
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-thinking",
+      "name": "Qwen3 VL 30B A3B Thinking",
+      "provider": "Qwen",
+      "logo": "qwen-color.svg",
+      "context": 262144,
+      "inPrice": 0.155568,
+      "outPrice": 1.866816,
+      "free": false,
+      "created": 1759536000,
+      "category": "multimodal",
+      "excerpt": "Qwen3 VL 30B A3B Thinking is Qwen's smaller open-weight vision-language model in the reasoning-enhanced Thinking edition."
+    },
+    {
+      "id": "qwen/qwen-mt-plus",
+      "name": "Qwen MT Plus",
+      "provider": "Qwen",
+      "logo": "qwen-color.svg",
+      "context": 8192,
+      "inPrice": 2.46,
+      "outPrice": 7.37,
+      "free": false,
+      "created": 1753315200,
+      "category": "text",
+      "excerpt": "Qwen MT Plus is Alibaba Cloud's translation model on Model Studio for professional documents, papers, and technical reports."
+    },
+    {
+      "id": "google/gemini-embedding-001",
+      "name": "Gemini Embedding 001",
+      "provider": "Google",
+      "logo": "google-color.svg",
+      "context": 20000,
+      "inPrice": 0.15,
+      "outPrice": 0,
+      "free": false,
+      "created": 1752451200,
+      "category": "embedding",
+      "excerpt": "Gemini Embedding 001 is Google's text embedding model for semantic search and retrieval."
+    },
+    {
+      "id": "qwen/qwen-plus-character",
+      "name": "Qwen Plus Character",
+      "provider": "Qwen",
+      "logo": "qwen-color.svg",
+      "context": 131072,
+      "inPrice": 0.5,
+      "outPrice": 1.4,
+      "free": false,
+      "created": 1742428800,
+      "category": "text",
+      "excerpt": "Qwen Plus Character is Alibaba Cloud's role-playing text model for character conversations."
+    },
+    {
+      "id": "qwen/qwen-max",
+      "name": "Qwen Max",
+      "provider": "Qwen",
+      "logo": "qwen-color.svg",
+      "context": 32768,
+      "inPrice": 1.6,
+      "outPrice": 6.4,
+      "free": false,
+      "created": 1728950400,
+      "category": "text",
+      "excerpt": "Qwen Max is Alibaba Cloud's text generation model on Model Studio."
+    },
+    {
+      "id": "intfloat/e5-large-v2",
+      "name": "E5 Large v2",
+      "provider": "intfloat",
+      "logo": null,
+      "context": 512,
+      "inPrice": 0.01,
+      "outPrice": 0,
+      "free": false,
+      "created": 1684454400,
+      "category": "embedding",
+      "excerpt": "E5 Large v2 is intfloat's open-weight English text embedding model that maps sentences and paragraphs to 1024-dimensional vectors."
+    }
+  ],
+  "changed": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "from": "0.075/0.3@1056784",
+      "to": "0.0525/0.21@1056784",
+      "kind": "price-cut"
+    },
+    {
+      "id": "ricursive/ripple-65b-preview",
+      "from": "0.1/0.3@1048576",
+      "to": "0.2/0.6@1048576",
+      "kind": "price-rise"
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "from": "0.01/0.04@524288",
+      "to": "0.03/0.12@524288",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "from": "0.9/2.9@1048000",
+      "to": "0.9334/2.9334@1048000",
+      "kind": "price-rise"
+    },
+    {
+      "id": "deepseek/deepseek-flash-latest",
+      "from": "0.075/0.3@1056784",
+      "to": "0.0525/0.21@1056784",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "inclusionai/ling-3.3-flash",
+    "name": "Ling-3.3-flash",
+    "provider": "inclusionai",
+    "logo": "inclusionai.svg",
+    "context": 262144,
+    "inPrice": 0.3,
+    "outPrice": 0.9,
+    "free": false,
+    "created": 1798156800,
+    "category": "multimodal",
+    "excerpt": "Ling-3.3-flash is inclusionAI's open-weight native multimodal mixture-of-experts model with 25B active parameters per token."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+inclusionai/ling-3.3-flash@0.3/0.9@262144",
+    "+google/gemini-nano-banana-2.1@0/0@131072",
+    "+openai/gpt-transcribe@0/0@128000",
+    "+bytedance-seed/seed-1.8@0.25/2@256000",
+    "+google/gemini-2.5-flash-image@0/0@65536",
+    "+qwen/qwen3-vl-30b-a3b-thinking@0.155568/1.866816@262144",
+    "+qwen/qwen-mt-plus@2.46/7.37@8192",
+    "+google/gemini-embedding-001@0.15/0@20000",
+    "+qwen/qwen-plus-character@0.5/1.4@131072",
+    "+qwen/qwen-max@1.6/6.4@32768",
+    "+intfloat/e5-large-v2@0.01/0@512",
+    "~deepseek/deepseek-v4.1-flash-1017 0.075/0.3@1056784->0.0525/0.21@1056784",
+    "~ricursive/ripple-65b-preview 0.1/0.3@1048576->0.2/0.6@1048576",
+    "~upstage/solar-mini-4-5 0.01/0.04@524288->0.03/0.12@524288",
+    "~z-ai/glm-5.1 0.9/2.9@1048000->0.9334/2.9334@1048000",
+    "~deepseek/deepseek-flash-latest 0.075/0.3@1056784->0.0525/0.21@1056784"
+  ]
+}

@@ -1727,6 +1727,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-b1970164d2840718de5d",
         "draft": true
       }
+    },
+    {
+      "id": "075-20261226-models-pricing-d8304ce973",
+      "hash": "d8304ce973",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "11 new models: ling-3.3-flash, gemini-nano-banana-2.1, gpt-transcribe +8 more",
+      "seconds": 39.5,
+      "renderedAt": "2026-12-26T14:15:03.562Z",
+      "commit": "09c25b2",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-075-20261226-models-pricing-d8304ce973.mp4",
+          "cover": "renders/model-drop-075-20261226-models-pricing-d8304ce973.png"
+        }
+      },
+      "source": "renders/model-drop-075-20261226-models-pricing-d8304ce973-source.tar.gz",
+      "scenes": {
+        "hook": "terminal",
+        "news": "classic",
+        "compare": "specsheet",
+        "howto": "sdk",
+        "cta": "model-page"
+      },
+      "createdAt": "2026-12-26T14:15:03.570Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-154937c6b9b379806435",
+        "draft": true
+      }
     }
   ]
 }
