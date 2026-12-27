@@ -1,0 +1,19 @@
+{
+  "notable": true,
+  "label": "2026-12-26",
+  "parts": [
+    "2026-12-26-disabled"
+  ],
+  "date": "2026-12-26",
+  "entries": [
+    {
+      "slug": "2026-12-26-disabled",
+      "date": "2026-12-26",
+      "title": "4 models disabled",
+      "summary": "Scira's hosted Amos endpoint hangs: no request succeeded from 2026-12-21 to 2026-12-26, and direct probes on 2026-12-26 got no answer in 130 seconds. Plus 3 more.",
+      "link": "https://anyrouter.dev/blog/releases/2026-12-26-disabled",
+      "type": "disabled"
+    }
+  ],
+  "total": 1
+}

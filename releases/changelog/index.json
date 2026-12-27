@@ -1108,6 +1108,32 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-adcad09f65298beb20ca",
         "draft": true
       }
+    },
+    {
+      "id": "045-20261227-2026-12-26-07cffbf80e",
+      "hash": "07cffbf80e",
+      "kind": "changelog",
+      "label": "2026-12-26",
+      "title": "4 models disabled",
+      "seconds": 15,
+      "renderedAt": "2026-12-27T14:38:08.211Z",
+      "commit": "c379198",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/changelog-045-20261227-2026-12-26-07cffbf80e.mp4",
+          "cover": "renders/changelog-045-20261227-2026-12-26-07cffbf80e.png"
+        },
+        "portrait": {
+          "artifact": "renders/changelog-045-20261227-2026-12-26-07cffbf80e-portrait.mp4",
+          "cover": "renders/changelog-045-20261227-2026-12-26-07cffbf80e-portrait.png"
+        }
+      },
+      "source": "renders/changelog-045-20261227-2026-12-26-07cffbf80e-source.tar.gz",
+      "createdAt": "2026-12-27T14:38:08.216Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-3866c533f20909834da1",
+        "draft": true
+      }
     }
   ]
 }
