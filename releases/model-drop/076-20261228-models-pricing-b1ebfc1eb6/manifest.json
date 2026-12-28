@@ -1,0 +1,29 @@
+{
+  "id": "076-20261228-models-pricing-b1ebfc1eb6",
+  "hash": "b1ebfc1eb6",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "reflection/beam-contributor is now free on AnyRouter",
+  "seconds": 34,
+  "renderedAt": "2026-12-28T17:54:06.164Z",
+  "commit": "c79ec9c",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-076-20261228-models-pricing-b1ebfc1eb6.mp4",
+      "cover": "renders/model-drop-076-20261228-models-pricing-b1ebfc1eb6.png"
+    }
+  },
+  "source": "renders/model-drop-076-20261228-models-pricing-b1ebfc1eb6-source.tar.gz",
+  "scenes": {
+    "hook": "print",
+    "news": "dossier",
+    "compare": "free-stamp",
+    "howto": "anyr",
+    "cta": "one-key"
+  },
+  "createdAt": "2026-12-28T17:54:06.172Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-ff645307e686f48a9325",
+    "draft": true
+  }
+}

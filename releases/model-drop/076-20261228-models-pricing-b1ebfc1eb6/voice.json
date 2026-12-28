@@ -1,0 +1,38 @@
+{
+  "seed": "076-20261228-models-pricing-b1ebfc1eb6",
+  "picks": {
+    "hook": "print",
+    "news": "dossier",
+    "compare": "free-stamp",
+    "howto": "anyr",
+    "cta": "one-key"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "New on AnyRouter: Beam 1.0 Contributor, from reflection.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "On file: Beam 1.0 Contributor, by reflection, with a 1M token context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "It is free on AnyRouter: $0 in and $0 out.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "From a terminal: sign in with anyr, then pipe your work into anyr chat.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "568 models, 65 of them free, from 17+ providers, on a single AnyRouter key.",
+      "source": "facts"
+    }
+  ]
+}

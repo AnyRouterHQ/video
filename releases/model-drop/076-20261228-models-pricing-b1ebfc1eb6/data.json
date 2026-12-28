@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-12-28T17:51:27.035Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 577,
+    "listed": 568,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 106,
+    "providerBackends": 106,
+    "free": 65
+  },
+  "pool": {
+    "keys": 942,
+    "donors": 739,
+    "requests": 567478
+  },
+  "added": [
+    {
+      "id": "reflection/beam-contributor",
+      "name": "Beam 1.0 Contributor",
+      "provider": "reflection",
+      "logo": null,
+      "context": 1048576,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1796083200,
+      "category": "text",
+      "excerpt": "Beam 1.0 Contributor is the data-sharing tier of Reflection's open-weight Beam 1.0 model for coding and agentic work, with a 1M-token context window."
+    }
+  ],
+  "changed": [
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "from": "0.15/0.6@1048576",
+      "to": "0.075/0.3@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "perplexity/pplx-decider-v1.3",
+      "from": "0.02/0@262144",
+      "to": "0/0@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "from": "0.055/0.275@4194304",
+      "to": "0.11/0.55@4194304",
+      "kind": "price-rise"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "from": "0.09/0.3@1050000",
+      "to": "0.06/0.2@1050000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "z-ai/glm-flash-latest",
+      "from": "0.09/0.3@1050000",
+      "to": "0.06/0.2@1050000",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [
+    "scira/amos-1-large",
+    "scira/amos-1-mini",
+    "scira/amos-1-small",
+    "vllm-sr/d3-edge",
+    "vllm-sr/d3-flash",
+    "vllm-sr/d3-lite",
+    "vllm-sr/d3-mini",
+    "vllm-sr/d3-nano",
+    "vllm-sr/d3-ultra"
+  ],
+  "spotlight": {
+    "id": "reflection/beam-contributor",
+    "name": "Beam 1.0 Contributor",
+    "provider": "reflection",
+    "logo": null,
+    "context": 1048576,
+    "inPrice": 0,
+    "outPrice": 0,
+    "free": true,
+    "created": 1796083200,
+    "category": "text",
+    "excerpt": "Beam 1.0 Contributor is the data-sharing tier of Reflection's open-weight Beam 1.0 model for coding and agentic work, with a 1M-token context window."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+reflection/beam-contributor@0/0@1048576",
+    "~minimax/minimax-m3.1-flash 0.15/0.6@1048576->0.075/0.3@1048576",
+    "~perplexity/pplx-decider-v1.3 0.02/0@262144->0/0@262144",
+    "~subquadratic/subq-savant-1.5 0.055/0.275@4194304->0.11/0.55@4194304",
+    "~z-ai/glm-5.3-flash 0.09/0.3@1050000->0.06/0.2@1050000",
+    "~z-ai/glm-flash-latest 0.09/0.3@1050000->0.06/0.2@1050000",
+    "-scira/amos-1-large",
+    "-scira/amos-1-mini",
+    "-scira/amos-1-small",
+    "-vllm-sr/d3-edge",
+    "-vllm-sr/d3-flash",
+    "-vllm-sr/d3-lite",
+    "-vllm-sr/d3-mini",
+    "-vllm-sr/d3-nano",
+    "-vllm-sr/d3-ultra"
+  ]
+}

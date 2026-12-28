@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-26T14:12:09.654Z",
+  "acceptedAt": "2026-12-28T17:51:27.035Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -429,6 +429,7 @@
     "recursive/flint-v1.0",
     "recursive/flint-v1.1",
     "reflection/beam-1.0",
+    "reflection/beam-contributor",
     "rekaai/reka-edge",
     "rekaai/reka-flash-3",
     "relace/relace-apply-3",
@@ -448,9 +449,6 @@
     "scaledown/extract",
     "scaledown/summarize",
     "scaledown/toolcall",
-    "scira/amos-1-large",
-    "scira/amos-1-mini",
-    "scira/amos-1-small",
     "sensenova/sensenova-6.9-flash",
     "sentence-transformers/all-minilm-l6-v2",
     "sentence-transformers/all-minilm",
@@ -499,12 +497,6 @@
     "venice/openai-gpt-54-mini",
     "venice/venice-uncensored-role-play",
     "viettel-ai/vai-1.3",
-    "vllm-sr/d3-edge",
-    "vllm-sr/d3-flash",
-    "vllm-sr/d3-lite",
-    "vllm-sr/d3-mini",
-    "vllm-sr/d3-nano",
-    "vllm-sr/d3-ultra",
     "writer/palmyra-x5",
     "x-ai/grok-4.1-fast-reasoning",
     "x-ai/grok-4.20-multi-agent",
@@ -1847,8 +1839,8 @@
     },
     {
       "id": "minimax/minimax-m3.1-flash",
-      "inPrice": 0.15,
-      "outPrice": 0.6,
+      "inPrice": 0.075,
+      "outPrice": 0.3,
       "context": 1048576
     },
     {
@@ -2747,7 +2739,7 @@
     },
     {
       "id": "perplexity/pplx-decider-v1.3",
-      "inPrice": 0.02,
+      "inPrice": 0,
       "outPrice": 0,
       "context": 262144
     },
@@ -3148,6 +3140,12 @@
       "context": 1048576
     },
     {
+      "id": "reflection/beam-contributor",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 1048576
+    },
+    {
       "id": "rekaai/reka-edge",
       "inPrice": 0.1,
       "outPrice": 0.1,
@@ -3262,24 +3260,6 @@
       "context": 1000000
     },
     {
-      "id": "scira/amos-1-large",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 131072
-    },
-    {
-      "id": "scira/amos-1-mini",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 9216
-    },
-    {
-      "id": "scira/amos-1-small",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 262144
-    },
-    {
       "id": "sensenova/sensenova-6.9-flash",
       "inPrice": 0.15,
       "outPrice": 0.6,
@@ -3353,8 +3333,8 @@
     },
     {
       "id": "subquadratic/subq-savant-1.5",
-      "inPrice": 0.055,
-      "outPrice": 0.275,
+      "inPrice": 0.11,
+      "outPrice": 0.55,
       "context": 4194304
     },
     {
@@ -3568,42 +3548,6 @@
       "context": 524288
     },
     {
-      "id": "vllm-sr/d3-edge",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 131072
-    },
-    {
-      "id": "vllm-sr/d3-flash",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 131072
-    },
-    {
-      "id": "vllm-sr/d3-lite",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 131072
-    },
-    {
-      "id": "vllm-sr/d3-mini",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 131072
-    },
-    {
-      "id": "vllm-sr/d3-nano",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 131072
-    },
-    {
-      "id": "vllm-sr/d3-ultra",
-      "inPrice": 0,
-      "outPrice": 0,
-      "context": 131072
-    },
-    {
       "id": "writer/palmyra-x5",
       "inPrice": 0.6,
       "outPrice": 6,
@@ -3791,8 +3735,8 @@
     },
     {
       "id": "z-ai/glm-5.3-flash",
-      "inPrice": 0.09,
-      "outPrice": 0.3,
+      "inPrice": 0.06,
+      "outPrice": 0.2,
       "context": 1050000
     },
     {
@@ -3953,8 +3897,8 @@
     },
     {
       "id": "z-ai/glm-flash-latest",
-      "inPrice": 0.09,
-      "outPrice": 0.3,
+      "inPrice": 0.06,
+      "outPrice": 0.2,
       "context": 1050000
     },
     {
