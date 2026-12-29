@@ -1,0 +1,38 @@
+{
+  "seed": "077-20261229-new-models-630b084ea0",
+  "picks": {
+    "hook": "count",
+    "news": "classic",
+    "compare": "table",
+    "howto": "curl",
+    "cta": "classic"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "9 new models on AnyRouter, from 1 maker.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "9 new models from 1 maker, led by MOBIUS-1 Flash.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Context for MOBIUS-1 Flash: — tokens.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "Any HTTP client works: send your AnyRouter key to the decisions endpoint.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Get started with the setup script: 577 models from 17+ providers.",
+      "source": "facts"
+    }
+  ]
+}

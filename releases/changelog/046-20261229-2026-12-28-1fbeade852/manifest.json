@@ -1,0 +1,26 @@
+{
+  "id": "046-20261229-2026-12-28-1fbeade852",
+  "hash": "1fbeade852",
+  "kind": "changelog",
+  "label": "2026-12-28",
+  "title": "vLLM-SR Auto, MOBIUS-1, MOBIUS-1 Flash added",
+  "seconds": 14,
+  "renderedAt": "2026-12-29T15:49:58.002Z",
+  "commit": "80b1513",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/changelog-046-20261229-2026-12-28-1fbeade852.mp4",
+      "cover": "renders/changelog-046-20261229-2026-12-28-1fbeade852.png"
+    },
+    "portrait": {
+      "artifact": "renders/changelog-046-20261229-2026-12-28-1fbeade852-portrait.mp4",
+      "cover": "renders/changelog-046-20261229-2026-12-28-1fbeade852-portrait.png"
+    }
+  },
+  "source": "renders/changelog-046-20261229-2026-12-28-1fbeade852-source.tar.gz",
+  "createdAt": "2026-12-29T15:49:58.009Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-b8f5707996f2dd12e629",
+    "draft": true
+  }
+}

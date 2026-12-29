@@ -1785,6 +1785,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-ff645307e686f48a9325",
         "draft": true
       }
+    },
+    {
+      "id": "077-20261229-new-models-630b084ea0",
+      "hash": "630b084ea0",
+      "kind": "model-drop",
+      "label": "new-models",
+      "title": "9 new models: mobius-1-flash, auto, mobius-1 +6 more",
+      "seconds": 32.5,
+      "renderedAt": "2026-12-29T15:52:18.233Z",
+      "commit": "80b1513",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-077-20261229-new-models-630b084ea0.mp4",
+          "cover": "renders/model-drop-077-20261229-new-models-630b084ea0.png"
+        }
+      },
+      "source": "renders/model-drop-077-20261229-new-models-630b084ea0-source.tar.gz",
+      "scenes": {
+        "hook": "count",
+        "news": "classic",
+        "compare": "table",
+        "howto": "curl",
+        "cta": "classic"
+      },
+      "createdAt": "2026-12-29T15:52:18.237Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-92943c21def3e03d1a1c",
+        "draft": true
+      }
     }
   ]
 }

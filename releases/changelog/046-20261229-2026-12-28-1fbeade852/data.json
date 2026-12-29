@@ -1,0 +1,19 @@
+{
+  "notable": true,
+  "label": "2026-12-28",
+  "parts": [
+    "2026-12-28-catalog"
+  ],
+  "date": "2026-12-28",
+  "entries": [
+    {
+      "slug": "2026-12-28-catalog",
+      "date": "2026-12-28",
+      "title": "vLLM-SR Auto, MOBIUS-1, MOBIUS-1 Flash added",
+      "summary": "3 models from 1 provider joined the catalog the week of 2026-12-28.",
+      "link": "https://anyrouter.dev/blog/releases/2026-12-28-catalog",
+      "type": "added"
+    }
+  ],
+  "total": 1
+}

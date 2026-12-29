@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-28T17:51:27.035Z",
+  "acceptedAt": "2026-12-29T15:47:43.671Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -497,6 +497,15 @@
     "venice/openai-gpt-54-mini",
     "venice/venice-uncensored-role-play",
     "viettel-ai/vai-1.3",
+    "vllm-sr/auto",
+    "vllm-sr/d3-edge",
+    "vllm-sr/d3-flash",
+    "vllm-sr/d3-lite",
+    "vllm-sr/d3-mini",
+    "vllm-sr/d3-nano",
+    "vllm-sr/d3-ultra",
+    "vllm-sr/mobius-1-flash",
+    "vllm-sr/mobius-1",
     "writer/palmyra-x5",
     "x-ai/grok-4.1-fast-reasoning",
     "x-ai/grok-4.20-multi-agent",
@@ -3546,6 +3555,60 @@
       "inPrice": 0.08,
       "outPrice": 0.15,
       "context": 524288
+    },
+    {
+      "id": "vllm-sr/auto",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 1000000
+    },
+    {
+      "id": "vllm-sr/d3-edge",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 131072
+    },
+    {
+      "id": "vllm-sr/d3-flash",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 131072
+    },
+    {
+      "id": "vllm-sr/d3-lite",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 131072
+    },
+    {
+      "id": "vllm-sr/d3-mini",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 131072
+    },
+    {
+      "id": "vllm-sr/d3-nano",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 131072
+    },
+    {
+      "id": "vllm-sr/d3-ultra",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 131072
+    },
+    {
+      "id": "vllm-sr/mobius-1-flash",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": null
+    },
+    {
+      "id": "vllm-sr/mobius-1",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 65536
     },
     {
       "id": "writer/palmyra-x5",
