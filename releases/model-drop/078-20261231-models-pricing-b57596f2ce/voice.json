@@ -1,0 +1,38 @@
+{
+  "seed": "078-20261231-models-pricing-b57596f2ce",
+  "picks": {
+    "hook": "headline",
+    "news": "dossier",
+    "compare": "free-stamp",
+    "howto": "sdk",
+    "cta": "model-page"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "GLM-4.6V-Flash is live on AnyRouter.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "On file: GLM-4.6V-Flash, by Zhipu AI, with a 128K token context window.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "It is free on AnyRouter: $0 in and $0 out.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "On the OpenAI SDK? Point its base URL at AnyRouter, and keep your code.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "Prices and details are on its AnyRouter model page.",
+      "source": "facts"
+    }
+  ]
+}

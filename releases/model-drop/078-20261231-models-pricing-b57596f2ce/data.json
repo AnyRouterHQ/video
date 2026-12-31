@@ -1,0 +1,140 @@
+{
+  "generatedAt": "2026-12-31T15:18:47.966Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 587,
+    "listed": 578,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 107,
+    "providerBackends": 107,
+    "free": 77
+  },
+  "pool": {
+    "keys": 945,
+    "donors": 741,
+    "requests": 583222
+  },
+  "added": [
+    {
+      "id": "z-ai/glm-4.6v-flash",
+      "name": "GLM-4.6V-Flash",
+      "provider": "Zhipu AI",
+      "logo": "z-ai.svg",
+      "context": 128000,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1764547200,
+      "category": "multimodal",
+      "excerpt": "GLM-4.6V-Flash is the lightweight vision variant of Z-AI's GLM-4.6 family."
+    }
+  ],
+  "changed": [
+    {
+      "id": "bytedance/coze-2.2-turbo",
+      "from": "0.44785478/2.23927388@1048576",
+      "to": "0.4412/2.206@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "fireworks/ultramarine-1-flash",
+      "from": "0.225/0.75@1048576",
+      "to": "0.15/0.5@1048576",
+      "kind": "price-cut"
+    },
+    {
+      "id": "ibm-granite/granite-4.0-h-micro",
+      "from": "0.017986/0.118496@131000",
+      "to": "0.017/0.112@131000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "inclusionai/ling-3.3-flash",
+      "from": "0.3/0.9@262144",
+      "to": "0.3/0.9@1048576",
+      "kind": "context"
+    },
+    {
+      "id": "liquid/lfm-2.5-2.6b",
+      "from": "0.3703/0.529@128000",
+      "to": "0.214136/0.428271@128000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "mancer/weaver",
+      "from": "0.7935/1.058@8000",
+      "to": "0.5/0.75@8000",
+      "kind": "price-cut"
+    },
+    {
+      "id": "moonshotai/kimi-k2.6",
+      "from": "0.39/1.8@262144",
+      "to": "0.65/3.41@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "poolside/laguna-s-2.1",
+      "from": "0.09522/0.19044@1000000",
+      "to": "0.1/0.2@262144",
+      "kind": "price-rise"
+    },
+    {
+      "id": "sao10k/l3.1-euryale-70b",
+      "from": "1.534523/1.534523@128000",
+      "to": "0.455603/0.531537@20480",
+      "kind": "price-cut"
+    },
+    {
+      "id": "upstage/solar-mini-4-5",
+      "from": "0.03/0.12@524288",
+      "to": "0/0@524288",
+      "kind": "price-cut"
+    },
+    {
+      "id": "xiaomi/mimo-v2-flash",
+      "from": "0.1918/0.5754@1048576",
+      "to": "0/0@262144",
+      "kind": "price-cut"
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "from": "0.1587/0.44436@1048576",
+      "to": "0.5/1@1048576",
+      "kind": "price-rise"
+    }
+  ],
+  "removed": [],
+  "spotlight": {
+    "id": "z-ai/glm-4.6v-flash",
+    "name": "GLM-4.6V-Flash",
+    "provider": "Zhipu AI",
+    "logo": "z-ai.svg",
+    "context": 128000,
+    "inPrice": 0,
+    "outPrice": 0,
+    "free": true,
+    "created": 1764547200,
+    "category": "multimodal",
+    "excerpt": "GLM-4.6V-Flash is the lightweight vision variant of Z-AI's GLM-4.6 family."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+z-ai/glm-4.6v-flash@0/0@128000",
+    "~bytedance/coze-2.2-turbo 0.44785478/2.23927388@1048576->0.4412/2.206@1048576",
+    "~fireworks/ultramarine-1-flash 0.225/0.75@1048576->0.15/0.5@1048576",
+    "~ibm-granite/granite-4.0-h-micro 0.017986/0.118496@131000->0.017/0.112@131000",
+    "~inclusionai/ling-3.3-flash 0.3/0.9@262144->0.3/0.9@1048576",
+    "~liquid/lfm-2.5-2.6b 0.3703/0.529@128000->0.214136/0.428271@128000",
+    "~mancer/weaver 0.7935/1.058@8000->0.5/0.75@8000",
+    "~moonshotai/kimi-k2.6 0.39/1.8@262144->0.65/3.41@262144",
+    "~poolside/laguna-s-2.1 0.09522/0.19044@1000000->0.1/0.2@262144",
+    "~sao10k/l3.1-euryale-70b 1.534523/1.534523@128000->0.455603/0.531537@20480",
+    "~upstage/solar-mini-4-5 0.03/0.12@524288->0/0@524288",
+    "~xiaomi/mimo-v2-flash 0.1918/0.5754@1048576->0/0@262144",
+    "~xiaomi/mimo-v2.6-flash-mopd 0.1587/0.44436@1048576->0.5/1@1048576"
+  ]
+}

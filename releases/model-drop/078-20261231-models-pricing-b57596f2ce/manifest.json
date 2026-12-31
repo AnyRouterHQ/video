@@ -1,0 +1,29 @@
+{
+  "id": "078-20261231-models-pricing-b57596f2ce",
+  "hash": "b57596f2ce",
+  "kind": "model-drop",
+  "label": "models+pricing",
+  "title": "z-ai/glm-4.6v-flash is now free on AnyRouter",
+  "seconds": 31,
+  "renderedAt": "2026-12-31T15:20:30.559Z",
+  "commit": "a38d4f0",
+  "renditions": {
+    "landscape": {
+      "artifact": "renders/model-drop-078-20261231-models-pricing-b57596f2ce.mp4",
+      "cover": "renders/model-drop-078-20261231-models-pricing-b57596f2ce.png"
+    }
+  },
+  "source": "renders/model-drop-078-20261231-models-pricing-b57596f2ce-source.tar.gz",
+  "scenes": {
+    "hook": "headline",
+    "news": "dossier",
+    "compare": "free-stamp",
+    "howto": "sdk",
+    "cta": "model-page"
+  },
+  "createdAt": "2026-12-31T15:20:30.565Z",
+  "published": {
+    "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-9d51eb9607e70b9d76f8",
+    "draft": true
+  }
+}

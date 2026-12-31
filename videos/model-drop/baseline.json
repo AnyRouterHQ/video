@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2026-12-29T15:47:43.671Z",
+  "acceptedAt": "2026-12-31T15:18:47.967Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -530,6 +530,7 @@
     "z-ai/glm-4.5",
     "z-ai/glm-4.5v",
     "z-ai/glm-4.6",
+    "z-ai/glm-4.6v-flash",
     "z-ai/glm-4.6v",
     "z-ai/glm-4.7-flash",
     "z-ai/glm-4.7-flashx",
@@ -906,8 +907,8 @@
     },
     {
       "id": "bytedance/coze-2.2-turbo",
-      "inPrice": 0.44785478,
-      "outPrice": 2.23927388,
+      "inPrice": 0.4412,
+      "outPrice": 2.206,
       "context": 1048576
     },
     {
@@ -1224,8 +1225,8 @@
     },
     {
       "id": "fireworks/ultramarine-1-flash",
-      "inPrice": 0.225,
-      "outPrice": 0.75,
+      "inPrice": 0.15,
+      "outPrice": 0.5,
       "context": 1048576
     },
     {
@@ -1410,8 +1411,8 @@
     },
     {
       "id": "ibm-granite/granite-4.0-h-micro",
-      "inPrice": 0.017986,
-      "outPrice": 0.118496,
+      "inPrice": 0.017,
+      "outPrice": 0.112,
       "context": 131000
     },
     {
@@ -1502,7 +1503,7 @@
       "id": "inclusionai/ling-3.3-flash",
       "inPrice": 0.3,
       "outPrice": 0.9,
-      "context": 262144
+      "context": 1048576
     },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
@@ -1632,8 +1633,8 @@
     },
     {
       "id": "liquid/lfm-2.5-2.6b",
-      "inPrice": 0.3703,
-      "outPrice": 0.529,
+      "inPrice": 0.214136,
+      "outPrice": 0.428271,
       "context": 128000
     },
     {
@@ -1656,8 +1657,8 @@
     },
     {
       "id": "mancer/weaver",
-      "inPrice": 0.7935,
-      "outPrice": 1.058,
+      "inPrice": 0.5,
+      "outPrice": 0.75,
       "context": 8000
     },
     {
@@ -2046,8 +2047,8 @@
     },
     {
       "id": "moonshotai/kimi-k2.6",
-      "inPrice": 0.39,
-      "outPrice": 1.8,
+      "inPrice": 0.65,
+      "outPrice": 3.41,
       "context": 262144
     },
     {
@@ -2796,9 +2797,9 @@
     },
     {
       "id": "poolside/laguna-s-2.1",
-      "inPrice": 0.09522,
-      "outPrice": 0.19044,
-      "context": 1000000
+      "inPrice": 0.1,
+      "outPrice": 0.2,
+      "context": 262144
     },
     {
       "id": "poolside/laguna-xs-2.1",
@@ -3234,9 +3235,9 @@
     },
     {
       "id": "sao10k/l3.1-euryale-70b",
-      "inPrice": 1.534523,
-      "outPrice": 1.534523,
-      "context": 128000
+      "inPrice": 0.455603,
+      "outPrice": 0.531537,
+      "context": 20480
     },
     {
       "id": "sarvam/sarvam-105b",
@@ -3504,8 +3505,8 @@
     },
     {
       "id": "upstage/solar-mini-4-5",
-      "inPrice": 0.03,
-      "outPrice": 0.12,
+      "inPrice": 0,
+      "outPrice": 0,
       "context": 524288
     },
     {
@@ -3666,9 +3667,9 @@
     },
     {
       "id": "xiaomi/mimo-v2-flash",
-      "inPrice": 0.1918,
-      "outPrice": 0.5754,
-      "context": 1048576
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 262144
     },
     {
       "id": "xiaomi/mimo-v2.5-pro",
@@ -3684,8 +3685,8 @@
     },
     {
       "id": "xiaomi/mimo-v2.6-flash-mopd",
-      "inPrice": 0.1587,
-      "outPrice": 0.44436,
+      "inPrice": 0.5,
+      "outPrice": 1,
       "context": 1048576
     },
     {
@@ -3753,6 +3754,12 @@
       "inPrice": 0.14,
       "outPrice": 0.28,
       "context": 204800
+    },
+    {
+      "id": "z-ai/glm-4.6v-flash",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 128000
     },
     {
       "id": "z-ai/glm-4.6v",
