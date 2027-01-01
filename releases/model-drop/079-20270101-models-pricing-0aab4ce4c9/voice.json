@@ -1,0 +1,38 @@
+{
+  "seed": "079-20270101-models-pricing-0aab4ce4c9",
+  "picks": {
+    "hook": "print",
+    "news": "spotlight",
+    "compare": "table",
+    "howto": "anyr",
+    "cta": "one-key"
+  },
+  "voice": "am_michael",
+  "script": [
+    {
+      "slot": "hook",
+      "text": "3 new models just landed on AnyRouter.",
+      "source": "facts"
+    },
+    {
+      "slot": "news",
+      "text": "Meet Grok 5 Beta, Macaron-V1.1 Venti and Gemma 4 E2B.",
+      "source": "facts"
+    },
+    {
+      "slot": "compare",
+      "text": "Per 1M tokens: $1.00 in, $3.00 out. Context: 576K tokens.",
+      "source": "facts"
+    },
+    {
+      "slot": "howto",
+      "text": "From a terminal: sign in with anyr, then pipe your work into anyr chat.",
+      "source": "facts"
+    },
+    {
+      "slot": "cta",
+      "text": "579 models, 78 of them free, from 17+ providers, on a single AnyRouter key.",
+      "source": "facts"
+    }
+  ]
+}

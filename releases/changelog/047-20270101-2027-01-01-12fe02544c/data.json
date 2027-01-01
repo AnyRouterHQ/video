@@ -1,0 +1,19 @@
+{
+  "notable": true,
+  "label": "2027-01-01",
+  "parts": [
+    "2027-01-01-disabled"
+  ],
+  "date": "2027-01-01",
+  "entries": [
+    {
+      "slug": "2027-01-01-disabled",
+      "date": "2027-01-01",
+      "title": "2 models disabled",
+      "summary": "FPT Cloud's public model list no longer includes Quyet 1.0 Large, and that list was its only route. Plus 1 more.",
+      "link": "https://anyrouter.dev/blog/releases/2027-01-01-disabled",
+      "type": "disabled"
+    }
+  ],
+  "total": 1
+}

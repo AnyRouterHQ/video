@@ -1843,6 +1843,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-9d51eb9607e70b9d76f8",
         "draft": true
       }
+    },
+    {
+      "id": "079-20270101-models-pricing-0aab4ce4c9",
+      "hash": "0aab4ce4c9",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "3 new models: grok-5-beta, macaron-v1.1-venti, gemma-4-e2b-it",
+      "seconds": 34.5,
+      "renderedAt": "2027-01-01T15:54:19.439Z",
+      "commit": "d9d4e0b",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-079-20270101-models-pricing-0aab4ce4c9.mp4",
+          "cover": "renders/model-drop-079-20270101-models-pricing-0aab4ce4c9.png"
+        }
+      },
+      "source": "renders/model-drop-079-20270101-models-pricing-0aab4ce4c9-source.tar.gz",
+      "scenes": {
+        "hook": "print",
+        "news": "spotlight",
+        "compare": "table",
+        "howto": "anyr",
+        "cta": "one-key"
+      },
+      "createdAt": "2027-01-01T15:54:19.445Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-2be0ba74d2e3a4e207e4",
+        "draft": true
+      }
     }
   ]
 }
