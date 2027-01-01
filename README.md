@@ -1,6 +1,6 @@
 # AnyRouter — video
 
-Renders the films for [AnyRouter](https://anyrouter.dev): the introduction, a
+Renders the films for [AnyRouter](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=video): the introduction, a
 film for each product release, one for each batch of new models, and one for
 each day of changelog entries.
 
