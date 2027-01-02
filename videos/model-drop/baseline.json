@@ -1,5 +1,5 @@
 {
-  "acceptedAt": "2027-01-01T15:50:19.717Z",
+  "acceptedAt": "2027-01-02T14:30:16.585Z",
   "ids": [
     "agents-a1/agents-a1-free",
     "agnes-ai/agnes-2.5-flash",
@@ -268,6 +268,7 @@
     "nomic-ai/nomic-embed-text",
     "nousresearch/hermes-3-llama-3.1-405b",
     "nousresearch/hermes-4-405b",
+    "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
     "nvidia/nemotron-3-nano-30b-a3b",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
     "nvidia/nemotron-3-super-120b-a12b",
@@ -437,6 +438,7 @@
     "respan/span-01-lite",
     "respan/span-01",
     "ricursive/ripple-65b-preview",
+    "river/river-1-base",
     "sakana/fugu-max",
     "sakana/fugu-ultra-v2",
     "sakana/fugu-ultra",
@@ -514,7 +516,7 @@
     "x-ai/grok-4.3",
     "x-ai/grok-4.6",
     "x-ai/grok-4.7",
-    "x-ai/grok-5-beta",
+    "x-ai/grok-5",
     "x-ai/grok-build-0.1",
     "xiaomi/mimo-v2-flash",
     "xiaomi/mimo-v2.5-pro",
@@ -2185,6 +2187,12 @@
       "context": 131072
     },
     {
+      "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "inPrice": 0,
+      "outPrice": 0,
+      "context": 8192
+    },
+    {
       "id": "nvidia/nemotron-3-nano-30b-a3b",
       "inPrice": 0.05,
       "outPrice": 0.2,
@@ -2204,8 +2212,8 @@
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "inPrice": 0.5,
-      "outPrice": 2.2,
+      "inPrice": 0,
+      "outPrice": 0,
       "context": 1048576
     },
     {
@@ -3199,6 +3207,12 @@
       "context": 1048576
     },
     {
+      "id": "river/river-1-base",
+      "inPrice": 1,
+      "outPrice": 5,
+      "context": 1048576
+    },
+    {
       "id": "sakana/fugu-max",
       "inPrice": 1,
       "outPrice": 4.5,
@@ -3661,9 +3675,9 @@
       "context": 524288
     },
     {
-      "id": "x-ai/grok-5-beta",
-      "inPrice": 1,
-      "outPrice": 3,
+      "id": "x-ai/grok-5",
+      "inPrice": 2,
+      "outPrice": 6,
       "context": 576000
     },
     {

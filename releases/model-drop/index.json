@@ -1872,6 +1872,35 @@
         "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-2be0ba74d2e3a4e207e4",
         "draft": true
       }
+    },
+    {
+      "id": "080-20270102-models-pricing-5b702cd6d4",
+      "hash": "5b702cd6d4",
+      "kind": "model-drop",
+      "label": "models+pricing",
+      "title": "3 new models: river-1-base, grok-5, llama-3.1-nemotron-safety-guard-8b-v3",
+      "seconds": 37,
+      "renderedAt": "2027-01-02T14:32:26.242Z",
+      "commit": "326164c",
+      "renditions": {
+        "landscape": {
+          "artifact": "renders/model-drop-080-20270102-models-pricing-5b702cd6d4.mp4",
+          "cover": "renders/model-drop-080-20270102-models-pricing-5b702cd6d4.png"
+        }
+      },
+      "source": "renders/model-drop-080-20270102-models-pricing-5b702cd6d4-source.tar.gz",
+      "scenes": {
+        "hook": "terminal",
+        "news": "classic",
+        "compare": "specsheet",
+        "howto": "sdk",
+        "cta": "classic"
+      },
+      "createdAt": "2027-01-02T14:32:26.248Z",
+      "published": {
+        "github": "https://github.com/AnyRouterHQ/video/releases/tag/untagged-69a6e00fce5764da6e24",
+        "draft": true
+      }
     }
   ]
 }

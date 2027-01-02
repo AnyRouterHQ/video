@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2027-01-02T14:30:16.585Z",
+  "mode": "diff",
+  "kind": "models+pricing",
+  "source": "https://anyrouter.dev/api/v1/models?all=1",
+  "totals": {
+    "catalog": 590,
+    "listed": 581,
+    "firstParty": 9,
+    "providers": 17,
+    "modelIdOrgs": 107,
+    "providerBackends": 107,
+    "free": 80
+  },
+  "pool": {
+    "keys": 955,
+    "donors": 744,
+    "requests": 628780
+  },
+  "added": [
+    {
+      "id": "river/river-1-base",
+      "name": "River-1 Base",
+      "provider": "river",
+      "logo": null,
+      "context": 1048576,
+      "inPrice": 1,
+      "outPrice": 5,
+      "free": false,
+      "created": 1798675200,
+      "category": "text",
+      "excerpt": "River-1 Base is River AI's open-weight pretrained Mixture-of-Experts model with a 1M token context."
+    },
+    {
+      "id": "x-ai/grok-5",
+      "name": "Grok 5",
+      "provider": "xAI",
+      "logo": "xai-color.svg",
+      "context": 576000,
+      "inPrice": 2,
+      "outPrice": 6,
+      "free": false,
+      "created": 1798675200,
+      "category": "text",
+      "excerpt": "Grok 5 is xAI's frontier model for coding, agentic tasks and knowledge work, in beta."
+    },
+    {
+      "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "name": "Llama 3.1 Nemotron Safety Guard 8B v3",
+      "provider": "nvidia",
+      "logo": "nvidia-color.svg",
+      "context": 8192,
+      "inPrice": 0,
+      "outPrice": 0,
+      "free": true,
+      "created": 1754006400,
+      "category": "text",
+      "excerpt": "Llama 3.1 Nemotron Safety Guard 8B v3 is NVIDIA's open-weight multilingual content safety classifier, tuned from Llama 3.1 8B Instruct."
+    }
+  ],
+  "changed": [
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "from": "0.5/2.2@1048576",
+      "to": "0/0@1048576",
+      "kind": "price-cut"
+    }
+  ],
+  "removed": [
+    "x-ai/grok-5-beta"
+  ],
+  "spotlight": {
+    "id": "river/river-1-base",
+    "name": "River-1 Base",
+    "provider": "river",
+    "logo": null,
+    "context": 1048576,
+    "inPrice": 1,
+    "outPrice": 5,
+    "free": false,
+    "created": 1798675200,
+    "category": "text",
+    "excerpt": "River-1 Base is River AI's open-weight pretrained Mixture-of-Experts model with a 1M token context."
+  },
+  "notable": true,
+  "label": "models+pricing",
+  "parts": [
+    "+river/river-1-base@1/5@1048576",
+    "+x-ai/grok-5@2/6@576000",
+    "+nvidia/llama-3.1-nemotron-safety-guard-8b-v3@0/0@8192",
+    "~nvidia/nemotron-3-ultra-550b-a55b 0.5/2.2@1048576->0/0@1048576",
+    "-x-ai/grok-5-beta"
+  ]
+}
